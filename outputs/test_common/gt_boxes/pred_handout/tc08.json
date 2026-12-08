@@ -1,0 +1,195 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null
+  },
+  {
+   "id": "B2",
+   "label": null
+  },
+  {
+   "id": "B3",
+   "label": null
+  },
+  {
+   "id": "B4",
+   "label": null
+  },
+  {
+   "id": "B5",
+   "label": "1 s"
+  },
+  {
+   "id": "B6",
+   "label": "1 s"
+  },
+  {
+   "id": "B7",
+   "label": "1 s"
+  },
+  {
+   "id": "B8",
+   "label": "1 s"
+  },
+  {
+   "id": "B9",
+   "label": null
+  },
+  {
+   "id": "B10",
+   "label": "Q"
+  },
+  {
+   "id": "B11",
+   "label": null
+  },
+  {
+   "id": "B12",
+   "label": null
+  },
+  {
+   "id": "B13",
+   "label": null
+  },
+  {
+   "id": "B14",
+   "label": null
+  },
+  {
+   "id": "B15",
+   "label": null
+  },
+  {
+   "id": "B16",
+   "label": null
+  },
+  {
+   "id": "B17",
+   "label": null
+  },
+  {
+   "id": "B18",
+   "label": null
+  },
+  {
+   "id": "B19",
+   "label": null
+  },
+  {
+   "id": "B20",
+   "label": null
+  },
+  {
+   "id": "B21",
+   "label": null
+  },
+  {
+   "id": "B22",
+   "label": null
+  },
+  {
+   "id": "B23",
+   "label": "DAC"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "C1",
+   "to": "X_T"
+  },
+  {
+   "from": "C1",
+   "to": "C2"
+  },
+  {
+   "from": "C1",
+   "to": "P"
+  },
+  {
+   "from": "C1",
+   "to": "C3"
+  },
+  {
+   "from": "C1",
+   "to": "PORT"
+  },
+  {
+   "from": "CN",
+   "to": "PORT_2"
+  },
+  {
+   "from": "P_2",
+   "to": "B11"
+  },
+  {
+   "from": "P_3",
+   "to": "B14"
+  },
+  {
+   "from": "B17",
+   "to": "B13"
+  },
+  {
+   "from": "B8",
+   "to": "B10"
+  },
+  {
+   "from": "B1_2",
+   "to": "B19"
+  },
+  {
+   "from": "B1_2",
+   "to": "B20"
+  },
+  {
+   "from": "B1_2",
+   "to": "B3_2"
+  },
+  {
+   "from": "B1_2",
+   "to": "P_4"
+  },
+  {
+   "from": "BN",
+   "to": "B23"
+  },
+  {
+   "from": "BN",
+   "to": "B22"
+  },
+  {
+   "from": "B16",
+   "to": "B12"
+  },
+  {
+   "from": "B7",
+   "to": "UN_1"
+  },
+  {
+   "from": "B6",
+   "to": "B17"
+  },
+  {
+   "from": "B10",
+   "to": "B9"
+  },
+  {
+   "from": "B11",
+   "to": "B5"
+  },
+  {
+   "from": "B12",
+   "to": "B6"
+  },
+  {
+   "from": "B13",
+   "to": "B7"
+  },
+  {
+   "from": "B14",
+   "to": "B8"
+  }
+ ],
+ "power_rails": []
+}

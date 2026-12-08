@@ -1,0 +1,55 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "Input rectifier and filter"
+  },
+  {
+   "id": "B2",
+   "label": "Inverter \"Chopper\""
+  },
+  {
+   "id": "B3",
+   "label": "Output Transformer"
+  },
+  {
+   "id": "B4",
+   "label": "Output rectifier and filter"
+  },
+  {
+   "id": "B5",
+   "label": "Chopper controller"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B1",
+   "to": "B2"
+  },
+  {
+   "from": "B2",
+   "to": "B3"
+  },
+  {
+   "from": "B3",
+   "to": "B4"
+  },
+  {
+   "from": "IN",
+   "to": "B1"
+  },
+  {
+   "from": "B4",
+   "to": "B5"
+  },
+  {
+   "from": "B4",
+   "to": "OUT"
+  },
+  {
+   "from": "B5",
+   "to": "B2"
+  }
+ ],
+ "power_rails": []
+}

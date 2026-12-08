@@ -1,0 +1,93 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null
+  },
+  {
+   "id": "B2",
+   "label": null
+  },
+  {
+   "id": "B3",
+   "label": null
+  },
+  {
+   "id": "B4",
+   "label": "220 $"
+  },
+  {
+   "id": "B5",
+   "label": "AGC and DC Ollset Cancellation"
+  },
+  {
+   "id": "B6",
+   "label": null
+  },
+  {
+   "id": "B7",
+   "label": null
+  },
+  {
+   "id": "B8",
+   "label": null
+  },
+  {
+   "id": "B9",
+   "label": null
+  },
+  {
+   "id": "B10",
+   "label": "Voitage Amplifier CML Oulput Bulter"
+  },
+  {
+   "id": "B11",
+   "label": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B1",
+   "to": "B5"
+  },
+  {
+   "from": "B1",
+   "to": "TO_VOLTAGE_ARPLILIER_AND_OUTPUT_BULTER"
+  },
+  {
+   "from": "B5",
+   "to": "B4"
+  },
+  {
+   "from": "B3",
+   "to": "B10"
+  },
+  {
+   "from": "B3",
+   "to": "B10"
+  },
+  {
+   "from": "B9",
+   "to": "B5"
+  },
+  {
+   "from": "B10",
+   "to": "B10"
+  },
+  {
+   "from": "B8",
+   "to": "OUT_P"
+  },
+  {
+   "from": "B2",
+   "to": "TO_TMA"
+  },
+  {
+   "from": "B9",
+   "to": "B7"
+  }
+ ],
+ "power_rails": [
+  "VCCOUT"
+ ]
+}

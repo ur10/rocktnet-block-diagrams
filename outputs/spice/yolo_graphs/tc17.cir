@@ -1,0 +1,24 @@
+* skeleton extracted from tc17 (prediction)
+* pin order: inputs, outputs, rails
+.SUBCKT TOP VREF VI
+* XB1 CIRCLE_B1 (unconnected)
+* XB2 CIRCLE_B2 (unconnected)
+* XB3 CIRCLE_B3 (unconnected)
+* XB4 CIRCLE_B4 (unconnected)
+XB5 VREF N3 COMPARATOR
+XB6 VI N3 S_H
+.ENDS TOP
+* --- placeholder block models (structure check only) ---
+.SUBCKT COMPARATOR P1 P2
+R1 P1 0 1G
+R2 P2 0 1G
+.ENDS COMPARATOR
+.SUBCKT S_H P1 P2
+R1 P1 0 1G
+R2 P2 0 1G
+.ENDS S_H
+XTOP VREF VI TOP
+RT1 VREF 0 1G
+RT2 VI 0 1G
+.op
+.end

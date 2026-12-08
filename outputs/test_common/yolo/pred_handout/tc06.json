@@ -1,0 +1,115 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "F1 D"
+  },
+  {
+   "id": "B2",
+   "label": null
+  },
+  {
+   "id": "B3",
+   "label": "Q"
+  },
+  {
+   "id": "B4",
+   "label": "Q"
+  },
+  {
+   "id": "B5",
+   "label": null
+  },
+  {
+   "id": "B6",
+   "label": null
+  },
+  {
+   "id": "B7",
+   "label": "D Q"
+  },
+  {
+   "id": "B8",
+   "label": "D Q F2"
+  },
+  {
+   "id": "B9",
+   "label": null
+  },
+  {
+   "id": "B10",
+   "label": null
+  },
+  {
+   "id": "B11",
+   "label": "Σ"
+  },
+  {
+   "id": "B12",
+   "label": "VCO"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B1",
+   "to": "B3"
+  },
+  {
+   "from": "B1",
+   "to": "B2"
+  },
+  {
+   "from": "DATA",
+   "to": "B1"
+  },
+  {
+   "from": "B6",
+   "to": "B10"
+  },
+  {
+   "from": "B6",
+   "to": "B3"
+  },
+  {
+   "from": "B6",
+   "to": "B2"
+  },
+  {
+   "from": "B6",
+   "to": "B10"
+  },
+  {
+   "from": "B9",
+   "to": "DN"
+  },
+  {
+   "from": "B5",
+   "to": "B7"
+  },
+  {
+   "from": "VOFF",
+   "to": "B11"
+  },
+  {
+   "from": "B5",
+   "to": "B6"
+  },
+  {
+   "from": "B8",
+   "to": "B6"
+  },
+  {
+   "from": "B8",
+   "to": "B7"
+  },
+  {
+   "from": "B11",
+   "to": "B5"
+  },
+  {
+   "from": "B11",
+   "to": "B8"
+  }
+ ],
+ "power_rails": []
+}

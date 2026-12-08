@@ -1,0 +1,71 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "PTBTA Control Circuit"
+  },
+  {
+   "id": "B2",
+   "label": "Bandgap Reference Potentiostat]"
+  },
+  {
+   "id": "B3",
+   "label": "Current- Conveyor"
+  },
+  {
+   "id": "B4",
+   "label": "PTBTA (Gm)"
+  },
+  {
+   "id": "B5",
+   "label": "I-V (A)"
+  },
+  {
+   "id": "B6",
+   "label": null
+  },
+  {
+   "id": "B7",
+   "label": null
+  },
+  {
+   "id": "B8",
+   "label": "TA (Gm2)"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "S1_S2_SZ_SN",
+   "to": "B1"
+  },
+  {
+   "from": "B1",
+   "to": "CCZCZ_CP"
+  },
+  {
+   "from": "ISEN",
+   "to": "B7"
+  },
+  {
+   "from": "PORT",
+   "to": "B6"
+  },
+  {
+   "from": "B7",
+   "to": "WEL"
+  },
+  {
+   "from": "B3",
+   "to": "B3"
+  },
+  {
+   "from": "B3",
+   "to": "PORT_2"
+  },
+  {
+   "from": "VREF",
+   "to": "B3"
+  }
+ ],
+ "power_rails": []
+}

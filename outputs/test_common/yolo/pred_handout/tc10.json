@@ -1,0 +1,111 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "1st Method 1st Method FISTA FISTA 2nd Method 2nd Method INR-based INR-based"
+  },
+  {
+   "id": "B2",
+   "label": null
+  },
+  {
+   "id": "B3",
+   "label": "Universal backpropagation"
+  },
+  {
+   "id": "B4",
+   "label": null
+  },
+  {
+   "id": "B5",
+   "label": "MVM MVM SAR SAR ADC ADC"
+  },
+  {
+   "id": "B6",
+   "label": "AFE AFE"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "XM_1",
+   "to": "PORT"
+  },
+  {
+   "from": "PORT_5",
+   "to": "B2"
+  },
+  {
+   "from": "PORT_5",
+   "to": "PORT_2"
+  },
+  {
+   "from": "PORT_5",
+   "to": "PORT_3"
+  },
+  {
+   "from": "PORT_5",
+   "to": "PORT_4"
+  },
+  {
+   "from": "PORT_7",
+   "to": "PORT_6"
+  },
+  {
+   "from": "PORT_9",
+   "to": "PORT_8"
+  },
+  {
+   "from": "B4",
+   "to": "B4"
+  },
+  {
+   "from": "B5",
+   "to": "B5"
+  },
+  {
+   "from": "EXAMPLE_INPUT_WAVEFORM",
+   "to": "PORT_10"
+  },
+  {
+   "from": "B1",
+   "to": "B3"
+  },
+  {
+   "from": "PORT_12",
+   "to": "PORT_11"
+  },
+  {
+   "from": "YN_1",
+   "to": "B1"
+  },
+  {
+   "from": "PORT_14",
+   "to": "PORT_13"
+  },
+  {
+   "from": "PORT_15",
+   "to": "B1"
+  },
+  {
+   "from": "B1",
+   "to": "B3"
+  },
+  {
+   "from": "PORT_17",
+   "to": "PORT_16"
+  },
+  {
+   "from": "PORT_18",
+   "to": "PORT_19"
+  },
+  {
+   "from": "PORT_21",
+   "to": "PORT_20"
+  },
+  {
+   "from": "PORT_22",
+   "to": "PORT_23"
+  }
+ ],
+ "power_rails": []
+}

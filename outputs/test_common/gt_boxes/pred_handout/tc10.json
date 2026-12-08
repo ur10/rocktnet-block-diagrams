@@ -1,0 +1,71 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "1st Method 1st Method FISTA FISTA 2nd Method 2nd Method INR-based INR-based"
+  },
+  {
+   "id": "B2",
+   "label": null
+  },
+  {
+   "id": "B3",
+   "label": "AFE AFE"
+  },
+  {
+   "id": "B4",
+   "label": "MVM MVM SAR SAR ADC ADC"
+  },
+  {
+   "id": "B5",
+   "label": "Universal backpropagation"
+  },
+  {
+   "id": "B6",
+   "label": null
+  },
+  {
+   "id": "B7",
+   "label": null
+  },
+  {
+   "id": "B8",
+   "label": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "PORT_2",
+   "to": "PORT"
+  },
+  {
+   "from": "B1",
+   "to": "XM_1"
+  },
+  {
+   "from": "YN_1",
+   "to": "B1"
+  },
+  {
+   "from": "PORT_6",
+   "to": "B1"
+  },
+  {
+   "from": "B2",
+   "to": "B3"
+  },
+  {
+   "from": "B6",
+   "to": "B3"
+  },
+  {
+   "from": "B7",
+   "to": "B3"
+  },
+  {
+   "from": "B8",
+   "to": "B3"
+  }
+ ],
+ "power_rails": []
+}

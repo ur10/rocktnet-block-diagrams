@@ -1,0 +1,31 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "Output"
+  },
+  {
+   "id": "B2",
+   "label": "DCO"
+  },
+  {
+   "id": "B3",
+   "label": "Digital operator"
+  },
+  {
+   "id": "B4",
+   "label": "Counter TDC"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B3",
+   "to": "B2"
+  },
+  {
+   "from": "B4",
+   "to": "B3"
+  }
+ ],
+ "power_rails": []
+}

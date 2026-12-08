@@ -1,0 +1,43 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "DCO"
+  },
+  {
+   "id": "B2",
+   "label": "Counter TDC"
+  },
+  {
+   "id": "B3",
+   "label": "Digital operator"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B3",
+   "to": "B1"
+  },
+  {
+   "from": "B1",
+   "to": "OUT"
+  },
+  {
+   "from": "B1",
+   "to": "CONTROL"
+  },
+  {
+   "from": "B2",
+   "to": "B3"
+  },
+  {
+   "from": "B2",
+   "to": "B2"
+  },
+  {
+   "from": "B2",
+   "to": "FREQ:"
+  }
+ ],
+ "power_rails": []
+}

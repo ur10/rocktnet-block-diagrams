@@ -1,0 +1,91 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null
+  },
+  {
+   "id": "B2",
+   "label": null
+  },
+  {
+   "id": "B3",
+   "label": null
+  },
+  {
+   "id": "B4",
+   "label": "Mixer"
+  },
+  {
+   "id": "B5",
+   "label": null
+  },
+  {
+   "id": "B6",
+   "label": "RF Filter"
+  },
+  {
+   "id": "B7",
+   "label": "IF Amplifier & Filter"
+  },
+  {
+   "id": "B8",
+   "label": null
+  },
+  {
+   "id": "B9",
+   "label": "Channel Selection Logic"
+  },
+  {
+   "id": "B10",
+   "label": "Frequency Synthesizer"
+  },
+  {
+   "id": "B11",
+   "label": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B4",
+   "to": "B6"
+  },
+  {
+   "from": "B5",
+   "to": "AMPLIFIER"
+  },
+  {
+   "from": "B4",
+   "to": "B7"
+  },
+  {
+   "from": "B3",
+   "to": "B8"
+  },
+  {
+   "from": "B10",
+   "to": "B4"
+  },
+  {
+   "from": "B10",
+   "to": "FO"
+  },
+  {
+   "from": "B10",
+   "to": "OSCILLATOR"
+  },
+  {
+   "from": "B10",
+   "to": "B11"
+  },
+  {
+   "from": "FREQUENCY_CONTROL_WORD",
+   "to": "FCW"
+  },
+  {
+   "from": "FREQUENCY_CONTROL_WORD",
+   "to": "B9"
+  }
+ ],
+ "power_rails": []
+}

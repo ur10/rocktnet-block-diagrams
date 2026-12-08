@@ -1,0 +1,43 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "PFD"
+  },
+  {
+   "id": "B2",
+   "label": "VCO"
+  },
+  {
+   "id": "B3",
+   "label": "Analog Filter"
+  },
+  {
+   "id": "B4",
+   "label": "Frequency divider"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B1",
+   "to": "B3"
+  },
+  {
+   "from": "B3",
+   "to": "B2"
+  },
+  {
+   "from": "B2",
+   "to": "B4"
+  },
+  {
+   "from": "B2",
+   "to": "OUT"
+  },
+  {
+   "from": "B4",
+   "to": "B1"
+  }
+ ],
+ "power_rails": []
+}

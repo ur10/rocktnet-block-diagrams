@@ -1,0 +1,34 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "Differential amplifier"
+  },
+  {
+   "id": "B2",
+   "label": "Voltage amplifier"
+  },
+  {
+   "id": "B3",
+   "label": "Output amplifier"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "IN",
+   "to": "B1"
+  },
+  {
+   "from": "B3",
+   "to": "OUT"
+  },
+  {
+   "from": "IN_PLUS",
+   "to": "B1"
+  }
+ ],
+ "power_rails": [
+  "VCC",
+  "VEE"
+ ]
+}

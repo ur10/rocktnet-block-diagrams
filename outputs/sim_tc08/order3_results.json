@@ -1,0 +1,95 @@
+{
+ "graph": "data/block_diagrams/test_common/gt/tc08.json",
+ "config": "order3",
+ "name": "tc08 instantiated at n = 3 with the paper's third-order single-bit example",
+ "evidence": [
+  {
+   "page": 7,
+   "quote": "reproduces the original system [25], where b1 = 0.05, b2 = 0.3 and b3 = 0.641 and all integrator gains are equal to fs (a1 = a2 = a3 = 1)"
+  },
+  {
+   "page": 7,
+   "figure": "Fig. 14(a)",
+   "reading": "the input enters only the first summer and there are no feedforward paths, so c1 = 1, c2 = c3 = 0"
+  },
+  {
+   "page": 14,
+   "figure": "Fig. 28",
+   "reading": "DAC feedback enters every summer with a minus sign"
+  }
+ ],
+ "osr": 64,
+ "n_samples": 8192,
+ "full_scale": 0.05,
+ "full_scale_derivation": "Fig. 14(a): x(t) enters the first summer with unit gain and the DAC (levels +/-1) returns through b1 = 0.05, so the first integrator stays bounded only for |x| < b1 * V_DAC = 0.05; 0 dBFS = 0.05.",
+ "status": "simulated",
+ "f_in_hz": 1586.9140625,
+ "sweep": [
+  {
+   "amp_dbfs": -40.0,
+   "sqnr_db": 48.62,
+   "max_state": 0.948
+  },
+  {
+   "amp_dbfs": -20.0,
+   "sqnr_db": 68.93,
+   "max_state": 0.987
+  },
+  {
+   "amp_dbfs": -10.0,
+   "sqnr_db": 73.99,
+   "max_state": 1.062
+  },
+  {
+   "amp_dbfs": -6.0,
+   "sqnr_db": 79.46,
+   "max_state": 1.226
+  },
+  {
+   "amp_dbfs": -4.0,
+   "sqnr_db": 81.15,
+   "max_state": 1.58
+  },
+  {
+   "amp_dbfs": -3.0,
+   "sqnr_db": 80.34,
+   "max_state": 2.015
+  },
+  {
+   "amp_dbfs": -2.0,
+   "sqnr_db": 66.85,
+   "max_state": 5.339
+  },
+  {
+   "amp_dbfs": -1.0,
+   "sqnr_db": -8.9,
+   "max_state": 539399409.0
+  }
+ ],
+ "noise_slope_db_per_decade": 54.0,
+ "peak_sqnr_db": 81.15,
+ "peak_at_dbfs": -4.0,
+ "claims": [
+  {
+   "id": "noise_shaping",
+   "text": "third-order noise shaping (in-band quantization noise rises at 60 dB/decade)",
+   "order": 3,
+   "measured": "54.0 dB/decade",
+   "pass": true
+  },
+  {
+   "id": "peak_sqnr_near_fs",
+   "page": 7,
+   "text": "state variables scaled so the peak SQNR is reached close to full scale",
+   "measured": "peak 81.2 dB at -4.0 dBFS",
+   "pass": false
+  },
+  {
+   "id": "single_bit_stable",
+   "page": 7,
+   "text": "keeps single-bit behaviour (stable loop, bounded integrator states)",
+   "measured": "max |state| 2.02 up to -3 dBFS",
+   "pass": true
+  }
+ ]
+}

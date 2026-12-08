@@ -1,0 +1,35 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "Converter 1"
+  },
+  {
+   "id": "B2",
+   "label": "Converter 2"
+  },
+  {
+   "id": "B3",
+   "label": "Vin2 (t)"
+  },
+  {
+   "id": "B4",
+   "label": "d"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B2",
+   "to": "B4"
+  },
+  {
+   "from": "VINL",
+   "to": "B1"
+  },
+  {
+   "from": "B2",
+   "to": "B4"
+  }
+ ],
+ "power_rails": []
+}

@@ -1,0 +1,24 @@
+* skeleton extracted from tc13 (prediction)
+* pin order: inputs, outputs, rails
+.SUBCKT INPUT 
+XB2 N1 DCO
+XB3 N2 N1 DIGITAL_OPERATOR
+XB4 N2 COUNTER_TDC
+.ENDS INPUT
+.SUBCKT TOP 
+* XB1 OUTPUT (unconnected)
+.ENDS TOP
+* --- placeholder block models (structure check only) ---
+.SUBCKT DCO P1
+R1 P1 0 1G
+.ENDS DCO
+.SUBCKT DIGITAL_OPERATOR P1 P2
+R1 P1 0 1G
+R2 P2 0 1G
+.ENDS DIGITAL_OPERATOR
+.SUBCKT COUNTER_TDC P1
+R1 P1 0 1G
+.ENDS COUNTER_TDC
+XTOP  TOP
+.op
+.end

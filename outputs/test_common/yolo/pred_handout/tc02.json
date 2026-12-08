@@ -1,0 +1,118 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "AGC and DC Ollset Cancellation"
+  },
+  {
+   "id": "B2",
+   "label": "CML Oulput Bulter"
+  },
+  {
+   "id": "B3",
+   "label": null
+  },
+  {
+   "id": "B4",
+   "label": "Voitage Amplifier"
+  },
+  {
+   "id": "B5",
+   "label": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "PORT_4",
+   "to": "PORT_3"
+  },
+  {
+   "from": "PORT_6",
+   "to": "PORT_7"
+  },
+  {
+   "from": "PORT_10",
+   "to": "220"
+  },
+  {
+   "from": "PORT_10",
+   "to": "PORT_9"
+  },
+  {
+   "from": "PORT_11",
+   "to": "FILTER1_2"
+  },
+  {
+   "from": "PORT_13",
+   "to": "PORT_12"
+  },
+  {
+   "from": "PORT_13",
+   "to": "B1"
+  },
+  {
+   "from": "B1",
+   "to": "RSSI_IB"
+  },
+  {
+   "from": "PORT_15",
+   "to": "PORT_14"
+  },
+  {
+   "from": "PORT_16",
+   "to": "OUT_P"
+  },
+  {
+   "from": "B4",
+   "to": "B2"
+  },
+  {
+   "from": "B4",
+   "to": "B1"
+  },
+  {
+   "from": "PORT_18",
+   "to": "PORT_17"
+  },
+  {
+   "from": "PORT_18",
+   "to": "B5"
+  },
+  {
+   "from": "PORT_18",
+   "to": "B4"
+  },
+  {
+   "from": "PORT_18",
+   "to": "B3"
+  },
+  {
+   "from": "B2",
+   "to": "PORT_19"
+  },
+  {
+   "from": "PORT_21",
+   "to": "PORT_20"
+  },
+  {
+   "from": "PORT_23",
+   "to": "RSSI_EB"
+  },
+  {
+   "from": "B2",
+   "to": "OUT_M"
+  },
+  {
+   "from": "PORT_25",
+   "to": "PORT_24"
+  },
+  {
+   "from": "B5",
+   "to": "PORT_26"
+  }
+ ],
+ "power_rails": [
+  "GND",
+  "VCCOUT"
+ ]
+}

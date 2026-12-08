@@ -1,0 +1,63 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "DAC ,"
+  },
+  {
+   "id": "B2",
+   "label": "Comparator"
+  },
+  {
+   "id": "B3",
+   "label": "amplifier"
+  },
+  {
+   "id": "B4",
+   "label": "SAR"
+  },
+  {
+   "id": "B5",
+   "label": null
+  },
+  {
+   "id": "B6",
+   "label": "DAC_"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B5",
+   "to": "B1"
+  },
+  {
+   "from": "B1",
+   "to": "B3"
+  },
+  {
+   "from": "B3",
+   "to": "B2"
+  },
+  {
+   "from": "B2",
+   "to": "B4"
+  },
+  {
+   "from": "B3",
+   "to": "B2"
+  },
+  {
+   "from": "B5",
+   "to": "B6"
+  },
+  {
+   "from": "B6",
+   "to": "B3"
+  },
+  {
+   "from": "B4",
+   "to": "SWS_H"
+  }
+ ],
+ "power_rails": []
+}

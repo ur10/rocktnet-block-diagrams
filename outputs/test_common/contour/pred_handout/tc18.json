@@ -1,0 +1,23 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null
+  },
+  {
+   "id": "B2",
+   "label": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "IN",
+   "to": "B1"
+  },
+  {
+   "from": "IN",
+   "to": "AND_FILTER"
+  }
+ ],
+ "power_rails": []
+}

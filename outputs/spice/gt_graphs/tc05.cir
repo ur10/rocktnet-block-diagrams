@@ -1,0 +1,26 @@
+* skeleton extracted from tc05 (ground_truth)
+* pin order: inputs, outputs, rails
+.SUBCKT TOP 
+XB1 N1 V_IN1
+XB2 N1 N2 CONVERTER_1
+XB3 N2 N3 CONVERTER_2
+XB4 N3 LOAD
+.ENDS TOP
+* --- placeholder block models (structure check only) ---
+.SUBCKT V_IN1 P1
+R1 P1 0 1G
+.ENDS V_IN1
+.SUBCKT CONVERTER_1 P1 P2
+R1 P1 0 1G
+R2 P2 0 1G
+.ENDS CONVERTER_1
+.SUBCKT CONVERTER_2 P1 P2
+R1 P1 0 1G
+R2 P2 0 1G
+.ENDS CONVERTER_2
+.SUBCKT LOAD P1
+R1 P1 0 1G
+.ENDS LOAD
+XTOP  TOP
+.op
+.end

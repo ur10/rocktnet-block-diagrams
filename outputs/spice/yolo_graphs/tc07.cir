@@ -1,0 +1,44 @@
+* skeleton extracted from tc07 (prediction)
+* pin order: inputs, outputs, rails
+.SUBCKT S1 Z
+* XB9 PTBTA_GM (unconnected)
+XB10 N5 Z N5 CURRENT_CONVEYOR
+* XB11 I_V_A (unconnected)
+* XB14 TA_GM2 (unconnected)
+.ENDS S1
+.SUBCKT RE WEL
+* XB12 CIRCLE_B12 (unconnected)
+XB13 WEL CIRCLE_B13
+.ENDS RE
+.SUBCKT TOP S1_S2_SZ_SN CCZCZ_CP Z WEL
+XS1 Z S1
+XS2 WEL RE
+XB1 S1_S2_SZ_SN CCZCZ_CP PTBTA_CONTROL_CIRCUIT
+* XB2 CIRCLE_B2 (unconnected)
+* XB3 CIRCLE_B3 (unconnected)
+* XB4 CIRCLE_B4 (unconnected)
+* XB5 CIRCLE_B5 (unconnected)
+* XB6 CIRCLE_B6 (unconnected)
+* XB7 CIRCLE_B7 (unconnected)
+* XB8 BANDGAP_REFERENCE_POTENTIOSTAT (unconnected)
+.ENDS TOP
+* --- placeholder block models (structure check only) ---
+.SUBCKT CURRENT_CONVEYOR P1 P2 P3
+R1 P1 0 1G
+R2 P2 0 1G
+R3 P3 0 1G
+.ENDS CURRENT_CONVEYOR
+.SUBCKT CIRCLE_B13 P1
+R1 P1 0 1G
+.ENDS CIRCLE_B13
+.SUBCKT PTBTA_CONTROL_CIRCUIT P1 P2
+R1 P1 0 1G
+R2 P2 0 1G
+.ENDS PTBTA_CONTROL_CIRCUIT
+XTOP S1_S2_SZ_SN CCZCZ_CP Z WEL TOP
+RT1 S1_S2_SZ_SN 0 1G
+RT2 CCZCZ_CP 0 1G
+RT3 Z 0 1G
+RT4 WEL 0 1G
+.op
+.end

@@ -1,0 +1,55 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "1 s"
+  },
+  {
+   "id": "B2",
+   "label": "1 s"
+  },
+  {
+   "id": "B3",
+   "label": "1 s"
+  },
+  {
+   "id": "B4",
+   "label": "1 s"
+  },
+  {
+   "id": "B5",
+   "label": "Q"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "C1",
+   "to": "C2"
+  },
+  {
+   "from": "C1",
+   "to": "PORT"
+  },
+  {
+   "from": "C1",
+   "to": "C3"
+  },
+  {
+   "from": "B4",
+   "to": "B5"
+  },
+  {
+   "from": "B1_2",
+   "to": "B2_2"
+  },
+  {
+   "from": "B1_2",
+   "to": "B3_2"
+  },
+  {
+   "from": "B3",
+   "to": "UN_1"
+  }
+ ],
+ "power_rails": []
+}

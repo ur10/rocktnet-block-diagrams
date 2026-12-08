@@ -1,0 +1,83 @@
+{
+ "graph": "data/block_diagrams/test_common/gt/tc08.json",
+ "config": "order2",
+ "name": "tc08 instantiated at n = 2 with the paper's standard second-order single-bit coefficients",
+ "evidence": [
+  {
+   "page": 6,
+   "quote": "single-bit second-order Sigma-Delta modulator ... with the standard coefficients (a1 = a2 = b1 = 1, b2 = 3/2, xm = 1)"
+  },
+  {
+   "page": 6,
+   "figure": "Fig. 10(a)/12",
+   "reading": "input only into the first summer: c1 = 1, c2 = 0; DAC feedback negative"
+  }
+ ],
+ "osr": 64,
+ "n_samples": 8192,
+ "full_scale": 1.0,
+ "full_scale_derivation": "b1 = 1 with DAC levels +/-1: 0 dBFS = 1.",
+ "status": "simulated",
+ "f_in_hz": 1586.9140625,
+ "sweep": [
+  {
+   "amp_dbfs": -40.0,
+   "sqnr_db": 36.32,
+   "max_state": 2.674
+  },
+  {
+   "amp_dbfs": -20.0,
+   "sqnr_db": 59.75,
+   "max_state": 2.917
+  },
+  {
+   "amp_dbfs": -10.0,
+   "sqnr_db": 67.25,
+   "max_state": 3.144
+  },
+  {
+   "amp_dbfs": -6.0,
+   "sqnr_db": 69.32,
+   "max_state": 4.032
+  },
+  {
+   "amp_dbfs": -4.0,
+   "sqnr_db": 70.29,
+   "max_state": 4.874
+  },
+  {
+   "amp_dbfs": -3.0,
+   "sqnr_db": 69.44,
+   "max_state": 5.574
+  },
+  {
+   "amp_dbfs": -2.0,
+   "sqnr_db": 68.46,
+   "max_state": 6.444
+  },
+  {
+   "amp_dbfs": -1.0,
+   "sqnr_db": 61.0,
+   "max_state": 9.047
+  }
+ ],
+ "noise_slope_db_per_decade": 41.2,
+ "peak_sqnr_db": 70.29,
+ "peak_at_dbfs": -4.0,
+ "claims": [
+  {
+   "id": "noise_shaping",
+   "text": "second-order noise shaping (40 dB/decade)",
+   "order": 2,
+   "measured": "41.2 dB/decade",
+   "pass": true
+  },
+  {
+   "id": "single_bit_stable",
+   "page": 6,
+   "text": "single-bit second-order modulator operates (stable loop, bounded states)",
+   "measured": "max |state| 5.57 up to -3 dBFS",
+   "pass": true
+  }
+ ]
+}

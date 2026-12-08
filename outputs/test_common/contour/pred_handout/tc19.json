@@ -1,0 +1,79 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null
+  },
+  {
+   "id": "B2",
+   "label": null
+  },
+  {
+   "id": "B3",
+   "label": null
+  },
+  {
+   "id": "B4",
+   "label": "Mixer"
+  },
+  {
+   "id": "B5",
+   "label": null
+  },
+  {
+   "id": "B6",
+   "label": null
+  },
+  {
+   "id": "B7",
+   "label": null
+  },
+  {
+   "id": "B8",
+   "label": null
+  },
+  {
+   "id": "B9",
+   "label": null
+  },
+  {
+   "id": "B10",
+   "label": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B5",
+   "to": "AMPLIFIER"
+  },
+  {
+   "from": "B5",
+   "to": "B4"
+  },
+  {
+   "from": "B4",
+   "to": "B7"
+  },
+  {
+   "from": "B7",
+   "to": "B3"
+  },
+  {
+   "from": "B3",
+   "to": "B8"
+  },
+  {
+   "from": "B8",
+   "to": "B6"
+  },
+  {
+   "from": "B6",
+   "to": "B9"
+  },
+  {
+   "from": "B10",
+   "to": "B4"
+  }
+ ],
+ "power_rails": []
+}

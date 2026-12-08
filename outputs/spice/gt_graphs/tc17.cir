@@ -1,0 +1,35 @@
+* skeleton extracted from tc17 (ground_truth)
+* pin order: inputs, outputs, rails
+.SUBCKT TOP CLOCK EOC V_REF IN
+XB1 CLOCK N7 EOC SAR
+XB2 EOC V_REF N6 DAC
+XB3 IN N5 S_H
+XB4 N5 N6 N7 COMPARATOR
+.ENDS TOP
+* --- placeholder block models (structure check only) ---
+.SUBCKT SAR P1 P2 P3
+R1 P1 0 1G
+R2 P2 0 1G
+R3 P3 0 1G
+.ENDS SAR
+.SUBCKT DAC P1 P2 P3
+R1 P1 0 1G
+R2 P2 0 1G
+R3 P3 0 1G
+.ENDS DAC
+.SUBCKT S_H P1 P2
+R1 P1 0 1G
+R2 P2 0 1G
+.ENDS S_H
+.SUBCKT COMPARATOR P1 P2 P3
+R1 P1 0 1G
+R2 P2 0 1G
+R3 P3 0 1G
+.ENDS COMPARATOR
+XTOP CLOCK EOC V_REF IN TOP
+RT1 CLOCK 0 1G
+RT2 EOC 0 1G
+RT3 V_REF 0 1G
+RT4 IN 0 1G
+.op
+.end

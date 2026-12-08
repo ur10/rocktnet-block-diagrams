@@ -1,0 +1,77 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "AGC and DC Ollset Cancellation"
+  },
+  {
+   "id": "B2",
+   "label": null
+  },
+  {
+   "id": "B3",
+   "label": null
+  },
+  {
+   "id": "B4",
+   "label": "Voitage Amplifier"
+  },
+  {
+   "id": "B5",
+   "label": "CML Oulput Bulter"
+  },
+  {
+   "id": "B6",
+   "label": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "RSSI_EB",
+   "to": "TO_VOLTAGE_ARPLILIER_AND_OUTPUT_BULTER"
+  },
+  {
+   "from": "RSSI_EB",
+   "to": "B1"
+  },
+  {
+   "from": "RSSI_EB",
+   "to": "B3"
+  },
+  {
+   "from": "B4",
+   "to": "B5"
+  },
+  {
+   "from": "B4",
+   "to": "B1"
+  },
+  {
+   "from": "B2",
+   "to": "B6"
+  },
+  {
+   "from": "B3",
+   "to": "B2"
+  },
+  {
+   "from": "B3",
+   "to": "B4"
+  },
+  {
+   "from": "B5",
+   "to": "OUT_P"
+  },
+  {
+   "from": "B5",
+   "to": "OUT_M"
+  },
+  {
+   "from": "B5",
+   "to": "B6"
+  }
+ ],
+ "power_rails": [
+  "VCCOUT"
+ ]
+}

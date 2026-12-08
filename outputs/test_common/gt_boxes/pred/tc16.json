@@ -1,0 +1,2235 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc16",
+ "image_size": [
+  1280,
+  565
+ ],
+ "kind": "prediction",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null,
+   "shape": "rect",
+   "orientation": null,
+   "bbox": [
+    124.0,
+    37.0,
+    188.0,
+    90.0
+   ],
+   "label_bbox": null,
+   "parent": null,
+   "conf": 1.0
+  },
+  {
+   "id": "B2",
+   "label": null,
+   "shape": "triangle",
+   "orientation": "r",
+   "bbox": [
+    752.8,
+    103.8,
+    850.2,
+    205.2
+   ],
+   "label_bbox": null,
+   "parent": null,
+   "conf": 1.0
+  },
+  {
+   "id": "B3",
+   "label": "Mixer",
+   "shape": "circle",
+   "orientation": null,
+   "bbox": [
+    411.7,
+    104.7,
+    513.3,
+    206.3
+   ],
+   "label_bbox": [
+    407.0,
+    52.0,
+    514.0,
+    94.0
+   ],
+   "parent": null,
+   "conf": 1.0
+  },
+  {
+   "id": "B4",
+   "label": null,
+   "shape": "triangle",
+   "orientation": "r",
+   "bbox": [
+    1084.8,
+    105.8,
+    1182.2,
+    206.2
+   ],
+   "label_bbox": null,
+   "parent": null,
+   "conf": 1.0
+  },
+  {
+   "id": "B5",
+   "label": "RF Filter",
+   "shape": "rect",
+   "orientation": null,
+   "bbox": [
+    227.0,
+    109.0,
+    322.0,
+    204.0
+   ],
+   "label_bbox": [
+    224.0,
+    12.0,
+    322.0,
+    94.0
+   ],
+   "parent": null,
+   "conf": 1.0
+  },
+  {
+   "id": "B6",
+   "label": "IF Amplifier & Filter",
+   "shape": "rect",
+   "orientation": null,
+   "bbox": [
+    585.0,
+    109.0,
+    680.0,
+    204.0
+   ],
+   "label_bbox": [
+    569.0,
+    8.0,
+    785.0,
+    94.0
+   ],
+   "parent": null,
+   "conf": 1.0
+  },
+  {
+   "id": "B7",
+   "label": null,
+   "shape": "rect",
+   "orientation": null,
+   "bbox": [
+    917.0,
+    110.0,
+    1012.0,
+    205.0
+   ],
+   "label_bbox": null,
+   "parent": null,
+   "conf": 1.0
+  },
+  {
+   "id": "B8",
+   "label": "Channel Selection Logic",
+   "shape": "rect",
+   "orientation": null,
+   "bbox": [
+    643.0,
+    305.0,
+    848.0,
+    525.0
+   ],
+   "label_bbox": [
+    659.0,
+    350.0,
+    826.0,
+    483.0
+   ],
+   "parent": null,
+   "conf": 1.0
+  },
+  {
+   "id": "B9",
+   "label": "Frequency Synthesizer",
+   "shape": "rect",
+   "orientation": null,
+   "bbox": [
+    235.0,
+    347.0,
+    512.0,
+    483.0
+   ],
+   "label_bbox": [
+    261.0,
+    370.0,
+    477.0,
+    464.0
+   ],
+   "parent": null,
+   "conf": 1.0
+  },
+  {
+   "id": "B10",
+   "label": null,
+   "shape": "rect",
+   "orientation": null,
+   "bbox": [
+    54.0,
+    368.0,
+    149.0,
+    463.0
+   ],
+   "label_bbox": null,
+   "parent": null,
+   "conf": 1.0
+  }
+ ],
+ "subsystems": [],
+ "ports": [
+  {
+   "id": "AMPLIFIER",
+   "label_raw": "Amplifier",
+   "kind": "output",
+   "bbox": [
+    1196.0,
+    139.0,
+    1204.0,
+    147.0
+   ],
+   "terminal": "none",
+   "label_bbox": [
+    1089.0,
+    49.0,
+    1262.0,
+    105.0
+   ],
+   "parent": null
+  },
+  {
+   "id": "FO",
+   "label_raw": "fo",
+   "kind": "output",
+   "bbox": [
+    470.0,
+    248.0,
+    478.0,
+    256.0
+   ],
+   "terminal": "none",
+   "label_bbox": [
+    468.0,
+    255.0,
+    530.0,
+    315.0
+   ],
+   "parent": null
+  },
+  {
+   "id": "OSCILLATOR",
+   "label_raw": "Oscillator",
+   "kind": "output",
+   "bbox": [
+    181.0,
+    397.0,
+    189.0,
+    405.0
+   ],
+   "terminal": "none",
+   "label_bbox": [
+    14.0,
+    310.0,
+    190.0,
+    353.0
+   ],
+   "parent": null
+  },
+  {
+   "id": "FCW",
+   "label_raw": "FCW",
+   "kind": "output",
+   "bbox": [
+    592.0,
+    442.5,
+    600.0,
+    450.5
+   ],
+   "terminal": "none",
+   "label_bbox": [
+    539.0,
+    395.0,
+    624.0,
+    437.0
+   ],
+   "parent": null
+  },
+  {
+   "id": "FREQUENCY_CONTROL_WORD",
+   "label_raw": "\"Frequency Control Word\"",
+   "kind": "input",
+   "bbox": [
+    563.0,
+    523.0,
+    571.0,
+    531.0
+   ],
+   "terminal": "none",
+   "label_bbox": [
+    70.0,
+    501.0,
+    542.0,
+    561.0
+   ],
+   "parent": null
+  },
+  {
+   "id": "PORT",
+   "label_raw": null,
+   "kind": "output",
+   "bbox": [
+    352.0278640450004,
+    202.02786404500043,
+    370.9721359549996,
+    217.97213595499957
+   ],
+   "terminal": "circle",
+   "label_bbox": null,
+   "parent": null
+  }
+ ],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "B3",
+   "to": "B5",
+   "net": "N2",
+   "label": null,
+   "direction_source": "arrowhead",
+   "status": "resolved",
+   "polyline": [
+    [
+     404.0,
+     154.0
+    ],
+    [
+     317.5,
+     156.0
+    ]
+   ]
+  },
+  {
+   "id": "E2",
+   "from": "B4",
+   "to": "AMPLIFIER",
+   "net": "N3",
+   "label": null,
+   "direction_source": "symbol",
+   "status": "resolved",
+   "polyline": [
+    [
+     1190.0,
+     157.0
+    ],
+    [
+     1200.0,
+     143.0
+    ]
+   ]
+  },
+  {
+   "id": "E3",
+   "from": "B3",
+   "to": "B6",
+   "net": "N6",
+   "label": "ff",
+   "direction_source": "arrowhead",
+   "status": "resolved",
+   "polyline": [
+    [
+     521.0,
+     156.0
+    ],
+    [
+     589.5,
+     155.0
+    ]
+   ]
+  },
+  {
+   "id": "E4",
+   "from": "B2",
+   "to": "B7",
+   "net": "N8",
+   "label": null,
+   "direction_source": "arrowhead",
+   "status": "resolved",
+   "polyline": [
+    [
+     858.0,
+     156.0
+    ],
+    [
+     921.5,
+     155.0
+    ]
+   ]
+  },
+  {
+   "id": "E5",
+   "from": "B9",
+   "to": "B3",
+   "net": "N11",
+   "label": null,
+   "direction_source": "layout",
+   "status": "resolved",
+   "polyline": [
+    [
+     460.0,
+     339.0
+    ],
+    [
+     461.0,
+     217.0
+    ]
+   ]
+  },
+  {
+   "id": "E6",
+   "from": "B9",
+   "to": "FO",
+   "net": "N11",
+   "label": null,
+   "direction_source": "layout",
+   "status": "resolved",
+   "polyline": [
+    [
+     460.0,
+     339.0
+    ],
+    [
+     474.0,
+     252.0
+    ]
+   ]
+  },
+  {
+   "id": "E7",
+   "from": "B9",
+   "to": "OSCILLATOR",
+   "net": "N17",
+   "label": null,
+   "direction_source": "layout",
+   "status": "resolved",
+   "polyline": [
+    [
+     227.0,
+     415.0
+    ],
+    [
+     185.0,
+     401.0
+    ]
+   ]
+  },
+  {
+   "id": "E8",
+   "from": "B9",
+   "to": "B10",
+   "net": "N17",
+   "label": null,
+   "direction_source": "arrowhead",
+   "status": "resolved",
+   "polyline": [
+    [
+     227.0,
+     415.0
+    ],
+    [
+     144.5,
+     415.0
+    ]
+   ]
+  },
+  {
+   "id": "E9",
+   "from": "FREQUENCY_CONTROL_WORD",
+   "to": "FCW",
+   "net": "N20",
+   "label": null,
+   "direction_source": "arrowhead",
+   "status": "resolved",
+   "polyline": [
+    [
+     567.0,
+     527.0
+    ],
+    [
+     596.0,
+     446.5
+    ]
+   ]
+  },
+  {
+   "id": "E10",
+   "from": "FREQUENCY_CONTROL_WORD",
+   "to": "B8",
+   "net": "N20",
+   "label": null,
+   "direction_source": "arrowhead",
+   "status": "resolved",
+   "polyline": [
+    [
+     567.0,
+     527.0
+    ],
+    [
+     647.5,
+     467.0
+    ]
+   ]
+  }
+ ],
+ "nets": [
+  {
+   "id": "N1",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": "B1",
+     "kind": "block",
+     "xy": [
+      157.0,
+      102.0
+     ],
+     "tip": [
+      157.0,
+      73.5
+     ],
+     "side": "S",
+     "arrowhead": true,
+     "role": "sink",
+     "source": "arrowhead"
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      155.0,
+      143.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    }
+   ],
+   "segments": [
+    [
+     [
+      157.0,
+      102.0
+     ],
+     [
+      155.0,
+      143.0
+     ]
+    ]
+   ],
+   "junctions": []
+  },
+  {
+   "id": "N2",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      363.0,
+      142.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": "B3",
+     "kind": "block",
+     "xy": [
+      404.0,
+      154.0
+     ],
+     "tip": null,
+     "side": "W",
+     "arrowhead": false,
+     "role": "driver",
+     "source": "single_driver"
+    },
+    {
+     "node": "B5",
+     "kind": "block",
+     "xy": [
+      333.0,
+      156.0
+     ],
+     "tip": [
+      317.5,
+      156.0
+     ],
+     "side": "E",
+     "arrowhead": true,
+     "role": "sink",
+     "source": "arrowhead"
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      363.0,
+      168.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    }
+   ],
+   "segments": [
+    [
+     [
+      363.0,
+      142.0
+     ],
+     [
+      373.0,
+      147.0
+     ],
+     [
+      378.0,
+      154.0
+     ]
+    ],
+    [
+     [
+      377.0,
+      155.0
+     ],
+     [
+      333.0,
+      156.0
+     ]
+    ],
+    [
+     [
+      379.0,
+      155.0
+     ],
+     [
+      404.0,
+      154.0
+     ]
+    ],
+    [
+     [
+      378.0,
+      156.0
+     ],
+     [
+      373.0,
+      163.0
+     ],
+     [
+      363.0,
+      168.0
+     ]
+    ]
+   ],
+   "junctions": [
+    [
+     378.0,
+     155.0
+    ]
+   ]
+  },
+  {
+   "id": "N3",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": "AMPLIFIER",
+     "kind": "port",
+     "xy": [
+      1200.0,
+      143.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": "sink",
+     "source": "single_driver"
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      1249.0,
+      156.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": "B4",
+     "kind": "block",
+     "xy": [
+      1190.0,
+      157.0
+     ],
+     "tip": null,
+     "side": "E",
+     "arrowhead": false,
+     "role": "driver",
+     "source": "symbol"
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      1200.0,
+      170.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    }
+   ],
+   "segments": [
+    [
+     [
+      1200.0,
+      143.0
+     ],
+     [
+      1212.0,
+      149.0
+     ],
+     [
+      1216.0,
+      155.0
+     ]
+    ],
+    [
+     [
+      1214.0,
+      156.0
+     ],
+     [
+      1190.0,
+      157.0
+     ]
+    ],
+    [
+     [
+      1217.0,
+      156.0
+     ],
+     [
+      1249.0,
+      156.0
+     ]
+    ],
+    [
+     [
+      1215.0,
+      157.0
+     ],
+     [
+      1210.0,
+      164.0
+     ],
+     [
+      1200.0,
+      170.0
+     ]
+    ]
+   ],
+   "junctions": [
+    [
+     1215.5,
+     156.0
+    ]
+   ]
+  },
+  {
+   "id": "N4",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": "B4",
+     "kind": "block",
+     "xy": [
+      1077.0,
+      155.0
+     ],
+     "tip": null,
+     "side": "W",
+     "arrowhead": false,
+     "role": "sink",
+     "source": "symbol"
+    },
+    {
+     "node": "B7",
+     "kind": "block",
+     "xy": [
+      1023.0,
+      154.0
+     ],
+     "tip": [
+      1007.5,
+      154.0
+     ],
+     "side": "E",
+     "arrowhead": true,
+     "role": "sink",
+     "source": "arrowhead"
+    }
+   ],
+   "segments": [
+    [
+     [
+      1023.0,
+      154.0
+     ],
+     [
+      1024.0,
+      156.0
+     ],
+     [
+      1077.0,
+      155.0
+     ]
+    ]
+   ],
+   "junctions": []
+  },
+  {
+   "id": "N5",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": "B5",
+     "kind": "block",
+     "xy": [
+      215.0,
+      155.0
+     ],
+     "tip": [
+      231.5,
+      155.0
+     ],
+     "side": "W",
+     "arrowhead": true,
+     "role": "sink",
+     "source": "arrowhead"
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      169.0,
+      156.0
+     ],
+     "tip": [
+      153.5,
+      156.0
+     ],
+     "side": null,
+     "arrowhead": true,
+     "role": null,
+     "source": null
+    }
+   ],
+   "segments": [
+    [
+     [
+      215.0,
+      155.0
+     ],
+     [
+      169.0,
+      156.0
+     ]
+    ]
+   ],
+   "junctions": []
+  },
+  {
+   "id": "N6",
+   "label": "ff",
+   "rail": null,
+   "endpoints": [
+    {
+     "node": "B3",
+     "kind": "block",
+     "xy": [
+      521.0,
+      156.0
+     ],
+     "tip": null,
+     "side": "E",
+     "arrowhead": false,
+     "role": "driver",
+     "source": "single_driver"
+    },
+    {
+     "node": "B6",
+     "kind": "block",
+     "xy": [
+      573.0,
+      155.0
+     ],
+     "tip": [
+      589.5,
+      155.0
+     ],
+     "side": "W",
+     "arrowhead": true,
+     "role": "sink",
+     "source": "arrowhead"
+    }
+   ],
+   "segments": [
+    [
+     [
+      573.0,
+      155.0
+     ],
+     [
+      521.0,
+      156.0
+     ]
+    ]
+   ],
+   "junctions": []
+  },
+  {
+   "id": "N7",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": "B6",
+     "kind": "block",
+     "xy": [
+      691.0,
+      156.0
+     ],
+     "tip": [
+      675.5,
+      156.0
+     ],
+     "side": "E",
+     "arrowhead": true,
+     "role": "sink",
+     "source": "arrowhead"
+    },
+    {
+     "node": "B2",
+     "kind": "block",
+     "xy": [
+      744.0,
+      155.0
+     ],
+     "tip": null,
+     "side": "W",
+     "arrowhead": false,
+     "role": "sink",
+     "source": "symbol"
+    }
+   ],
+   "segments": [
+    [
+     [
+      744.0,
+      155.0
+     ],
+     [
+      691.0,
+      156.0
+     ]
+    ]
+   ],
+   "junctions": []
+  },
+  {
+   "id": "N8",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": "B2",
+     "kind": "block",
+     "xy": [
+      858.0,
+      156.0
+     ],
+     "tip": null,
+     "side": "E",
+     "arrowhead": false,
+     "role": "driver",
+     "source": "symbol"
+    },
+    {
+     "node": "B7",
+     "kind": "block",
+     "xy": [
+      905.0,
+      155.0
+     ],
+     "tip": [
+      921.5,
+      155.0
+     ],
+     "side": "W",
+     "arrowhead": true,
+     "role": "sink",
+     "source": "arrowhead"
+    }
+   ],
+   "segments": [
+    [
+     [
+      905.0,
+      155.0
+     ],
+     [
+      858.0,
+      156.0
+     ]
+    ]
+   ],
+   "junctions": []
+  },
+  {
+   "id": "N10",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      256.0,
+      252.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      283.0,
+      253.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      268.0,
+      264.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": "B5",
+     "kind": "block",
+     "xy": [
+      269.0,
+      211.0
+     ],
+     "tip": null,
+     "side": "S",
+     "arrowhead": false,
+     "role": "sink",
+     "source": "layout"
+    }
+   ],
+   "segments": [
+    [
+     [
+      269.0,
+      211.0
+     ],
+     [
+      270.0,
+      237.0
+     ]
+    ],
+    [
+     [
+      270.0,
+      237.0
+     ],
+     [
+      278.0,
+      243.0
+     ],
+     [
+      283.0,
+      253.0
+     ]
+    ],
+    [
+     [
+      268.0,
+      238.0
+     ],
+     [
+      261.0,
+      243.0
+     ],
+     [
+      256.0,
+      252.0
+     ]
+    ],
+    [
+     [
+      269.0,
+      239.0
+     ],
+     [
+      268.0,
+      264.0
+     ]
+    ]
+   ],
+   "junctions": [
+    [
+     269.0,
+     238.0
+    ]
+   ]
+  },
+  {
+   "id": "N11",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": "B3",
+     "kind": "block",
+     "xy": [
+      461.0,
+      217.0
+     ],
+     "tip": null,
+     "side": "S",
+     "arrowhead": false,
+     "role": "sink",
+     "source": "layout"
+    },
+    {
+     "node": "FO",
+     "kind": "port",
+     "xy": [
+      474.0,
+      252.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": "sink",
+     "source": "layout"
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      447.0,
+      253.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": "B9",
+     "kind": "block",
+     "xy": [
+      460.0,
+      339.0
+     ],
+     "tip": null,
+     "side": "N",
+     "arrowhead": false,
+     "role": "driver",
+     "source": "layout"
+    }
+   ],
+   "segments": [
+    [
+     [
+      461.0,
+      217.0
+     ],
+     [
+      461.0,
+      236.0
+     ]
+    ],
+    [
+     [
+      460.0,
+      237.0
+     ],
+     [
+      453.0,
+      242.0
+     ],
+     [
+      447.0,
+      253.0
+     ]
+    ],
+    [
+     [
+      463.0,
+      239.0
+     ],
+     [
+      469.0,
+      243.0
+     ],
+     [
+      474.0,
+      252.0
+     ]
+    ],
+    [
+     [
+      462.0,
+      240.0
+     ],
+     [
+      460.0,
+      339.0
+     ]
+    ]
+   ],
+   "junctions": [
+    [
+     461.6,
+     238.0
+    ]
+   ]
+  },
+  {
+   "id": "N13",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      386.0,
+      276.0
+     ],
+     "tip": [
+      402.5,
+      276.0
+     ],
+     "side": null,
+     "arrowhead": true,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      282.0,
+      277.0
+     ],
+     "tip": [
+      266.5,
+      277.0
+     ],
+     "side": null,
+     "arrowhead": true,
+     "role": null,
+     "source": null
+    }
+   ],
+   "segments": [
+    [
+     [
+      386.0,
+      276.0
+     ],
+     [
+      282.0,
+      277.0
+     ]
+    ]
+   ],
+   "junctions": []
+  },
+  {
+   "id": "N14",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      400.0,
+      289.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": "B9",
+     "kind": "block",
+     "xy": [
+      398.0,
+      339.0
+     ],
+     "tip": null,
+     "side": "N",
+     "arrowhead": false,
+     "role": "driver",
+     "source": "side_consistency"
+    }
+   ],
+   "segments": [
+    [
+     [
+      400.0,
+      289.0
+     ],
+     [
+      398.0,
+      339.0
+     ]
+    ]
+   ],
+   "junctions": []
+  },
+  {
+   "id": "N15",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      543.0,
+      358.0
+     ],
+     "tip": [
+      554.1,
+      337.8
+     ],
+     "side": null,
+     "arrowhead": true,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": "B9",
+     "kind": "block",
+     "xy": [
+      522.0,
+      403.0
+     ],
+     "tip": null,
+     "side": "E",
+     "arrowhead": false,
+     "role": "sink",
+     "source": "layout"
+    }
+   ],
+   "segments": [
+    [
+     [
+      543.0,
+      358.0
+     ],
+     [
+      521.0,
+      401.0
+     ],
+     [
+      522.0,
+      403.0
+     ]
+    ]
+   ],
+   "junctions": []
+  },
+  {
+   "id": "N16",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      551.0,
+      360.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": "B8",
+     "kind": "block",
+     "xy": [
+      635.0,
+      360.0
+     ],
+     "tip": null,
+     "side": "W",
+     "arrowhead": false,
+     "role": "sink",
+     "source": "layout"
+    }
+   ],
+   "segments": [
+    [
+     [
+      551.0,
+      360.0
+     ],
+     [
+      635.0,
+      360.0
+     ]
+    ]
+   ],
+   "junctions": []
+  },
+  {
+   "id": "N17",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": "OSCILLATOR",
+     "kind": "port",
+     "xy": [
+      185.0,
+      401.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": "sink",
+     "source": "layout"
+    },
+    {
+     "node": "B10",
+     "kind": "block",
+     "xy": [
+      160.0,
+      415.0
+     ],
+     "tip": [
+      144.5,
+      415.0
+     ],
+     "side": "E",
+     "arrowhead": true,
+     "role": "sink",
+     "source": "arrowhead"
+    },
+    {
+     "node": "B9",
+     "kind": "block",
+     "xy": [
+      227.0,
+      415.0
+     ],
+     "tip": null,
+     "side": "W",
+     "arrowhead": false,
+     "role": "driver",
+     "source": "layout"
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      186.0,
+      428.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    }
+   ],
+   "segments": [
+    [
+     [
+      185.0,
+      401.0
+     ],
+     [
+      198.0,
+      408.0
+     ],
+     [
+      202.0,
+      414.0
+     ]
+    ],
+    [
+     [
+      201.0,
+      415.0
+     ],
+     [
+      160.0,
+      415.0
+     ]
+    ],
+    [
+     [
+      203.0,
+      415.0
+     ],
+     [
+      227.0,
+      415.0
+     ]
+    ],
+    [
+     [
+      202.0,
+      416.0
+     ],
+     [
+      196.0,
+      423.0
+     ],
+     [
+      186.0,
+      428.0
+     ]
+    ]
+   ],
+   "junctions": [
+    [
+     202.0,
+     415.0
+    ]
+   ]
+  },
+  {
+   "id": "N18",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      545.0,
+      473.0
+     ],
+     "tip": [
+      553.5,
+      473.0
+     ],
+     "side": null,
+     "arrowhead": true,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      541.0,
+      475.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": "B9",
+     "kind": "block",
+     "xy": [
+      519.0,
+      426.0
+     ],
+     "tip": [
+      508.9,
+      405.8
+     ],
+     "side": "E",
+     "arrowhead": true,
+     "role": "sink",
+     "source": "arrowhead"
+    }
+   ],
+   "segments": [
+    [
+     [
+      519.0,
+      426.0
+     ],
+     [
+      541.0,
+      471.0
+     ]
+    ],
+    [
+     [
+      542.0,
+      472.0
+     ],
+     [
+      545.0,
+      473.0
+     ]
+    ],
+    [
+     [
+      541.0,
+      473.0
+     ],
+     [
+      541.0,
+      475.0
+     ]
+    ]
+   ],
+   "junctions": [
+    [
+     541.2,
+     472.0
+    ]
+   ]
+  },
+  {
+   "id": "N20",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": "FCW",
+     "kind": "port",
+     "xy": [
+      596.0,
+      464.0
+     ],
+     "tip": [
+      596.0,
+      446.5
+     ],
+     "side": null,
+     "arrowhead": true,
+     "role": "sink",
+     "source": "arrowhead"
+    },
+    {
+     "node": "B8",
+     "kind": "block",
+     "xy": [
+      632.0,
+      467.0
+     ],
+     "tip": [
+      647.5,
+      467.0
+     ],
+     "side": "W",
+     "arrowhead": true,
+     "role": "sink",
+     "source": "arrowhead"
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      550.0,
+      472.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": "FREQUENCY_CONTROL_WORD",
+     "kind": "port",
+     "xy": [
+      567.0,
+      527.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": "driver",
+     "source": "single_driver"
+    }
+   ],
+   "segments": [
+    [
+     [
+      596.0,
+      464.0
+     ],
+     [
+      595.0,
+      467.0
+     ]
+    ],
+    [
+     [
+      594.0,
+      468.0
+     ],
+     [
+      552.0,
+      469.0
+     ],
+     [
+      550.0,
+      472.0
+     ]
+    ],
+    [
+     [
+      596.0,
+      468.0
+     ],
+     [
+      632.0,
+      467.0
+     ]
+    ],
+    [
+     [
+      595.0,
+      469.0
+     ],
+     [
+      595.0,
+      525.0
+     ],
+     [
+      567.0,
+      527.0
+     ]
+    ]
+   ],
+   "junctions": [
+    [
+     595.0,
+     468.0
+    ]
+   ]
+  },
+  {
+   "id": "N21",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      343.0,
+      214.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      358.0,
+      178.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    }
+   ],
+   "segments": [
+    [
+     [
+      358.0,
+      178.0
+     ],
+     [
+      352.0,
+      179.0
+     ],
+     [
+      349.0,
+      183.0
+     ],
+     [
+      343.0,
+      214.0
+     ]
+    ]
+   ],
+   "junctions": []
+  },
+  {
+   "id": "N22",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": "PORT",
+     "kind": "port",
+     "xy": [
+      374.0,
+      220.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": "sink",
+     "source": "layout"
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      385.0,
+      205.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    }
+   ],
+   "segments": [
+    [
+     [
+      385.0,
+      205.0
+     ],
+     [
+      374.0,
+      206.0
+     ],
+     [
+      374.0,
+      220.0
+     ]
+    ]
+   ],
+   "junctions": []
+  },
+  {
+   "id": "N23",
+   "label": null,
+   "rail": null,
+   "endpoints": [
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      161.0,
+      467.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    },
+    {
+     "node": null,
+     "kind": "dangling",
+     "xy": [
+      175.0,
+      433.0
+     ],
+     "tip": null,
+     "side": null,
+     "arrowhead": false,
+     "role": null,
+     "source": null
+    }
+   ],
+   "segments": [
+    [
+     [
+      175.0,
+      433.0
+     ],
+     [
+      171.0,
+      434.0
+     ],
+     [
+      167.0,
+      439.0
+     ],
+     [
+      161.0,
+      467.0
+     ]
+    ]
+   ],
+   "junctions": []
+  }
+ ],
+ "crossings": [],
+ "feedback_loops": [],
+ "flags": [
+  {
+   "type": "unbound_label",
+   "text": "Audio",
+   "xy": [
+    1146.0,
+    33.0
+   ]
+  },
+  {
+   "type": "unbound_label",
+   "text": "Demodulator",
+   "xy": [
+    949.5,
+    73.5
+   ]
+  },
+  {
+   "type": "unbound_label",
+   "text": "Master",
+   "xy": [
+    99.5,
+    290.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N1",
+   "xy": [
+    155.0,
+    143.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N2",
+   "xy": [
+    363.0,
+    142.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N2",
+   "xy": [
+    363.0,
+    168.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N3",
+   "xy": [
+    1249.0,
+    156.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N3",
+   "xy": [
+    1200.0,
+    170.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N5",
+   "xy": [
+    153.5,
+    156.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N10",
+   "xy": [
+    256.0,
+    252.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N10",
+   "xy": [
+    283.0,
+    253.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N10",
+   "xy": [
+    268.0,
+    264.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N11",
+   "xy": [
+    447.0,
+    253.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N14",
+   "xy": [
+    400.0,
+    289.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N15",
+   "xy": [
+    554.095009596929,
+    337.82725527831093
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N16",
+   "xy": [
+    551.0,
+    360.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N17",
+   "xy": [
+    186.0,
+    428.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N18",
+   "xy": [
+    553.5,
+    473.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N18",
+   "xy": [
+    541.0,
+    475.0
+   ]
+  },
+  {
+   "type": "dangling_wire",
+   "net": "N20",
+   "xy": [
+    550.0,
+    472.0
+   ]
+  },
+  {
+   "type": "no_driver",
+   "net": "N1",
+   "xy": [
+    157.0,
+    102.0
+   ]
+  },
+  {
+   "type": "no_driver",
+   "net": "N4",
+   "xy": [
+    1077.0,
+    155.0
+   ]
+  },
+  {
+   "type": "no_driver",
+   "net": "N5",
+   "xy": [
+    215.0,
+    155.0
+   ]
+  },
+  {
+   "type": "no_driver",
+   "net": "N7",
+   "xy": [
+    691.0,
+    156.0
+   ]
+  },
+  {
+   "type": "no_driver",
+   "net": "N10",
+   "xy": [
+    269.0,
+    211.0
+   ]
+  },
+  {
+   "type": "no_driver",
+   "net": "N13",
+   "xy": null
+  },
+  {
+   "type": "no_driver",
+   "net": "N15",
+   "xy": [
+    522.0,
+    403.0
+   ]
+  },
+  {
+   "type": "no_driver",
+   "net": "N16",
+   "xy": [
+    635.0,
+    360.0
+   ]
+  },
+  {
+   "type": "no_driver",
+   "net": "N18",
+   "xy": [
+    519.0,
+    426.0
+   ]
+  },
+  {
+   "type": "no_driver",
+   "net": "N21",
+   "xy": null
+  },
+  {
+   "type": "no_driver",
+   "net": "N22",
+   "xy": [
+    374.0,
+    220.0
+   ]
+  },
+  {
+   "type": "no_driver",
+   "net": "N23",
+   "xy": null
+  },
+  {
+   "type": "isolated_block",
+   "node": "B1",
+   "xy": [
+    156.0,
+    63.5
+   ]
+  },
+  {
+   "type": "block_without_input",
+   "node": "B2"
+  },
+  {
+   "type": "block_without_input",
+   "node": "B4"
+  },
+  {
+   "type": "block_without_output",
+   "node": "B5"
+  },
+  {
+   "type": "block_without_output",
+   "node": "B6"
+  },
+  {
+   "type": "block_without_output",
+   "node": "B7"
+  },
+  {
+   "type": "block_without_output",
+   "node": "B8"
+  },
+  {
+   "type": "block_without_input",
+   "node": "B9"
+  },
+  {
+   "type": "block_without_output",
+   "node": "B10"
+  }
+ ],
+ "meta": {
+  "mode": "gtblocks"
+ }
+}

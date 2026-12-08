@@ -1,0 +1,63 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "#m"
+  },
+  {
+   "id": "B2",
+   "label": "VCO"
+  },
+  {
+   "id": "B3",
+   "label": "Master Oscillator"
+  },
+  {
+   "id": "B4",
+   "label": "Phase Comparator"
+  },
+  {
+   "id": "B5",
+   "label": "Lowpass Filter"
+  },
+  {
+   "id": "B6",
+   "label": "#n"
+  },
+  {
+   "id": "B7",
+   "label": "Feieceogy Logic"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B1",
+   "to": "COUNTER"
+  },
+  {
+   "from": "B1",
+   "to": "B4"
+  },
+  {
+   "from": "B2",
+   "to": "B6"
+  },
+  {
+   "from": "B3",
+   "to": "B1"
+  },
+  {
+   "from": "B4",
+   "to": "B5"
+  },
+  {
+   "from": "B5",
+   "to": "B2"
+  },
+  {
+   "from": "B6",
+   "to": "B4"
+  }
+ ],
+ "power_rails": []
+}

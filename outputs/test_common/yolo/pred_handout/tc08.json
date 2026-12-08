@@ -1,0 +1,151 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "1 s"
+  },
+  {
+   "id": "B2",
+   "label": "1 s"
+  },
+  {
+   "id": "B3",
+   "label": "1 s"
+  },
+  {
+   "id": "B4",
+   "label": "1 s"
+  },
+  {
+   "id": "B5",
+   "label": null
+  },
+  {
+   "id": "B6",
+   "label": "Q"
+  },
+  {
+   "id": "B7",
+   "label": null
+  },
+  {
+   "id": "B8",
+   "label": null
+  },
+  {
+   "id": "B9",
+   "label": null
+  },
+  {
+   "id": "B10",
+   "label": null
+  },
+  {
+   "id": "B11",
+   "label": null
+  },
+  {
+   "id": "B12",
+   "label": null
+  },
+  {
+   "id": "B13",
+   "label": null
+  },
+  {
+   "id": "B14",
+   "label": null
+  },
+  {
+   "id": "B15",
+   "label": "DAC"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "FS",
+   "to": "B5"
+  },
+  {
+   "from": "P",
+   "to": "X_T"
+  },
+  {
+   "from": "P",
+   "to": "B10"
+  },
+  {
+   "from": "C3",
+   "to": "B9"
+  },
+  {
+   "from": "CN",
+   "to": "UN_1"
+  },
+  {
+   "from": "CN",
+   "to": "B7"
+  },
+  {
+   "from": "B4",
+   "to": "B6"
+  },
+  {
+   "from": "BN",
+   "to": "B7"
+  },
+  {
+   "from": "BN",
+   "to": "P_2"
+  },
+  {
+   "from": "B15",
+   "to": "V_T"
+  },
+  {
+   "from": "B2",
+   "to": "B9"
+  },
+  {
+   "from": "B3",
+   "to": "B8"
+  },
+  {
+   "from": "B6",
+   "to": "B5"
+  },
+  {
+   "from": "B7",
+   "to": "B11"
+  },
+  {
+   "from": "B8",
+   "to": "B12"
+  },
+  {
+   "from": "B9",
+   "to": "B13"
+  },
+  {
+   "from": "B10",
+   "to": "B14"
+  },
+  {
+   "from": "B11",
+   "to": "B4"
+  },
+  {
+   "from": "B12",
+   "to": "B2"
+  },
+  {
+   "from": "B13",
+   "to": "B1"
+  },
+  {
+   "from": "B14",
+   "to": "B3"
+  }
+ ],
+ "power_rails": []
+}

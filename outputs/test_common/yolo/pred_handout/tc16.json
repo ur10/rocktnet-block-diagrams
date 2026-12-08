@@ -1,0 +1,95 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null
+  },
+  {
+   "id": "B2",
+   "label": "Mixer fo"
+  },
+  {
+   "id": "B3",
+   "label": null
+  },
+  {
+   "id": "B4",
+   "label": "IF Amplifier & Filter"
+  },
+  {
+   "id": "B5",
+   "label": "RF Filter"
+  },
+  {
+   "id": "B6",
+   "label": "Audio Amplifier"
+  },
+  {
+   "id": "B7",
+   "label": null
+  },
+  {
+   "id": "B8",
+   "label": "Channel Selection Logic"
+  },
+  {
+   "id": "B9",
+   "label": "Frequency Synthesizer"
+  },
+  {
+   "id": "B10",
+   "label": "Master Oscillator"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B5",
+   "to": "B1"
+  },
+  {
+   "from": "B7",
+   "to": "B6"
+  },
+  {
+   "from": "B5",
+   "to": "B2"
+  },
+  {
+   "from": "B2",
+   "to": "B4"
+  },
+  {
+   "from": "B4",
+   "to": "B3"
+  },
+  {
+   "from": "B3",
+   "to": "B7"
+  },
+  {
+   "from": "B9",
+   "to": "B5"
+  },
+  {
+   "from": "B9",
+   "to": "B2"
+  },
+  {
+   "from": "B10",
+   "to": "B9"
+  },
+  {
+   "from": "REF",
+   "to": "B10"
+  },
+  {
+   "from": "B9",
+   "to": "B8"
+  },
+  {
+   "from": "B9",
+   "to": "B8"
+  }
+ ],
+ "power_rails": []
+}

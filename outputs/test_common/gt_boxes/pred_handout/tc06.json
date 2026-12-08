@@ -1,0 +1,119 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "F1 D Q"
+  },
+  {
+   "id": "B2",
+   "label": "D Q"
+  },
+  {
+   "id": "B3",
+   "label": "UP Charge pump DN"
+  },
+  {
+   "id": "B4",
+   "label": null
+  },
+  {
+   "id": "B5",
+   "label": null
+  },
+  {
+   "id": "B6",
+   "label": "D Q F2"
+  },
+  {
+   "id": "B7",
+   "label": "D Q"
+  },
+  {
+   "id": "B8",
+   "label": null
+  },
+  {
+   "id": "B9",
+   "label": "Σ"
+  },
+  {
+   "id": "B10",
+   "label": null
+  },
+  {
+   "id": "B11",
+   "label": "VCO"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "DATA",
+   "to": "B9"
+  },
+  {
+   "from": "DATA",
+   "to": "B1"
+  },
+  {
+   "from": "DATA",
+   "to": "B1"
+  },
+  {
+   "from": "DATA",
+   "to": "B2"
+  },
+  {
+   "from": "DATA",
+   "to": "B7"
+  },
+  {
+   "from": "B1",
+   "to": "B2"
+  },
+  {
+   "from": "B1",
+   "to": "B4"
+  },
+  {
+   "from": "B2",
+   "to": "B7"
+  },
+  {
+   "from": "B2",
+   "to": "B4"
+  },
+  {
+   "from": "B2",
+   "to": "B8"
+  },
+  {
+   "from": "B3",
+   "to": "B5"
+  },
+  {
+   "from": "B8",
+   "to": "B3"
+  },
+  {
+   "from": "B6",
+   "to": "B7"
+  },
+  {
+   "from": "B5",
+   "to": "B10"
+  },
+  {
+   "from": "VOFF",
+   "to": "B9"
+  },
+  {
+   "from": "B10",
+   "to": "C"
+  },
+  {
+   "from": "B9",
+   "to": "B6"
+  }
+ ],
+ "power_rails": []
+}

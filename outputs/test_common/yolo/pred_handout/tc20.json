@@ -1,0 +1,87 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "Ist Mixer"
+  },
+  {
+   "id": "B2",
+   "label": "2nd Mixer"
+  },
+  {
+   "id": "B3",
+   "label": null
+  },
+  {
+   "id": "B4",
+   "label": null
+  },
+  {
+   "id": "B5",
+   "label": null
+  },
+  {
+   "id": "B6",
+   "label": null
+  },
+  {
+   "id": "B7",
+   "label": "RF Amplifier"
+  },
+  {
+   "id": "B8",
+   "label": "RF Filter"
+  },
+  {
+   "id": "B9",
+   "label": "Znd IF Amplifier & Filter"
+  },
+  {
+   "id": "B10",
+   "label": null
+  },
+  {
+   "id": "B11",
+   "label": null
+  },
+  {
+   "id": "B12",
+   "label": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B8",
+   "to": "B7"
+  },
+  {
+   "from": "B1",
+   "to": "B6"
+  },
+  {
+   "from": "B6",
+   "to": "B3"
+  },
+  {
+   "from": "B2",
+   "to": "B9"
+  },
+  {
+   "from": "B9",
+   "to": "B5"
+  },
+  {
+   "from": "B10",
+   "to": "B4"
+  },
+  {
+   "from": "B11",
+   "to": "B1"
+  },
+  {
+   "from": "B12",
+   "to": "B2"
+  }
+ ],
+ "power_rails": []
+}

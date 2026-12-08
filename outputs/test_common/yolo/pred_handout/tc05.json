@@ -1,0 +1,23 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B1",
+   "to": "VINL"
+  },
+  {
+   "from": "PORT_4",
+   "to": "PORT_5"
+  },
+  {
+   "from": "PORT_6",
+   "to": "PORT_7"
+  }
+ ],
+ "power_rails": []
+}

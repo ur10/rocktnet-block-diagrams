@@ -1,0 +1,74 @@
+{
+ "tc01": {
+  "ok": true,
+  "tail": "econds) = 0.002 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2533.289 MB.\nMaximum ngspice program size =   19.172 MB.\nCurrent ngspice program size =   11.027 MB.\n\nShared ngspice pages =    9.480 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.047 MB.\n\n"
+ },
+ "tc02": {
+  "ok": true,
+  "tail": "econds) = 0.002 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2532.656 MB.\nMaximum ngspice program size =   19.168 MB.\nCurrent ngspice program size =   11.094 MB.\n\nShared ngspice pages =    9.535 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.043 MB.\n\n"
+ },
+ "tc04": {
+  "ok": true,
+  "tail": "econds) = 0.002 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2532.727 MB.\nMaximum ngspice program size =   19.168 MB.\nCurrent ngspice program size =   11.098 MB.\n\nShared ngspice pages =    9.547 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.043 MB.\n\n"
+ },
+ "tc05": {
+  "ok": true,
+  "tail": "econds) = 0.002 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2532.809 MB.\nMaximum ngspice program size =   19.168 MB.\nCurrent ngspice program size =   11.121 MB.\n\nShared ngspice pages =    9.582 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.043 MB.\n\n"
+ },
+ "tc06": {
+  "ok": true,
+  "tail": "econds) = 0.001 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2532.809 MB.\nMaximum ngspice program size =   19.168 MB.\nCurrent ngspice program size =   11.090 MB.\n\nShared ngspice pages =    9.520 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.043 MB.\n\n"
+ },
+ "tc07": {
+  "ok": true,
+  "tail": "econds) = 0.001 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2525.215 MB.\nMaximum ngspice program size =   19.168 MB.\nCurrent ngspice program size =   11.016 MB.\n\nShared ngspice pages =    9.449 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.043 MB.\n\n"
+ },
+ "tc08": {
+  "ok": true,
+  "tail": "econds) = 0.002 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2509.641 MB.\nMaximum ngspice program size =   19.172 MB.\nCurrent ngspice program size =   11.059 MB.\n\nShared ngspice pages =    9.445 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.047 MB.\n\n"
+ },
+ "tc09": {
+  "ok": true,
+  "tail": "econds) = 0.001 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2509.641 MB.\nMaximum ngspice program size =   19.168 MB.\nCurrent ngspice program size =   11.105 MB.\n\nShared ngspice pages =    9.555 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.043 MB.\n\n"
+ },
+ "tc10": {
+  "ok": true,
+  "tail": "econds) = 0.001 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2515.336 MB.\nMaximum ngspice program size =   19.168 MB.\nCurrent ngspice program size =   11.055 MB.\n\nShared ngspice pages =    9.500 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.043 MB.\n\n"
+ },
+ "tc12": {
+  "ok": true,
+  "tail": "econds) = 0.001 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2518.816 MB.\nMaximum ngspice program size =   19.168 MB.\nCurrent ngspice program size =   11.211 MB.\n\nShared ngspice pages =    9.664 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.043 MB.\n\n"
+ },
+ "tc13": {
+  "ok": true,
+  "tail": "econds) = 0.001 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2518.992 MB.\nMaximum ngspice program size =   19.172 MB.\nCurrent ngspice program size =   10.867 MB.\n\nShared ngspice pages =    9.324 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.047 MB.\n\n"
+ },
+ "tc14": {
+  "ok": true,
+  "tail": "econds) = 0.002 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2516.973 MB.\nMaximum ngspice program size =   19.172 MB.\nCurrent ngspice program size =   11.109 MB.\n\nShared ngspice pages =    9.555 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.047 MB.\n\n"
+ },
+ "tc15": {
+  "ok": true,
+  "tail": "econds) = 0.002 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2516.652 MB.\nMaximum ngspice program size =   19.172 MB.\nCurrent ngspice program size =   10.957 MB.\n\nShared ngspice pages =    9.418 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.047 MB.\n\n"
+ },
+ "tc16": {
+  "ok": true,
+  "tail": "econds) = 0.002 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2516.688 MB.\nMaximum ngspice program size =   19.168 MB.\nCurrent ngspice program size =   10.988 MB.\n\nShared ngspice pages =    9.426 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.043 MB.\n\n"
+ },
+ "tc17": {
+  "ok": true,
+  "tail": "econds) = 0.001 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2516.531 MB.\nMaximum ngspice program size =   19.172 MB.\nCurrent ngspice program size =   11.168 MB.\n\nShared ngspice pages =    9.621 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.047 MB.\n\n"
+ },
+ "tc18": {
+  "ok": true,
+  "tail": "econds) = 0.002 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2516.531 MB.\nMaximum ngspice program size =   19.168 MB.\nCurrent ngspice program size =   11.074 MB.\n\nShared ngspice pages =    9.527 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.043 MB.\n\n"
+ },
+ "tc19": {
+  "ok": true,
+  "tail": "econds) = 0.001 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2516.531 MB.\nMaximum ngspice program size =   19.172 MB.\nCurrent ngspice program size =   11.000 MB.\n\nShared ngspice pages =    9.445 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.047 MB.\n\n"
+ },
+ "tc20": {
+  "ok": true,
+  "tail": "econds) = 0.001 \n\nTotal DRAM available = 15667.965 MB.\nDRAM currently available = 2515.266 MB.\nMaximum ngspice program size =   19.172 MB.\nCurrent ngspice program size =   11.020 MB.\n\nShared ngspice pages =    9.445 MB.\nText (code) pages =    5.496 MB.\nStack = 0 bytes.\nLibrary pages =    2.047 MB.\n\n"
+ }
+}

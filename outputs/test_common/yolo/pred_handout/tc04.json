@@ -1,0 +1,71 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "Time Delay"
+  },
+  {
+   "id": "B2",
+   "label": "S/H 1"
+  },
+  {
+   "id": "B3",
+   "label": "Loop Filter"
+  },
+  {
+   "id": "B4",
+   "label": "tanିଵ ௒ ௑"
+  },
+  {
+   "id": "B5",
+   "label": "DCO"
+  },
+  {
+   "id": "B6",
+   "label": "S/H 2"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "IN",
+   "to": "B1"
+  },
+  {
+   "from": "IN",
+   "to": "B6"
+  },
+  {
+   "from": "B2",
+   "to": "B4"
+  },
+  {
+   "from": "B5",
+   "to": "B6"
+  },
+  {
+   "from": "B5",
+   "to": "B2"
+  },
+  {
+   "from": "B3",
+   "to": "OUTPUT_SIGNAL"
+  },
+  {
+   "from": "B3",
+   "to": "B5"
+  },
+  {
+   "from": "B6",
+   "to": "B4"
+  },
+  {
+   "from": "B1",
+   "to": "B2"
+  },
+  {
+   "from": "B4",
+   "to": "B3"
+  }
+ ],
+ "power_rails": []
+}

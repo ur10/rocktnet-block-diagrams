@@ -1,0 +1,47 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "$"
+  },
+  {
+   "id": "B2",
+   "label": "1"
+  },
+  {
+   "id": "B3",
+   "label": "VCO"
+  },
+  {
+   "id": "B4",
+   "label": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "VI",
+   "to": "B1"
+  },
+  {
+   "from": "B1",
+   "to": "B2"
+  },
+  {
+   "from": "B2",
+   "to": "B3"
+  },
+  {
+   "from": "B3",
+   "to": "B4"
+  },
+  {
+   "from": "B4",
+   "to": "VO"
+  },
+  {
+   "from": "B1",
+   "to": "B4"
+  }
+ ],
+ "power_rails": []
+}

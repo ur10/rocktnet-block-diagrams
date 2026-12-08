@@ -1,0 +1,43 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null
+  },
+  {
+   "id": "B2",
+   "label": null
+  },
+  {
+   "id": "B3",
+   "label": null
+  },
+  {
+   "id": "B4",
+   "label": null
+  },
+  {
+   "id": "B5",
+   "label": "Comparator"
+  },
+  {
+   "id": "B6",
+   "label": "S/H"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "VREF",
+   "to": "B5"
+  },
+  {
+   "from": "VI",
+   "to": "B6"
+  },
+  {
+   "from": "B6",
+   "to": "B5"
+  }
+ ],
+ "power_rails": []
+}

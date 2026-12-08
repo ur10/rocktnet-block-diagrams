@@ -1,0 +1,87 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "SAR"
+  },
+  {
+   "id": "B2",
+   "label": null
+  },
+  {
+   "id": "B3",
+   "label": "DN-2"
+  },
+  {
+   "id": "B4",
+   "label": null
+  },
+  {
+   "id": "B5",
+   "label": null
+  },
+  {
+   "id": "B6",
+   "label": null
+  },
+  {
+   "id": "B7",
+   "label": "DAC"
+  },
+  {
+   "id": "B8",
+   "label": "Comparator"
+  },
+  {
+   "id": "B9",
+   "label": "S/H"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B1",
+   "to": "EOC"
+  },
+  {
+   "from": "CLOCK",
+   "to": "B1"
+  },
+  {
+   "from": "B8",
+   "to": "B1"
+  },
+  {
+   "from": "B6",
+   "to": "B1"
+  },
+  {
+   "from": "B1",
+   "to": "B7"
+  },
+  {
+   "from": "B5",
+   "to": "B5"
+  },
+  {
+   "from": "B6",
+   "to": "B7"
+  },
+  {
+   "from": "VREF",
+   "to": "B7"
+  },
+  {
+   "from": "B7",
+   "to": "B8"
+  },
+  {
+   "from": "B9",
+   "to": "B8"
+  },
+  {
+   "from": "VI",
+   "to": "B9"
+  }
+ ],
+ "power_rails": []
+}

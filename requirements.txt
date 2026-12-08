@@ -1,0 +1,15 @@
+# Tested with Python 3.13.5 and these versions.
+numpy==2.2.6
+scipy==1.16.2
+networkx==3.7
+pillow==13.0.0
+opencv-python==4.12.0.88
+scikit-image==0.26.0
+jsonschema==4.26.0
+matplotlib==3.11.2
+fonttools==4.69.1
+pymupdf==2.2
+pytest==9.2.0
+# Stage 1 YOLO detector and Stage 2 OCR (both pull in torch)
+ultralytics==8.4.230
+easyocr==1.7.2

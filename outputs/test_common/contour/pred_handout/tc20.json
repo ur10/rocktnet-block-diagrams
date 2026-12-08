@@ -1,0 +1,115 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null
+  },
+  {
+   "id": "B2",
+   "label": "RF Amplifier"
+  },
+  {
+   "id": "B3",
+   "label": null
+  },
+  {
+   "id": "B4",
+   "label": null
+  },
+  {
+   "id": "B5",
+   "label": "Ist Mixer"
+  },
+  {
+   "id": "B6",
+   "label": null
+  },
+  {
+   "id": "B7",
+   "label": null
+  },
+  {
+   "id": "B8",
+   "label": null
+  },
+  {
+   "id": "B9",
+   "label": "2nd Mixer"
+  },
+  {
+   "id": "B10",
+   "label": null
+  },
+  {
+   "id": "B11",
+   "label": null
+  },
+  {
+   "id": "B12",
+   "label": null
+  },
+  {
+   "id": "B13",
+   "label": null
+  },
+  {
+   "id": "B14",
+   "label": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B6",
+   "to": "FILTER"
+  },
+  {
+   "from": "B11",
+   "to": "FILTER_2"
+  },
+  {
+   "from": "B1",
+   "to": "B9"
+  },
+  {
+   "from": "B3",
+   "to": "B8"
+  },
+  {
+   "from": "B6",
+   "to": "B2"
+  },
+  {
+   "from": "B2",
+   "to": "B5"
+  },
+  {
+   "from": "B9",
+   "to": "B7"
+  },
+  {
+   "from": "B7",
+   "to": "B3"
+  },
+  {
+   "from": "B8",
+   "to": "B4"
+  },
+  {
+   "from": "B14",
+   "to": "B9"
+  },
+  {
+   "from": "B14",
+   "to": "2ND_LOCAL"
+  },
+  {
+   "from": "B13",
+   "to": "B5"
+  },
+  {
+   "from": "B4",
+   "to": "B10"
+  }
+ ],
+ "power_rails": []
+}

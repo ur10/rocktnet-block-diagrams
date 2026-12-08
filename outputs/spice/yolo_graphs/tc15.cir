@@ -1,0 +1,16 @@
+* skeleton extracted from tc15 (prediction)
+* pin order: inputs, outputs, rails
+.SUBCKT TOP 
+* XB1 CIRCLE_B1 (unconnected)
+* XB2 CIRCLE_B2 (unconnected)
+* XB3 CIRCLE_B3 (unconnected)
+* XB4 CIRCLE_B4 (unconnected)
+* XB5 CIRCLE_B5 (unconnected)
+* XB6 CIRCLE_B6 (unconnected)
+* XB7 CIRCLE_B7 (unconnected)
+* XB8 CIRCLE_B8 (unconnected)
+.ENDS TOP
+* --- placeholder block models (structure check only) ---
+XTOP  TOP
+.op
+.end

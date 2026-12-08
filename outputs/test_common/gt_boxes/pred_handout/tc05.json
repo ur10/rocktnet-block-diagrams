@@ -1,0 +1,47 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "Converter 1"
+  },
+  {
+   "id": "B2",
+   "label": "Converter 2"
+  },
+  {
+   "id": "B3",
+   "label": "d"
+  },
+  {
+   "id": "B4",
+   "label": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B2",
+   "to": "B3"
+  },
+  {
+   "from": "B1",
+   "to": "B2"
+  },
+  {
+   "from": "B4",
+   "to": "B1"
+  },
+  {
+   "from": "B4",
+   "to": "B1"
+  },
+  {
+   "from": "B2",
+   "to": "B3"
+  },
+  {
+   "from": "B1",
+   "to": "B2"
+  }
+ ],
+ "power_rails": []
+}
