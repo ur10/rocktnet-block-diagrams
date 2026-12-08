@@ -1,0 +1,132 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc15",
+ "file": "images/tc15.png",
+ "image_size": [
+  1280,
+  757
+ ],
+ "kind": "ground_truth",
+ "source": "wikimedia_commons",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "Phase comparator",
+   "shape": "rect",
+   "bbox": [
+    192.5,
+    306.5,
+    389.5,
+    503.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "Loop filter",
+   "shape": "rect",
+   "bbox": [
+    506.5,
+    306.5,
+    703.5,
+    503.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "Voltage controlled oscillator",
+   "shape": "rect",
+   "bbox": [
+    829.5,
+    307.5,
+    1026.5,
+    504.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [],
+ "ports": [
+  {
+   "id": "V_I",
+   "label_raw": "V_i",
+   "kind": "input",
+   "bbox": [
+    64,
+    399,
+    76,
+    411
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "V_O",
+   "label_raw": "V_o",
+   "kind": "output",
+   "bbox": [
+    1199,
+    399,
+    1211,
+    411
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "V_I",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E2",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E3",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E4",
+   "from": "B3",
+   "to": "V_O",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E5",
+   "from": "B3",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [
+  [
+   "B1",
+   "B2",
+   "B3"
+  ]
+ ],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "Names are captions above icon blocks."
+ }
+}

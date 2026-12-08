@@ -1,0 +1,2 @@
+ngspice: 300/300 decks parse and solve
+wrote 300 decks to runs/test_o2/spice

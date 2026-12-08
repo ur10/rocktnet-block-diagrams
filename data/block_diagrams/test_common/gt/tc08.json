@@ -1,0 +1,603 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc08",
+ "file": "images/tc08.png",
+ "image_size": [
+  778,
+  180
+ ],
+ "kind": "ground_truth",
+ "source": "arxiv",
+ "blocks": [
+  {
+   "id": "S1",
+   "label": null,
+   "shape": "circle",
+   "bbox": [
+    54.0,
+    80.0,
+    76.0,
+    102.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "S2",
+   "label": null,
+   "shape": "circle",
+   "bbox": [
+    176.0,
+    80.0,
+    200.0,
+    102.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "S3",
+   "label": null,
+   "shape": "circle",
+   "bbox": [
+    297.0,
+    80.0,
+    320.0,
+    102.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "S4",
+   "label": null,
+   "shape": "circle",
+   "bbox": [
+    460.0,
+    80.0,
+    483.0,
+    102.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "A1",
+   "label": "a_1",
+   "shape": "triangle",
+   "bbox": [
+    92.0,
+    79.0,
+    113.0,
+    103.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "A2",
+   "label": "a_2",
+   "shape": "triangle",
+   "bbox": [
+    214.0,
+    79.0,
+    235.0,
+    103.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "A3",
+   "label": "a_3",
+   "shape": "triangle",
+   "bbox": [
+    335.0,
+    79.0,
+    356.0,
+    103.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "A4",
+   "label": "a_n",
+   "shape": "triangle",
+   "bbox": [
+    499.0,
+    79.0,
+    520.0,
+    103.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "I1",
+   "label": "1/s",
+   "shape": "rect",
+   "bbox": [
+    125.5,
+    64.5,
+    161.5,
+    116.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "I2",
+   "label": "1/s",
+   "shape": "rect",
+   "bbox": [
+    246.5,
+    64.5,
+    283.5,
+    116.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "I3",
+   "label": "1/s",
+   "shape": "rect",
+   "bbox": [
+    368.5,
+    64.5,
+    405.5,
+    116.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "I4",
+   "label": "1/s",
+   "shape": "rect",
+   "bbox": [
+    532.5,
+    64.5,
+    569.5,
+    116.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "Q",
+   "label": "Q",
+   "shape": "rect",
+   "bbox": [
+    595.5,
+    66.5,
+    633.5,
+    113.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "SMP",
+   "label": null,
+   "shape": "rect",
+   "bbox": [
+    644.0,
+    66.0,
+    697.0,
+    114.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "C1",
+   "label": "c_1",
+   "shape": "triangle",
+   "bbox": [
+    54.0,
+    41.0,
+    78.0,
+    64.0
+   ],
+   "parent": null,
+   "orientation": "d",
+   "label_bbox": null
+  },
+  {
+   "id": "C2",
+   "label": "c_2",
+   "shape": "triangle",
+   "bbox": [
+    176.0,
+    41.0,
+    200.0,
+    64.0
+   ],
+   "parent": null,
+   "orientation": "d",
+   "label_bbox": null
+  },
+  {
+   "id": "C3",
+   "label": "c_3",
+   "shape": "triangle",
+   "bbox": [
+    297.0,
+    41.0,
+    321.0,
+    64.0
+   ],
+   "parent": null,
+   "orientation": "d",
+   "label_bbox": null
+  },
+  {
+   "id": "C4",
+   "label": "c_n",
+   "shape": "triangle",
+   "bbox": [
+    462.0,
+    41.0,
+    485.0,
+    64.0
+   ],
+   "parent": null,
+   "orientation": "d",
+   "label_bbox": null
+  },
+  {
+   "id": "G1",
+   "label": "b_1",
+   "shape": "triangle",
+   "bbox": [
+    54.0,
+    117.0,
+    77.0,
+    140.0
+   ],
+   "parent": null,
+   "orientation": "u",
+   "label_bbox": null
+  },
+  {
+   "id": "G2",
+   "label": "b_2",
+   "shape": "triangle",
+   "bbox": [
+    176.0,
+    117.0,
+    200.0,
+    140.0
+   ],
+   "parent": null,
+   "orientation": "u",
+   "label_bbox": null
+  },
+  {
+   "id": "G3",
+   "label": "b_3",
+   "shape": "triangle",
+   "bbox": [
+    297.0,
+    117.0,
+    321.0,
+    140.0
+   ],
+   "parent": null,
+   "orientation": "u",
+   "label_bbox": null
+  },
+  {
+   "id": "G4",
+   "label": "b_n",
+   "shape": "triangle",
+   "bbox": [
+    462.0,
+    117.0,
+    484.0,
+    140.0
+   ],
+   "parent": null,
+   "orientation": "u",
+   "label_bbox": null
+  },
+  {
+   "id": "DAC",
+   "label": "DAC",
+   "shape": "component",
+   "bbox": [
+    531.0,
+    136.0,
+    605.0,
+    168.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [],
+ "ports": [
+  {
+   "id": "X_T",
+   "label_raw": "x(t)",
+   "kind": "input",
+   "bbox": [
+    56,
+    22,
+    68,
+    34
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "Y_SD[N]",
+   "label_raw": "y_SD[n]",
+   "kind": "output",
+   "bbox": [
+    720,
+    84,
+    732,
+    96
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "F_S",
+   "label_raw": "f_s",
+   "kind": "input",
+   "bbox": [
+    664,
+    29,
+    676,
+    41
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "X_T",
+   "to": "C1",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E2",
+   "from": "X_T",
+   "to": "C2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E3",
+   "from": "X_T",
+   "to": "C3",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E4",
+   "from": "X_T",
+   "to": "C4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E5",
+   "from": "C1",
+   "to": "S1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E6",
+   "from": "C2",
+   "to": "S2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E7",
+   "from": "C3",
+   "to": "S3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E8",
+   "from": "C4",
+   "to": "S4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E9",
+   "from": "G1",
+   "to": "S1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E10",
+   "from": "G2",
+   "to": "S2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E11",
+   "from": "G3",
+   "to": "S3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E12",
+   "from": "G4",
+   "to": "S4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E13",
+   "from": "DAC",
+   "to": "G1",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E14",
+   "from": "DAC",
+   "to": "G2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E15",
+   "from": "DAC",
+   "to": "G3",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E16",
+   "from": "DAC",
+   "to": "G4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E17",
+   "from": "S1",
+   "to": "A1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E18",
+   "from": "S2",
+   "to": "A2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E19",
+   "from": "S3",
+   "to": "A3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E20",
+   "from": "S4",
+   "to": "A4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E21",
+   "from": "A1",
+   "to": "I1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E22",
+   "from": "A2",
+   "to": "I2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E23",
+   "from": "A3",
+   "to": "I3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E24",
+   "from": "A4",
+   "to": "I4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E25",
+   "from": "I1",
+   "to": "S2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E26",
+   "from": "I2",
+   "to": "S3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E27",
+   "from": "I3",
+   "to": "S4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E28",
+   "from": "I4",
+   "to": "Q",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E29",
+   "from": "Q",
+   "to": "SMP",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E30",
+   "from": "SMP",
+   "to": "Y_SD[N]",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E31",
+   "from": "SMP",
+   "to": "DAC",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E32",
+   "from": "F_S",
+   "to": "SMP",
+   "direction_evidence": "implicit"
+  }
+ ],
+ "feedback_loops": [
+  [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "DAC",
+   "G1",
+   "G2",
+   "G3",
+   "G4",
+   "I1",
+   "I2",
+   "I3",
+   "I4",
+   "Q",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "SMP"
+  ]
+ ],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "CIFB continuous-time sigma-delta modulator, signal-flow style. The '...' gaps stand for omitted stages and are annotated as continuous connections (I3 -> sum_n, x(t) -> c_n, DAC -> b_n)."
+ }
+}

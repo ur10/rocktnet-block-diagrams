@@ -1,0 +1,227 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc16",
+ "file": "images/tc16.png",
+ "image_size": [
+  1280,
+  565
+ ],
+ "kind": "ground_truth",
+ "source": "wikimedia_commons",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null,
+   "shape": "component",
+   "bbox": [
+    124.0,
+    37.0,
+    188.0,
+    90.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "RF Filter",
+   "shape": "rect",
+   "bbox": [
+    227.0,
+    109.0,
+    322.0,
+    204.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "Mixer",
+   "shape": "circle",
+   "bbox": [
+    411.7,
+    104.7,
+    513.3,
+    206.3
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B4",
+   "label": "IF Amplifier & Filter",
+   "shape": "rect",
+   "bbox": [
+    585.0,
+    109.0,
+    680.0,
+    204.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B5",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    752.8,
+    103.8,
+    850.2,
+    205.2
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "B6",
+   "label": "Demodulator",
+   "shape": "rect",
+   "bbox": [
+    917.0,
+    110.0,
+    1012.0,
+    205.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B7",
+   "label": "Audio Amplifier",
+   "shape": "triangle",
+   "bbox": [
+    1084.8,
+    105.8,
+    1182.2,
+    206.2
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "B8",
+   "label": "Master Oscillator",
+   "shape": "rect",
+   "bbox": [
+    54.0,
+    368.0,
+    149.0,
+    463.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B9",
+   "label": "Frequency Synthesizer",
+   "shape": "rect",
+   "bbox": [
+    235.0,
+    347.0,
+    512.0,
+    483.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B10",
+   "label": "Channel Selection Logic",
+   "shape": "rect",
+   "bbox": [
+    643.0,
+    305.0,
+    848.0,
+    525.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [],
+ "ports": [],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E2",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E3",
+   "from": "B3",
+   "to": "B4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E4",
+   "from": "B4",
+   "to": "B5",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E5",
+   "from": "B5",
+   "to": "B6",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E6",
+   "from": "B6",
+   "to": "B7",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E7",
+   "from": "B8",
+   "to": "B9",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E8",
+   "from": "B9",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E9",
+   "from": "B9",
+   "to": "B2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E10",
+   "from": "B10",
+   "to": "B9",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "Antenna is a component block. 'IF Amplifier & Filter' spans the IF filter and IF amplifier; it is assigned to the filter. The audio amplifier's unlabeled output arrow is not annotated as a port."
+ }
+}

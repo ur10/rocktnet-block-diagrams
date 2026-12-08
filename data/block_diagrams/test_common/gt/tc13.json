@@ -1,0 +1,169 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc13",
+ "file": "images/tc13.png",
+ "image_size": [
+  960,
+  400
+ ],
+ "kind": "ground_truth",
+ "source": "wikimedia_commons",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "Counter + TDC",
+   "shape": "rect",
+   "bbox": [
+    168.7,
+    97.7,
+    345.3,
+    198.3
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "Digital operator",
+   "shape": "rect",
+   "bbox": [
+    388.7,
+    97.7,
+    560.3,
+    195.3
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "DCO",
+   "shape": "rect",
+   "bbox": [
+    606.7,
+    95.7,
+    777.3,
+    196.3
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [
+  {
+   "id": "S1",
+   "label": "All Digital PLL",
+   "shape": "rect",
+   "bbox": [
+    19.7,
+    46.7,
+    934.3,
+    374.3
+   ],
+   "parent": null,
+   "members": [
+    "B1",
+    "B2",
+    "B3"
+   ]
+  }
+ ],
+ "ports": [
+  {
+   "id": "IN",
+   "label_raw": "Input",
+   "kind": "input",
+   "bbox": [
+    34,
+    122,
+    46,
+    134
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "OUT",
+   "label_raw": "Output",
+   "kind": "output",
+   "bbox": [
+    904,
+    140,
+    916,
+    152
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "FREQ_CONTROL",
+   "label_raw": "Freq. Control",
+   "kind": "input",
+   "bbox": [
+    252,
+    324,
+    264,
+    336
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "IN",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E2",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E3",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E4",
+   "from": "B3",
+   "to": "OUT",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E5",
+   "from": "B3",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E6",
+   "from": "FREQ_CONTROL",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [
+  [
+   "B1",
+   "B2",
+   "B3"
+  ]
+ ],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "Freq. Control enters through a hollow bus arrow."
+ }
+}

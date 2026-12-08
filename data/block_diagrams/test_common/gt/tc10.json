@@ -1,0 +1,230 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc10",
+ "file": "images/tc10.png",
+ "image_size": [
+  1564,
+  341
+ ],
+ "kind": "ground_truth",
+ "source": "arxiv",
+ "blocks": [
+  {
+   "id": "T1",
+   "label": null,
+   "shape": "component",
+   "bbox": [
+    38.0,
+    90.0,
+    105.0,
+    110.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "T2",
+   "label": null,
+   "shape": "component",
+   "bbox": [
+    38.0,
+    128.0,
+    105.0,
+    148.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "T3",
+   "label": null,
+   "shape": "component",
+   "bbox": [
+    38.0,
+    226.0,
+    105.0,
+    246.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "T4",
+   "label": null,
+   "shape": "component",
+   "bbox": [
+    38.0,
+    263.0,
+    105.0,
+    284.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B1",
+   "label": "AFE",
+   "shape": "triangle",
+   "bbox": [
+    287.5,
+    95.5,
+    458.5,
+    293.5
+   ],
+   "parent": "S1",
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "MVM SAR ADC",
+   "shape": "rect",
+   "bbox": [
+    490.5,
+    101.5,
+    669.5,
+    290.5
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "1st Method FISTA 2nd Method INR-based",
+   "shape": "rect",
+   "bbox": [
+    796.5,
+    64.5,
+    983.5,
+    315.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B4",
+   "label": "Universal backpropagation",
+   "shape": "rect",
+   "bbox": [
+    1083.5,
+    119.5,
+    1300.5,
+    260.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [
+  {
+   "id": "S1",
+   "label": "ASIC",
+   "shape": "rect",
+   "bbox": [
+    247.0,
+    66.0,
+    697.0,
+    312.0
+   ],
+   "parent": null,
+   "members": [
+    "B1",
+    "B2"
+   ]
+  }
+ ],
+ "ports": [
+  {
+   "id": "IMAGE",
+   "label_raw": "Image",
+   "kind": "output",
+   "bbox": [
+    1334,
+    180,
+    1346,
+    192
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "T1",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E2",
+   "from": "T2",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E3",
+   "from": "T3",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E4",
+   "from": "T4",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E5",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E6",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E7",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E8",
+   "from": "B3",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E9",
+   "from": "B3",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E10",
+   "from": "B4",
+   "to": "IMAGE",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "Transducers (four drawn, more implied by the ellipsis) are component blocks. 'Transducer', 'Signal Reconstruction', 'Image Reconstruction' are captions; ASIC is a subsystem. The output image is the output port 'Image'."
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc06",
+ "file": "images/tc06.png",
+ "image_size": [
+  767,
+  353
+ ],
+ "kind": "ground_truth",
+ "source": "arxiv",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "F1",
+   "shape": "rect",
+   "bbox": [
+    142.5,
+    23.5,
+    224.5,
+    115.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": null,
+   "shape": "rect",
+   "bbox": [
+    253.5,
+    23.5,
+    335.5,
+    115.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "F2",
+   "shape": "rect",
+   "bbox": [
+    142.5,
+    149.5,
+    224.5,
+    240.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B4",
+   "label": null,
+   "shape": "rect",
+   "bbox": [
+    253.5,
+    149.5,
+    335.5,
+    240.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B5",
+   "label": null,
+   "shape": "component",
+   "bbox": [
+    380.0,
+    42.0,
+    463.0,
+    105.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B6",
+   "label": null,
+   "shape": "component",
+   "bbox": [
+    380.0,
+    155.0,
+    460.0,
+    218.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B7",
+   "label": "Charge pump",
+   "shape": "rect",
+   "bbox": [
+    530.5,
+    28.5,
+    644.5,
+    226.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B8",
+   "label": "VCO",
+   "shape": "circle",
+   "bbox": [
+    313.5,
+    260.5,
+    395.5,
+    342.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B9",
+   "label": "Σ",
+   "shape": "circle",
+   "bbox": [
+    91.5,
+    175.5,
+    129.5,
+    214.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B10",
+   "label": "R",
+   "shape": "component",
+   "bbox": [
+    697.0,
+    127.0,
+    713.0,
+    195.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B11",
+   "label": "C",
+   "shape": "component",
+   "bbox": [
+    683.0,
+    222.0,
+    725.0,
+    236.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [],
+ "ports": [
+  {
+   "id": "DATA",
+   "label_raw": "Data",
+   "kind": "input",
+   "bbox": [
+    44,
+    56,
+    56,
+    68
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "V_OFF",
+   "label_raw": "V_off",
+   "kind": "input",
+   "bbox": [
+    105,
+    242,
+    117,
+    254
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [
+  {
+   "name": "GND",
+   "label_raw": "GND",
+   "attached_to": [
+    "B11"
+   ],
+   "bbox": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "DATA",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E2",
+   "from": "DATA",
+   "to": "B9",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E3",
+   "from": "V_OFF",
+   "to": "B9",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E4",
+   "from": "B9",
+   "to": "B3",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E5",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E6",
+   "from": "B1",
+   "to": "B5",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E7",
+   "from": "B3",
+   "to": "B4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E8",
+   "from": "B2",
+   "to": "B6",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E9",
+   "from": "B4",
+   "to": "B6",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E10",
+   "from": "B4",
+   "to": "B5",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E11",
+   "from": "B5",
+   "to": "B7",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E12",
+   "from": "B6",
+   "to": "B7",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E13",
+   "from": "B7",
+   "to": "B8",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E14",
+   "from": "B7",
+   "to": "B10",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E15",
+   "from": "B10",
+   "to": "B11",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E16",
+   "from": "B8",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E17",
+   "from": "B8",
+   "to": "B2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E18",
+   "from": "B8",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E19",
+   "from": "B8",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [
+  [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6",
+   "B7",
+   "B8"
+  ]
+ ],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "Gate-level CDR. Flip-flops are rect blocks, XOR gates and R/C are components. 'Clock' labels the VCO net (not a port); the clock edges carry mid-wire arrowheads, so they count as explicit. FF2.Q hops over FF4.Q's wire (crossing, not a junction)."
+ }
+}

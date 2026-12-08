@@ -1,0 +1,214 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc14",
+ "file": "images/tc14.png",
+ "image_size": [
+  1280,
+  813
+ ],
+ "kind": "ground_truth",
+ "source": "wikimedia_commons",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "Master Oscillator",
+   "shape": "rect",
+   "bbox": [
+    37.5,
+    201.5,
+    147.5,
+    312.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "Fixed Counter",
+   "shape": "rect",
+   "bbox": [
+    251.5,
+    199.5,
+    362.5,
+    310.5
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "Phase Comparator",
+   "shape": "rect",
+   "bbox": [
+    468.5,
+    203.5,
+    579.5,
+    314.5
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B4",
+   "label": "Lowpass Filter",
+   "shape": "rect",
+   "bbox": [
+    659.5,
+    203.5,
+    770.5,
+    314.5
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B5",
+   "label": "Voltage Controlled Oscillator",
+   "shape": "rect",
+   "bbox": [
+    857.5,
+    200.5,
+    968.5,
+    311.5
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B6",
+   "label": "Programmable Counter",
+   "shape": "rect",
+   "bbox": [
+    663.5,
+    414.5,
+    885.5,
+    525.5
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B7",
+   "label": "Frequency Selection Logic",
+   "shape": "rect",
+   "bbox": [
+    664.5,
+    634.5,
+    887.5,
+    787.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [
+  {
+   "id": "S1",
+   "label": "FREQUENCY SYNTHESIZER",
+   "shape": "rect",
+   "bbox": [
+    233.0,
+    79.0,
+    1098.0,
+    559.0
+   ],
+   "parent": null,
+   "members": [
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6"
+   ]
+  }
+ ],
+ "ports": [
+  {
+   "id": "F_O",
+   "label_raw": "f_o",
+   "kind": "output",
+   "bbox": [
+    1176,
+    248,
+    1188,
+    260
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E2",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E3",
+   "from": "B3",
+   "to": "B4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E4",
+   "from": "B4",
+   "to": "B5",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E5",
+   "from": "B5",
+   "to": "F_O",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E6",
+   "from": "B5",
+   "to": "B6",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E7",
+   "from": "B6",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E8",
+   "from": "B7",
+   "to": "B6",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [
+  [
+   "B3",
+   "B4",
+   "B5",
+   "B6"
+  ]
+ ],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "Block names are captions above icon-filled boxes (the icons ~, ÷m, phase, filter, vco, ÷n are not labels). 'Frequency Control Word' annotates the FCW bus arrow."
+ }
+}

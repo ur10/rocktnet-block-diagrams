@@ -1,0 +1,301 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc20",
+ "file": "images/tc20.png",
+ "image_size": [
+  1280,
+  299
+ ],
+ "kind": "ground_truth",
+ "source": "wikimedia_commons",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null,
+   "shape": "component",
+   "bbox": [
+    10.0,
+    30.0,
+    55.0,
+    72.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "RF Filter",
+   "shape": "rect",
+   "bbox": [
+    72.5,
+    81.5,
+    140.5,
+    149.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "RF Amplifier",
+   "shape": "triangle",
+   "bbox": [
+    192.6,
+    78.6,
+    262.4,
+    151.4
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "B4",
+   "label": "1st Mixer",
+   "shape": "circle",
+   "bbox": [
+    312.8,
+    78.8,
+    384.2,
+    150.2
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B5",
+   "label": "1st IF Amplifier & Filter",
+   "shape": "rect",
+   "bbox": [
+    430.0,
+    82.0,
+    498.0,
+    150.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B6",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    545.6,
+    77.6,
+    616.4,
+    151.4
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "B7",
+   "label": "2nd Mixer",
+   "shape": "circle",
+   "bbox": [
+    667.8,
+    83.8,
+    731.2,
+    147.2
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B8",
+   "label": "2nd IF Amplifier & Filter",
+   "shape": "rect",
+   "bbox": [
+    783.5,
+    81.5,
+    851.5,
+    149.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B9",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    898.6,
+    78.6,
+    969.4,
+    151.4
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "B10",
+   "label": "Demodulator",
+   "shape": "rect",
+   "bbox": [
+    1018.5,
+    81.5,
+    1086.5,
+    149.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B11",
+   "label": "Audio Amplifier",
+   "shape": "triangle",
+   "bbox": [
+    1133.6,
+    78.6,
+    1204.4,
+    151.4
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "B12",
+   "label": null,
+   "shape": "component",
+   "bbox": [
+    1230.0,
+    86.0,
+    1265.0,
+    146.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B13",
+   "label": "1st Local Oscillator",
+   "shape": "rect",
+   "bbox": [
+    314.5,
+    211.5,
+    381.5,
+    278.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B14",
+   "label": "2nd Local Oscillator",
+   "shape": "rect",
+   "bbox": [
+    666.5,
+    211.5,
+    733.5,
+    279.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [],
+ "ports": [],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E2",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E3",
+   "from": "B3",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E4",
+   "from": "B4",
+   "to": "B5",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E5",
+   "from": "B5",
+   "to": "B6",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E6",
+   "from": "B6",
+   "to": "B7",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E7",
+   "from": "B7",
+   "to": "B8",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E8",
+   "from": "B8",
+   "to": "B9",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E9",
+   "from": "B9",
+   "to": "B10",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E10",
+   "from": "B10",
+   "to": "B11",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E11",
+   "from": "B11",
+   "to": "B12",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E12",
+   "from": "B13",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E13",
+   "from": "B14",
+   "to": "B7",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "The dashed line from the RF filter to the 1st local oscillator is ganged tuning (mechanical), not a signal edge. 'IF Amplifier & Filter' captions are assigned to the filters."
+ }
+}

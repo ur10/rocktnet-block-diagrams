@@ -1,0 +1,312 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc02",
+ "file": "images/tc02.png",
+ "image_size": [
+  527,
+  387
+ ],
+ "kind": "ground_truth",
+ "source": "handout",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "TIA",
+   "shape": "triangle",
+   "bbox": [
+    145.0,
+    246.0,
+    192.0,
+    293.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "Voltage Amplifier",
+   "shape": "triangle",
+   "bbox": [
+    280.0,
+    246.0,
+    328.0,
+    293.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "CML Output Buffer",
+   "shape": "triangle",
+   "bbox": [
+    383.0,
+    246.0,
+    431.0,
+    293.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "B4",
+   "label": "AGC and DC Offset Cancellation",
+   "shape": "rect",
+   "bbox": [
+    236.0,
+    132.0,
+    311.0,
+    182.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B5",
+   "label": "Rf",
+   "shape": "component",
+   "bbox": [
+    160.0,
+    218.0,
+    179.0,
+    232.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B6",
+   "label": null,
+   "shape": "component",
+   "bbox": [
+    98.0,
+    291.0,
+    121.0,
+    314.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [],
+ "ports": [
+  {
+   "id": "IN",
+   "label_raw": "IN",
+   "kind": "input",
+   "bbox": [
+    56,
+    264,
+    68,
+    276
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "OUT_P",
+   "label_raw": "OUT+",
+   "kind": "output",
+   "bbox": [
+    464,
+    252,
+    476,
+    264
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "OUT_M",
+   "label_raw": "OUT-",
+   "kind": "output",
+   "bbox": [
+    466,
+    275,
+    478,
+    287
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "RSSI_IB",
+   "label_raw": "RSSI_IB",
+   "kind": "output",
+   "bbox": [
+    468,
+    137,
+    480,
+    149
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "RSSI_EB",
+   "label_raw": "RSSI_EB",
+   "kind": "output",
+   "bbox": [
+    466,
+    354,
+    478,
+    366
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "FILTER1_2",
+   "label_raw": "FILTER1/2",
+   "kind": "inout",
+   "bbox": [
+    57,
+    136,
+    69,
+    148
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [
+  {
+   "name": "VCCIN",
+   "label_raw": "VCC_IN",
+   "attached_to": [
+    "B1"
+   ],
+   "bbox": null
+  },
+  {
+   "name": "VCCOUT",
+   "label_raw": "VCC_OUT",
+   "attached_to": [
+    "B2",
+    "B3"
+   ],
+   "bbox": null
+  },
+  {
+   "name": "GND",
+   "label_raw": "GND",
+   "attached_to": [],
+   "bbox": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "IN",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E2",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E3",
+   "from": "B1",
+   "to": "B5",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E4",
+   "from": "B5",
+   "to": "B1",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E5",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E6",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E7",
+   "from": "B2",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E8",
+   "from": "B2",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E9",
+   "from": "B4",
+   "to": "B5",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E10",
+   "from": "B4",
+   "to": "B6",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E11",
+   "from": "B6",
+   "to": "B1",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E12",
+   "from": "B6",
+   "to": "RSSI_EB",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E13",
+   "from": "B4",
+   "to": "RSSI_IB",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E14",
+   "from": "B3",
+   "to": "OUT_P",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E15",
+   "from": "B3",
+   "to": "OUT_M",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [
+  [
+   "B1",
+   "B2",
+   "B4",
+   "B5",
+   "B6"
+  ]
+ ],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "Datasheet-style TIA with AGC. Functional-level annotation: the 220-ohm/capacitor supply filter is omitted; VCC_IN, VCC_OUT, GND are rails; Rf and the offset-cancellation current source are on the signal path. The voltage amplifier's differential outputs are two edges."
+ }
+}

@@ -1,0 +1,351 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc07",
+ "file": "images/tc07.png",
+ "image_size": [
+  1148,
+  728
+ ],
+ "kind": "ground_truth",
+ "source": "arxiv",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "Bandgap Reference Potentiostat",
+   "shape": "rect",
+   "bbox": [
+    12.5,
+    302.5,
+    207.5,
+    429.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "Current-Conveyor",
+   "shape": "rect",
+   "bbox": [
+    369.5,
+    314.5,
+    538.5,
+    427.5
+   ],
+   "parent": "S2",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "PTBTA (G_m1)",
+   "shape": "rect",
+   "bbox": [
+    607.5,
+    314.5,
+    780.5,
+    426.5
+   ],
+   "parent": "S2",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B4",
+   "label": "I-V (A)",
+   "shape": "rect",
+   "bbox": [
+    876.5,
+    318.5,
+    1015.5,
+    425.5
+   ],
+   "parent": "S2",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B5",
+   "label": "TA (G_m2)",
+   "shape": "rect",
+   "bbox": [
+    878.5,
+    486.5,
+    985.5,
+    593.5
+   ],
+   "parent": "S2",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B6",
+   "label": "PTBTA Control Circuit",
+   "shape": "rect",
+   "bbox": [
+    588.5,
+    91.5,
+    801.5,
+    212.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B7",
+   "label": null,
+   "shape": "component",
+   "bbox": [
+    260.0,
+    483.0,
+    320.0,
+    557.0
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B8",
+   "label": "R_Z",
+   "shape": "component",
+   "bbox": [
+    585.0,
+    420.0,
+    606.0,
+    470.0
+   ],
+   "parent": "S2",
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [
+  {
+   "id": "S1",
+   "label": "Glucose Sensor",
+   "shape": "rect",
+   "bbox": [
+    183.0,
+    440.0,
+    352.0,
+    637.0
+   ],
+   "parent": null,
+   "members": [
+    "B7"
+   ]
+  },
+  {
+   "id": "S2",
+   "label": "Readout (PTIA) circuit",
+   "shape": "rect",
+   "bbox": [
+    363.0,
+    288.0,
+    1077.0,
+    636.0
+   ],
+   "parent": null,
+   "members": [
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B8"
+   ]
+  }
+ ],
+ "ports": [
+  {
+   "id": "S_1",
+   "label_raw": "S_1",
+   "kind": "input",
+   "bbox": [
+    612,
+    52,
+    624,
+    64
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "S_2",
+   "label_raw": "S_2",
+   "kind": "input",
+   "bbox": [
+    647,
+    52,
+    659,
+    64
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "S_3",
+   "label_raw": "S_3",
+   "kind": "input",
+   "bbox": [
+    674,
+    52,
+    686,
+    64
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "S_N",
+   "label_raw": "S_n",
+   "kind": "input",
+   "bbox": [
+    762,
+    52,
+    774,
+    64
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "V_O",
+   "label_raw": "V_O",
+   "kind": "output",
+   "bbox": [
+    1106,
+    363,
+    1118,
+    375
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [
+  {
+   "name": "GND",
+   "label_raw": "GND",
+   "attached_to": [
+    "B7",
+    "B8"
+   ],
+   "bbox": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "S_1",
+   "to": "B6",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E2",
+   "from": "S_2",
+   "to": "B6",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E3",
+   "from": "S_3",
+   "to": "B6",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E4",
+   "from": "S_N",
+   "to": "B6",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E5",
+   "from": "B6",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E6",
+   "from": "B6",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E7",
+   "from": "B6",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E8",
+   "from": "B6",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E9",
+   "from": "B1",
+   "to": "B7",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E10",
+   "from": "B7",
+   "to": "B2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E11",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E12",
+   "from": "B2",
+   "to": "B8",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E13",
+   "from": "B3",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E14",
+   "from": "B5",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E15",
+   "from": "B4",
+   "to": "B5",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E16",
+   "from": "B4",
+   "to": "V_O",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [
+  [
+   "B4",
+   "B5"
+  ]
+ ],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "Glucose sensor readout. Two dashed subsystems. PTBTA and TA currents sum at the I-V input (a net with two drivers). Control lines C1..Cp are four parallel edges."
+ }
+}

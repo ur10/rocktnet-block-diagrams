@@ -1,0 +1,330 @@
+[
+ {
+  "image_id": "tc01",
+  "source": "handout",
+  "file": "Final Project Topic 1 - RoCktNet Extension.pdf, p.3",
+  "description": "Handout Fig. 1(a): three-stage operational amplifier (official example GT in the handout)",
+  "size": [
+   650,
+   433
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc02",
+  "source": "handout",
+  "file": "Final Project Topic 1 - RoCktNet Extension.pdf, p.3",
+  "description": "Handout Fig. 1(b): TIA with automatic gain control and feedback paths",
+  "size": [
+   527,
+   387
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc03",
+  "source": "arxiv",
+  "arxiv_id": "1405.0806v1",
+  "url": "https://arxiv.org/abs/1405.0806v1",
+  "page": 3,
+  "clip_pt": [
+   215.0,
+   69.86,
+   440.18,
+   214.18
+  ],
+  "zoom": 3.0,
+  "caption": "Fig. 2. The structure of proposed LDO.",
+  "size": [
+   676,
+   434
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc04",
+  "source": "arxiv",
+  "arxiv_id": "1607.05185v2",
+  "url": "https://arxiv.org/abs/1607.05185v2",
+  "page": 1,
+  "clip_pt": [
+   309.68,
+   426.88,
+   563.92,
+   511.68
+  ],
+  "zoom": 3.0,
+  "caption": "Fig. 1: Time Delay Tanlock Loop (TDTL) Architecture [1].",
+  "size": [
+   763,
+   256
+  ],
+  "tokens": "pdf_vector_text"
+ },
+ {
+  "image_id": "tc05",
+  "source": "arxiv",
+  "arxiv_id": "1802.07159v1",
+  "url": "https://arxiv.org/abs/1802.07159v1",
+  "page": 3,
+  "clip_pt": [
+   311.0,
+   404.86,
+   570.25,
+   531.54
+  ],
+  "zoom": 3.0,
+  "caption": "Fig. 8 Cascaded converter systems",
+  "size": [
+   778,
+   381
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc06",
+  "source": "arxiv",
+  "arxiv_id": "2001.03553v1",
+  "url": "https://arxiv.org/abs/2001.03553v1",
+  "page": 2,
+  "clip_pt": [
+   47.1,
+   603.0,
+   302.43,
+   720.41
+  ],
+  "zoom": 3.0,
+  "caption": "Fig. 4: Circuit schematic of a clock data recovery system.",
+  "size": [
+   767,
+   353
+  ],
+  "tokens": "pdf_vector_text"
+ },
+ {
+  "image_id": "tc07",
+  "source": "arxiv",
+  "arxiv_id": "2305.12503v1",
+  "url": "https://arxiv.org/abs/2305.12503v1",
+  "page": 3,
+  "clip_pt": [
+   114.85,
+   72.0,
+   497.15,
+   314.65
+  ],
+  "zoom": 3.0,
+  "caption": "Fig. 1: Block architecture for glucose level monitoring.",
+  "size": [
+   1148,
+   728
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc08",
+  "source": "arxiv",
+  "arxiv_id": "2311.06983v4",
+  "url": "https://arxiv.org/abs/2311.06983v4",
+  "page": 14,
+  "clip_pt": [
+   309.29,
+   50.81,
+   568.01,
+   110.61
+  ],
+  "zoom": 3.0,
+  "caption": "Fig. 28. Generic CTSD modulator with a CIFB structure with feedforward.",
+  "size": [
+   778,
+   180
+  ],
+  "tokens": "pdf_vector_text"
+ },
+ {
+  "image_id": "tc09",
+  "source": "arxiv",
+  "arxiv_id": "2505.09172v1",
+  "url": "https://arxiv.org/abs/2505.09172v1",
+  "page": 2,
+  "clip_pt": [
+   316.77,
+   50.46,
+   559.45,
+   125.91
+  ],
+  "zoom": 3.0,
+  "caption": "Fig. 2. A typical SAR ADC architecture, which is assumed in this work",
+  "size": [
+   729,
+   227
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc10",
+  "source": "arxiv",
+  "arxiv_id": "2511.06580v1",
+  "url": "https://arxiv.org/abs/2511.06580v1",
+  "page": 4,
+  "clip_pt": [
+   45.5,
+   52.61,
+   566.51,
+   165.69
+  ],
+  "zoom": 3.0,
+  "caption": "Fig. 5. Compressive sensing photoacoustic receiver imaging system diagram.",
+  "size": [
+   1564,
+   341
+  ],
+  "tokens": "pdf_vector_text"
+ },
+ {
+  "image_id": "tc11",
+  "source": "arxiv",
+  "arxiv_id": "2511.06580v1",
+  "url": "https://arxiv.org/abs/2511.06580v1",
+  "page": 5,
+  "clip_pt": [
+   45.5,
+   52.6,
+   566.51,
+   211.99
+  ],
+  "zoom": 3.0,
+  "caption": "Fig. 7. System diagram of the compressive sensing PA receiver (RX) chip.",
+  "size": [
+   1564,
+   479
+  ],
+  "tokens": "pdf_vector_text"
+ },
+ {
+  "image_id": "tc12",
+  "source": "wikimedia_commons",
+  "title": "File:Analog PLL (block diagram).PNG",
+  "page": "https://commons.wikimedia.org/wiki/File:Analog_PLL_(block_diagram).PNG",
+  "license": "CC BY 3.0",
+  "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Tosaka&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:To",
+  "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Analog_PLL_%28block_diagram%29.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "size": [
+   960,
+   400
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc13",
+  "source": "wikimedia_commons",
+  "title": "File:All Digital PLL (block diagram).PNG",
+  "page": "https://commons.wikimedia.org/wiki/File:All_Digital_PLL_(block_diagram).PNG",
+  "license": "CC BY 3.0",
+  "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Tosaka&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:To",
+  "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/All_Digital_PLL_%28block_diagram%29.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "size": [
+   960,
+   400
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc14",
+  "source": "wikimedia_commons",
+  "title": "File:PLL frequency synthesizer 2.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:PLL_frequency_synthesizer_2.svg",
+  "license": "CC0",
+  "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Chetvorno&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User",
+  "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/PLL_frequency_synthesizer_2.svg/1280px-PLL_frequency_synthesizer_2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "size": [
+   1280,
+   813
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc15",
+  "source": "wikimedia_commons",
+  "title": "File:Phase locked loop.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Phase_locked_loop.svg",
+  "license": "CC0",
+  "author": "<a href=\"//commons.wikimedia.org/wiki/User_talk:Chetvorno\" title=\"User talk:Chetvorno\">Chetvorno</a>",
+  "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Phase_locked_loop.svg/1280px-Phase_locked_loop.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "size": [
+   1280,
+   757
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc16",
+  "source": "wikimedia_commons",
+  "title": "File:Receiver with frequency synthesizer.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Receiver_with_frequency_synthesizer.svg",
+  "license": "CC0",
+  "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Chetvorno&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User",
+  "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Receiver_with_frequency_synthesizer.svg/1280px-Receiver_with_frequency_synthesizer.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "size": [
+   1280,
+   565
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc17",
+  "source": "wikimedia_commons",
+  "title": "File:SA ADC block diagram.png",
+  "page": "https://commons.wikimedia.org/wiki/File:SA_ADC_block_diagram.png",
+  "license": "CC BY-SA 2.5",
+  "author": "White Flye",
+  "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/SA_ADC_block_diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "size": [
+   1078,
+   864
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc18",
+  "source": "wikimedia_commons",
+  "title": "File:SMPS Block Diagram.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:SMPS_Block_Diagram.svg",
+  "license": "CC BY-SA 3.0",
+  "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dlrohrer2003\" title=\"User:Dlrohrer2003\">Dlrohrer2003</a>",
+  "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/SMPS_Block_Diagram.svg/1280px-SMPS_Block_Diagram.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "size": [
+   1280,
+   427
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc19",
+  "source": "wikimedia_commons",
+  "title": "File:Superheterodyne receiver block diagram.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Superheterodyne_receiver_block_diagram.svg",
+  "license": "CC0",
+  "author": "<a href=\"//commons.wikimedia.org/wiki/User_talk:Chetvorno\" title=\"User talk:Chetvorno\">Chetvorno</a>",
+  "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Superheterodyne_receiver_block_diagram.svg/1280px-Superheterodyne_receiver_block_diagram.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "size": [
+   1280,
+   453
+  ],
+  "tokens": "ocr"
+ },
+ {
+  "image_id": "tc20",
+  "source": "wikimedia_commons",
+  "title": "File:Double-conversion superheterodyne receiver block diagram.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Double-conversion_superheterodyne_receiver_block_diagram.svg",
+  "license": "CC0",
+  "author": "<a href=\"//commons.wikimedia.org/wiki/User_talk:Chetvorno\" title=\"User talk:Chetvorno\">Chetvorno</a>",
+  "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Double-conversion_superheterodyne_receiver_block_diagram.svg/1280px-Double-conversion_superheterodyne_receiver_block_diagram.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "size": [
+   1280,
+   299
+  ],
+  "tokens": "ocr"
+ }
+]

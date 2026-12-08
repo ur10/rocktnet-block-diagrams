@@ -1,0 +1,232 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc09",
+ "file": "images/tc09.png",
+ "image_size": [
+  729,
+  227
+ ],
+ "kind": "ground_truth",
+ "source": "arxiv",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "SW_S/H",
+   "shape": "component",
+   "bbox": [
+    85.0,
+    103.0,
+    129.0,
+    145.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "DAC_p",
+   "shape": "rect",
+   "bbox": [
+    166.5,
+    58.5,
+    267.5,
+    108.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "DAC_n",
+   "shape": "rect",
+   "bbox": [
+    166.5,
+    113.5,
+    267.5,
+    162.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B4",
+   "label": "Pre-amplifier",
+   "shape": "triangle",
+   "bbox": [
+    313.2,
+    63.2,
+    399.8,
+    157.8
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "B5",
+   "label": "Comparator",
+   "shape": "triangle",
+   "bbox": [
+    419.2,
+    62.2,
+    509.8,
+    159.8
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "B6",
+   "label": "SAR",
+   "shape": "rect",
+   "bbox": [
+    537.5,
+    84.5,
+    621.5,
+    139.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [],
+ "ports": [
+  {
+   "id": "IN",
+   "label_raw": "V_in",
+   "kind": "input",
+   "bbox": [
+    50,
+    108,
+    62,
+    120
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "V_IP",
+   "label_raw": "V_ip",
+   "kind": "input",
+   "bbox": [
+    50,
+    133,
+    62,
+    145
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "CODE",
+   "label_raw": "Code",
+   "kind": "output",
+   "bbox": [
+    646,
+    106,
+    658,
+    118
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "IN",
+   "to": "B1",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E2",
+   "from": "V_IP",
+   "to": "B1",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E3",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E4",
+   "from": "B1",
+   "to": "B3",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E5",
+   "from": "B2",
+   "to": "B4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E6",
+   "from": "B3",
+   "to": "B4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E7",
+   "from": "B4",
+   "to": "B5",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E8",
+   "from": "B4",
+   "to": "B5",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E9",
+   "from": "B5",
+   "to": "B6",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E10",
+   "from": "B6",
+   "to": "CODE",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E11",
+   "from": "B6",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E12",
+   "from": "B6",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [
+  [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6"
+  ]
+ ],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "CDAC / Pre-amplifier / Comparator are captions. The pre-amplifier's differential outputs are two edges; SAR feedback to the S/H switches is two control edges."
+ }
+}

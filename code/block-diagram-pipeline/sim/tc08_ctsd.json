@@ -1,0 +1,265 @@
+{
+ "diagram": "tc08",
+ "source": {
+  "paper": "arXiv:2311.06983v4 (A Different View of Sigma-Delta Modulators Under the Lens of Pulse Frequency Modulation)",
+  "structure": "Fig. 28, p.14: generic CTSD modulator, CIFB structure with feedforward (our test diagram tc08)"
+ },
+ "fs": 1000000.0,
+ "fs_note": "The paper normalizes time to the sampling period (integrator gains a_k * fs); behaviour is invariant to the absolute fs, 1 MHz is used for the run.",
+ "configs": {
+  "order3": {
+   "name": "tc08 instantiated at n = 3 with the paper's third-order single-bit example",
+   "specialize": {
+    "remove_nodes": [
+     "S4",
+     "A4",
+     "I4",
+     "C4",
+     "G4"
+    ],
+    "add_edges": [
+     [
+      "I3",
+      "Q"
+     ]
+    ],
+    "why": "n = 3: the figure's stage n coincides with stage 3, so the elided stages and stage n are dropped and I3 drives Q."
+   },
+   "evidence": [
+    {
+     "page": 7,
+     "quote": "reproduces the original system [25], where b1 = 0.05, b2 = 0.3 and b3 = 0.641 and all integrator gains are equal to fs (a1 = a2 = a3 = 1)"
+    },
+    {
+     "page": 7,
+     "figure": "Fig. 14(a)",
+     "reading": "the input enters only the first summer and there are no feedforward paths, so c1 = 1, c2 = c3 = 0"
+    },
+    {
+     "page": 14,
+     "figure": "Fig. 28",
+     "reading": "DAC feedback enters every summer with a minus sign"
+    }
+   ],
+   "blocks": {
+    "C1": {
+     "model": "gain",
+     "gain": 1.0
+    },
+    "C2": {
+     "model": "gain",
+     "gain": 0.0
+    },
+    "C3": {
+     "model": "gain",
+     "gain": 0.0
+    },
+    "G1": {
+     "model": "gain",
+     "gain": 0.05
+    },
+    "G2": {
+     "model": "gain",
+     "gain": 0.3
+    },
+    "G3": {
+     "model": "gain",
+     "gain": 0.641
+    },
+    "S1": {
+     "model": "summer",
+     "neg_from": [
+      "G1"
+     ]
+    },
+    "S2": {
+     "model": "summer",
+     "neg_from": [
+      "G2"
+     ]
+    },
+    "S3": {
+     "model": "summer",
+     "neg_from": [
+      "G3"
+     ]
+    },
+    "A1": {
+     "model": "gain",
+     "gain": 1.0
+    },
+    "A2": {
+     "model": "gain",
+     "gain": 1.0
+    },
+    "A3": {
+     "model": "gain",
+     "gain": 1.0
+    },
+    "I1": {
+     "model": "integrator",
+     "a": 1.0
+    },
+    "I2": {
+     "model": "integrator",
+     "a": 1.0
+    },
+    "I3": {
+     "model": "integrator",
+     "a": 1.0
+    },
+    "Q": {
+     "model": "comparator"
+    },
+    "SMP": {
+     "model": "sampler"
+    },
+    "DAC": {
+     "model": "dac",
+     "levels": [
+      -1.0,
+      1.0
+     ]
+    }
+   },
+   "claims": [
+    {
+     "id": "noise_shaping",
+     "text": "third-order noise shaping (in-band quantization noise rises at 60 dB/decade)",
+     "order": 3
+    },
+    {
+     "id": "peak_sqnr_near_fs",
+     "page": 7,
+     "text": "state variables scaled so the peak SQNR is reached close to full scale"
+    },
+    {
+     "id": "single_bit_stable",
+     "page": 7,
+     "text": "keeps single-bit behaviour (stable loop, bounded integrator states)"
+    }
+   ],
+   "full_scale": 0.05,
+   "full_scale_derivation": "Fig. 14(a): x(t) enters the first summer with unit gain and the DAC (levels +/-1) returns through b1 = 0.05, so the first integrator stays bounded only for |x| < b1 * V_DAC = 0.05; 0 dBFS = 0.05."
+  },
+  "order2": {
+   "name": "tc08 instantiated at n = 2 with the paper's standard second-order single-bit coefficients",
+   "specialize": {
+    "remove_nodes": [
+     "S3",
+     "A3",
+     "I3",
+     "C3",
+     "G3",
+     "S4",
+     "A4",
+     "I4",
+     "C4",
+     "G4"
+    ],
+    "add_edges": [
+     [
+      "I2",
+      "Q"
+     ]
+    ],
+    "why": "n = 2: stages 3..n are dropped and I2 drives Q."
+   },
+   "evidence": [
+    {
+     "page": 6,
+     "quote": "single-bit second-order Sigma-Delta modulator ... with the standard coefficients (a1 = a2 = b1 = 1, b2 = 3/2, xm = 1)"
+    },
+    {
+     "page": 6,
+     "figure": "Fig. 10(a)/12",
+     "reading": "input only into the first summer: c1 = 1, c2 = 0; DAC feedback negative"
+    }
+   ],
+   "blocks": {
+    "C1": {
+     "model": "gain",
+     "gain": 1.0
+    },
+    "C2": {
+     "model": "gain",
+     "gain": 0.0
+    },
+    "G1": {
+     "model": "gain",
+     "gain": 1.0
+    },
+    "G2": {
+     "model": "gain",
+     "gain": 1.5
+    },
+    "S1": {
+     "model": "summer",
+     "neg_from": [
+      "G1"
+     ]
+    },
+    "S2": {
+     "model": "summer",
+     "neg_from": [
+      "G2"
+     ]
+    },
+    "A1": {
+     "model": "gain",
+     "gain": 1.0
+    },
+    "A2": {
+     "model": "gain",
+     "gain": 1.0
+    },
+    "I1": {
+     "model": "integrator",
+     "a": 1.0
+    },
+    "I2": {
+     "model": "integrator",
+     "a": 1.0
+    },
+    "Q": {
+     "model": "comparator"
+    },
+    "SMP": {
+     "model": "sampler"
+    },
+    "DAC": {
+     "model": "dac",
+     "levels": [
+      -1.0,
+      1.0
+     ]
+    }
+   },
+   "claims": [
+    {
+     "id": "noise_shaping",
+     "text": "second-order noise shaping (40 dB/decade)",
+     "order": 2
+    },
+    {
+     "id": "single_bit_stable",
+     "page": 6,
+     "text": "single-bit second-order modulator operates (stable loop, bounded states)"
+    }
+   ],
+   "full_scale": 1.0,
+   "full_scale_derivation": "b1 = 1 with DAC levels +/-1: 0 dBFS = 1."
+  }
+ },
+ "ports": {
+  "x(t)": {
+   "model": "sine"
+  },
+  "f_s": {
+   "model": "clock"
+  },
+  "y_SD[n]": {
+   "model": "probe"
+  }
+ }
+}

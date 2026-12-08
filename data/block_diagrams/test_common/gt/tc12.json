@@ -1,0 +1,172 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc12",
+ "file": "images/tc12.png",
+ "image_size": [
+  960,
+  400
+ ],
+ "kind": "ground_truth",
+ "source": "wikimedia_commons",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "PFD",
+   "shape": "rect",
+   "bbox": [
+    170.5,
+    93.5,
+    344.5,
+    196.5
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "Analog Filter",
+   "shape": "rect",
+   "bbox": [
+    386.5,
+    95.5,
+    560.5,
+    195.5
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "VCO",
+   "shape": "rect",
+   "bbox": [
+    604.5,
+    93.5,
+    777.5,
+    196.5
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B4",
+   "label": "Frequency divider",
+   "shape": "rect",
+   "bbox": [
+    331.5,
+    251.5,
+    605.5,
+    333.5
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [
+  {
+   "id": "S1",
+   "label": "Analog PLL",
+   "shape": "rect",
+   "bbox": [
+    17.5,
+    44.5,
+    934.5,
+    374.5
+   ],
+   "parent": null,
+   "members": [
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+   ]
+  }
+ ],
+ "ports": [
+  {
+   "id": "IN",
+   "label_raw": "Input",
+   "kind": "input",
+   "bbox": [
+    34,
+    123,
+    46,
+    135
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "OUT",
+   "label_raw": "Output",
+   "kind": "output",
+   "bbox": [
+    902,
+    139,
+    914,
+    151
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "IN",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E2",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E3",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E4",
+   "from": "B3",
+   "to": "OUT",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E5",
+   "from": "B3",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E6",
+   "from": "B4",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [
+  [
+   "B1",
+   "B2",
+   "B3",
+   "B4"
+  ]
+ ],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": ""
+ }
+}

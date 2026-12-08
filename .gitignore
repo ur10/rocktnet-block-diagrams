@@ -1,0 +1,3 @@
+# generated block-diagram data (Part B); only the common test set is versioned
+data/block_diagrams/*
+!data/block_diagrams/test_common/

@@ -1,0 +1,119 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc05",
+ "file": "images/tc05.png",
+ "image_size": [
+  778,
+  381
+ ],
+ "kind": "ground_truth",
+ "source": "arxiv",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "V_in1",
+   "shape": "component",
+   "bbox": [
+    66.0,
+    172.0,
+    110.0,
+    197.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "Converter 1",
+   "shape": "rect",
+   "bbox": [
+    151.5,
+    97.5,
+    353.5,
+    270.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "Converter 2",
+   "shape": "rect",
+   "bbox": [
+    471.5,
+    97.5,
+    673.5,
+    270.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B4",
+   "label": "Load",
+   "shape": "rect",
+   "bbox": [
+    714.5,
+    123.5,
+    740.5,
+    238.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [],
+ "ports": [],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E2",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E3",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E4",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E5",
+   "from": "B3",
+   "to": "B4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E6",
+   "from": "B3",
+   "to": "B4",
+   "direction_evidence": "implicit"
+  }
+ ],
+ "feedback_loops": [],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "Power-flow diagram: every two-wire connection is two parallel edges; directions implied by the source on the left and the load on the right."
+ }
+}

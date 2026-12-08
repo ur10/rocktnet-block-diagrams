@@ -1,0 +1,214 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc17",
+ "file": "images/tc17.png",
+ "image_size": [
+  1078,
+  864
+ ],
+ "kind": "ground_truth",
+ "source": "wikimedia_commons",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "SAR",
+   "shape": "rect",
+   "bbox": [
+    300.5,
+    28.5,
+    722.5,
+    198.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "DAC",
+   "shape": "rect",
+   "bbox": [
+    300.5,
+    353.5,
+    720.5,
+    521.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "S/H",
+   "shape": "rect",
+   "bbox": [
+    462.5,
+    727.5,
+    584.5,
+    849.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B4",
+   "label": "Comparator",
+   "shape": "triangle",
+   "bbox": [
+    818.6,
+    647.6,
+    973.4,
+    827.4
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [],
+ "ports": [
+  {
+   "id": "CLOCK",
+   "label_raw": "Clock",
+   "kind": "input",
+   "bbox": [
+    144,
+    107,
+    156,
+    119
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "EOC",
+   "label_raw": "EOC",
+   "kind": "output",
+   "bbox": [
+    846,
+    80,
+    858,
+    92
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "V_REF",
+   "label_raw": "V_REF",
+   "kind": "input",
+   "bbox": [
+    144,
+    431,
+    156,
+    443
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "IN",
+   "label_raw": "V_IN",
+   "kind": "input",
+   "bbox": [
+    346,
+    783,
+    358,
+    795
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "CLOCK",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E2",
+   "from": "B1",
+   "to": "EOC",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E3",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E4",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E5",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E6",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E7",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E8",
+   "from": "V_REF",
+   "to": "B2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E9",
+   "from": "IN",
+   "to": "B3",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E10",
+   "from": "B3",
+   "to": "B4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E11",
+   "from": "B2",
+   "to": "B4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E12",
+   "from": "B4",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [
+  [
+   "B1",
+   "B2",
+   "B4"
+  ]
+ ],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "The SAR-to-DAC bus is five drawn bit lines (D_N-1, D_N-2, D_2, D_1, D_0; the gap implies more)."
+ }
+}

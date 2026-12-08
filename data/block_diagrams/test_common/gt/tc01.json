@@ -1,0 +1,160 @@
+{
+ "schema_version": "0.1",
+ "image_id": "tc01",
+ "file": "images/tc01.png",
+ "image_size": [
+  650,
+  433
+ ],
+ "kind": "ground_truth",
+ "source": "handout",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "Differential amplifier",
+   "shape": "rect",
+   "bbox": [
+    186.5,
+    193.5,
+    274.5,
+    244.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "Voltage amplifier",
+   "shape": "rect",
+   "bbox": [
+    284.5,
+    193.5,
+    372.5,
+    244.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "Output amplifier",
+   "shape": "rect",
+   "bbox": [
+    382.5,
+    193.5,
+    459.5,
+    244.5
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [],
+ "ports": [
+  {
+   "id": "IN_MINUS",
+   "label_raw": "Inverting input",
+   "kind": "input",
+   "bbox": [
+    97,
+    117,
+    109,
+    129
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "IN_PLUS",
+   "label_raw": "Non-inverting input",
+   "kind": "input",
+   "bbox": [
+    97,
+    309,
+    109,
+    321
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "OUT",
+   "label_raw": "Output",
+   "kind": "output",
+   "bbox": [
+    543,
+    213,
+    555,
+    225
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [
+  {
+   "name": "VCC",
+   "label_raw": "+V_CC",
+   "attached_to": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "bbox": null
+  },
+  {
+   "name": "VEE",
+   "label_raw": "-V_EE",
+   "attached_to": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "bbox": null
+  }
+ ],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "IN_MINUS",
+   "to": "B1",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E2",
+   "from": "IN_PLUS",
+   "to": "B1",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E3",
+   "from": "B1",
+   "to": "B2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E4",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E5",
+   "from": "B3",
+   "to": "OUT",
+   "direction_evidence": "implicit"
+  }
+ ],
+ "feedback_loops": [],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "Handout example; matches the handout's ground truth (blocks, edges, rails VCC/VEE). The op-amp triangle outline is not annotated as a subsystem, as in the handout."
+ }
+}
