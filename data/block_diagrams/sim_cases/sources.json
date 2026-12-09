@@ -1,0 +1,12 @@
+[
+ {"image_id": "sc01", "source": "arxiv", "arxiv": "2104.13618v1", "page": 2,
+  "caption": "Fig. 2: The CRFF Architecture of the proposed CT ΔΣ modulator",
+  "title": "Systematic high-level design of a fifth order Continuous-Time CRFF Delta Sigma ADC",
+  "license": "CC BY-NC-ND 4.0", "url": "https://arxiv.org/abs/2104.13618",
+  "clip_pt": [317.75, 47.22, 557.94, 156.79], "zoom": 3.0, "text_tokens": "ocr"},
+ {"image_id": "sc02", "source": "arxiv", "arxiv": "2608.19473", "page": 2,
+  "caption": "Figure 1: Block diagram for PSEC6",
+  "title": "PSEC6: an 8-Channel 40 GSa/s Waveform Sampling ASIC in TSMC 65nm with 10.24 GHz PLL",
+  "license": "CC BY 4.0", "url": "https://arxiv.org/abs/2608.19473",
+  "clip_pt": [33.61, 77.22, 561.66, 426.04], "zoom": 3.0, "text_tokens": "ocr"}
+]

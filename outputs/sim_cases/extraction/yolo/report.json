@@ -1,0 +1,315 @@
+{
+ "aggregate": {
+  "n_images": 2,
+  "blocks": {
+   "tp": 21,
+   "fp": 11,
+   "fn": 21,
+   "precision": 0.6562,
+   "recall": 0.5,
+   "f1": 0.5676,
+   "macro_f1": 0.5773
+  },
+  "ports": {
+   "tp": 4,
+   "fp": 2,
+   "fn": 3,
+   "precision": 0.6667,
+   "recall": 0.5714,
+   "f1": 0.6154,
+   "macro_f1": 0.5834
+  },
+  "subsystems": {
+   "tp": 0,
+   "fp": 2,
+   "fn": 4,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "macro_f1": 0.5
+  },
+  "rails": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "macro_f1": 1.0
+  },
+  "edges_directed": {
+   "tp": 9,
+   "fp": 10,
+   "fn": 60,
+   "precision": 0.4737,
+   "recall": 0.1304,
+   "f1": 0.2045,
+   "macro_f1": 0.2021,
+   "f1_ci95": [
+    0.093,
+    0.3111
+   ]
+  },
+  "edges_undirected": {
+   "tp": 10,
+   "fp": 9,
+   "fn": 59,
+   "precision": 0.5263,
+   "recall": 0.1449,
+   "f1": 0.2273,
+   "macro_f1": 0.2243
+  },
+  "shape_acc": 1.0,
+  "orientation_acc": null,
+  "port_kind_acc": 0.8334,
+  "block_label_acc": 0.9546,
+  "parent_acc": 0.5,
+  "direction_acc": 0.9375,
+  "block_label_cer": 0.0018,
+  "direction_by_source": {
+   "arrowhead": {
+    "n": 8,
+    "correct": 8,
+    "acc": 1.0
+   },
+   "side_consistency": {
+    "n": 1,
+    "correct": 1,
+    "acc": 1.0
+   },
+   "layout": {
+    "n": 1,
+    "correct": 0,
+    "acc": 0.0
+   }
+  },
+  "direction_by_gt_evidence": {
+   "explicit": {
+    "n": 10,
+    "correct": 9,
+    "acc": 0.9
+   }
+  },
+  "pred_edges_by_source": {
+   "port_label": 1,
+   "arrowhead": 12,
+   "layout": 3,
+   "side_consistency": 3
+  },
+  "fn_edge_errors": {
+   "detection": 51,
+   "path_tracing": 6,
+   "port_association": 2,
+   "direction": 1
+  },
+  "fp_edge_errors": {
+   "spurious_node": 7,
+   "port_association": 2,
+   "direction": 1
+  },
+  "graph_exact_rate": 0.0,
+  "topology_isomorphic_rate": 0.0,
+  "graph_edit_distance_norm": 0.9014,
+  "loop_recall": 0.0,
+  "missing_predictions": []
+ },
+ "per_image": [
+  {
+   "image_id": "sc01",
+   "blocks": {
+    "tp": 10,
+    "fp": 4,
+    "fn": 17,
+    "precision": 0.7143,
+    "recall": 0.3704,
+    "f1": 0.4878
+   },
+   "ports": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.5,
+    "recall": 0.5,
+    "f1": 0.5
+   },
+   "shape_acc": 1.0,
+   "orientation_acc": null,
+   "port_kind_acc": 1.0,
+   "block_label_acc": 1.0,
+   "block_label_cer": 0.0,
+   "n_block_labels": 2,
+   "subsystems": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "parent_acc": 1.0,
+   "rails": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "edges_directed": {
+    "tp": 2,
+    "fp": 5,
+    "fn": 34,
+    "precision": 0.2857,
+    "recall": 0.0556,
+    "f1": 0.093
+   },
+   "edges_undirected": {
+    "tp": 2,
+    "fp": 5,
+    "fn": 34,
+    "precision": 0.2857,
+    "recall": 0.0556,
+    "f1": 0.093
+   },
+   "direction_acc": 1.0,
+   "direction_by_source": {
+    "arrowhead": {
+     "n": 2,
+     "correct": 2
+    }
+   },
+   "direction_by_gt_evidence": {
+    "explicit": {
+     "n": 2,
+     "correct": 2
+    }
+   },
+   "pred_edges_by_source": {
+    "port_label": 1,
+    "arrowhead": 5,
+    "layout": 1
+   },
+   "ambiguous_pred_edges": 0,
+   "fn_edge_errors": {
+    "detection": 32,
+    "path_tracing": 2
+   },
+   "fp_edge_errors": {
+    "spurious_node": 4,
+    "port_association": 1
+   },
+   "graph_exact": false,
+   "graph_edit_distance": 62,
+   "graph_edit_distance_norm": 0.9538,
+   "topology_isomorphic": false,
+   "loops": {
+    "n": 1,
+    "recovered": 0
+   }
+  },
+  {
+   "image_id": "sc02",
+   "blocks": {
+    "tp": 11,
+    "fp": 7,
+    "fn": 4,
+    "precision": 0.6111,
+    "recall": 0.7333,
+    "f1": 0.6667
+   },
+   "ports": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.75,
+    "recall": 0.6,
+    "f1": 0.6667
+   },
+   "shape_acc": 1.0,
+   "orientation_acc": null,
+   "port_kind_acc": 0.6667,
+   "block_label_acc": 0.9091,
+   "block_label_cer": 0.0036,
+   "n_block_labels": 11,
+   "subsystems": {
+    "tp": 0,
+    "fp": 2,
+    "fn": 4,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "parent_acc": 0.0,
+   "rails": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "edges_directed": {
+    "tp": 7,
+    "fp": 5,
+    "fn": 26,
+    "precision": 0.5833,
+    "recall": 0.2121,
+    "f1": 0.3111
+   },
+   "edges_undirected": {
+    "tp": 8,
+    "fp": 4,
+    "fn": 25,
+    "precision": 0.6667,
+    "recall": 0.2424,
+    "f1": 0.3556
+   },
+   "direction_acc": 0.875,
+   "direction_by_source": {
+    "arrowhead": {
+     "n": 6,
+     "correct": 6
+    },
+    "side_consistency": {
+     "n": 1,
+     "correct": 1
+    },
+    "layout": {
+     "n": 1,
+     "correct": 0
+    }
+   },
+   "direction_by_gt_evidence": {
+    "explicit": {
+     "n": 8,
+     "correct": 7
+    }
+   },
+   "pred_edges_by_source": {
+    "arrowhead": 7,
+    "layout": 2,
+    "side_consistency": 3
+   },
+   "ambiguous_pred_edges": 0,
+   "fn_edge_errors": {
+    "path_tracing": 4,
+    "detection": 19,
+    "port_association": 2,
+    "direction": 1
+   },
+   "fp_edge_errors": {
+    "spurious_node": 3,
+    "direction": 1,
+    "port_association": 1
+   },
+   "graph_exact": false,
+   "graph_edit_distance": 45,
+   "graph_edit_distance_norm": 0.8491,
+   "topology_isomorphic": false,
+   "loops": {
+    "n": 1,
+    "recovered": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,585 @@
+{
+ "schema_version": "0.1",
+ "image_id": "sc02",
+ "file": "images/sc02.png",
+ "image_size": [
+  1585,
+  1048
+ ],
+ "kind": "ground_truth",
+ "source": "arxiv",
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "Digital Control",
+   "shape": "rect",
+   "bbox": [
+    178.0,
+    266.0,
+    366.0,
+    388.0
+   ],
+   "parent": "S1",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B2",
+   "label": "Discriminator",
+   "shape": "rect",
+   "bbox": [
+    624.0,
+    410.0,
+    824.0,
+    482.0
+   ],
+   "parent": "S4",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B3",
+   "label": "Logic",
+   "shape": "rect",
+   "bbox": [
+    858.0,
+    486.0,
+    1013.0,
+    553.0
+   ],
+   "parent": "S4",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B4",
+   "label": "Readout Logic",
+   "shape": "rect",
+   "bbox": [
+    1070.0,
+    418.0,
+    1358.0,
+    524.0
+   ],
+   "parent": "S2",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B5",
+   "label": "Fast Bank 1: 64 samples @ 40GHz",
+   "shape": "rect",
+   "bbox": [
+    630.0,
+    624.0,
+    1188.0,
+    688.0
+   ],
+   "parent": "S2",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B6",
+   "label": "Fast Bank 2: 64 samples @ 40GHz",
+   "shape": "rect",
+   "bbox": [
+    630.0,
+    686.0,
+    1188.0,
+    748.0
+   ],
+   "parent": "S2",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B7",
+   "label": "Fast Bank 3: 64 samples @ 40GHz",
+   "shape": "rect",
+   "bbox": [
+    630.0,
+    748.0,
+    1188.0,
+    810.0
+   ],
+   "parent": "S2",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B8",
+   "label": "Fast Bank 4: 64 samples @ 40GHz",
+   "shape": "rect",
+   "bbox": [
+    630.0,
+    810.0,
+    1188.0,
+    870.0
+   ],
+   "parent": "S2",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B9",
+   "label": "Slow Bank: 1024 samples @ 5GHz",
+   "shape": "rect",
+   "bbox": [
+    630.0,
+    870.0,
+    1188.0,
+    958.0
+   ],
+   "parent": "S2",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B10",
+   "label": "LPF",
+   "shape": "rect",
+   "bbox": [
+    192.0,
+    570.0,
+    296.0,
+    644.0
+   ],
+   "parent": "S3",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B11",
+   "label": "10.24 GHz VCO",
+   "shape": "rect",
+   "bbox": [
+    332.0,
+    544.0,
+    458.0,
+    670.0
+   ],
+   "parent": "S3",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B12",
+   "label": "CML Divide by 2",
+   "shape": "rect",
+   "bbox": [
+    330.0,
+    700.0,
+    458.0,
+    836.0
+   ],
+   "parent": "S3",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B13",
+   "label": "CP",
+   "shape": "rect",
+   "bbox": [
+    192.0,
+    730.0,
+    296.0,
+    804.0
+   ],
+   "parent": "S3",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B14",
+   "label": "PFD",
+   "shape": "rect",
+   "bbox": [
+    192.0,
+    890.0,
+    296.0,
+    964.0
+   ],
+   "parent": "S3",
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B15",
+   "label": "Divide by 32",
+   "shape": "rect",
+   "bbox": [
+    330.0,
+    880.0,
+    458.0,
+    970.0
+   ],
+   "parent": "S3",
+   "orientation": null,
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [
+  {
+   "id": "S1",
+   "label": "PSEC6",
+   "shape": "rect",
+   "bbox": [
+    178.0,
+    143.0,
+    1417.0,
+    1027.0
+   ],
+   "parent": null,
+   "members": [
+    "B1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "id": "S2",
+   "label": "Channel x8",
+   "shape": "rect",
+   "bbox": [
+    460.0,
+    217.0,
+    1417.0,
+    1027.0
+   ],
+   "parent": "S1",
+   "members": [
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "S4"
+   ]
+  },
+  {
+   "id": "S3",
+   "label": "10.24 GHz PLL",
+   "shape": "rect",
+   "bbox": [
+    178.0,
+    490.0,
+    460.0,
+    1027.0
+   ],
+   "parent": "S1",
+   "members": [
+    "B10",
+    "B11",
+    "B12",
+    "B13",
+    "B14",
+    "B15"
+   ]
+  },
+  {
+   "id": "S4",
+   "label": "Trigger Generation",
+   "shape": "rect",
+   "bbox": [
+    625.0,
+    333.0,
+    1030.0,
+    560.0
+   ],
+   "parent": "S2",
+   "members": [
+    "B2",
+    "B3"
+   ]
+  }
+ ],
+ "ports": [
+  {
+   "id": "SPI_INTERFACE",
+   "label_raw": "SPI Interface",
+   "kind": "inout",
+   "bbox": [
+    52,
+    320,
+    64,
+    332
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "INPUT_X8",
+   "label_raw": "Input x8",
+   "kind": "input",
+   "bbox": [
+    52,
+    446,
+    64,
+    458
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "160_MHZ_REFERENCE_CLOCK",
+   "label_raw": "160 MHz Reference Clock",
+   "kind": "input",
+   "bbox": [
+    54,
+    921,
+    66,
+    933
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "SAMPLED_VOLTAGE_X8",
+   "label_raw": "Sampled Voltage x8",
+   "kind": "output",
+   "bbox": [
+    1494,
+    431,
+    1506,
+    443
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "TIMESTAMP_READ_X8",
+   "label_raw": "Timestamp Read x8",
+   "kind": "output",
+   "bbox": [
+    1492,
+    496,
+    1504,
+    508
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "SPI_INTERFACE",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E2",
+   "from": "B1",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E3",
+   "from": "INPUT_X8",
+   "to": "B2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E4",
+   "from": "INPUT_X8",
+   "to": "B5",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E5",
+   "from": "INPUT_X8",
+   "to": "B6",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E6",
+   "from": "INPUT_X8",
+   "to": "B7",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E7",
+   "from": "INPUT_X8",
+   "to": "B8",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E8",
+   "from": "INPUT_X8",
+   "to": "B9",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E9",
+   "from": "B2",
+   "to": "B3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E10",
+   "from": "B3",
+   "to": "B5",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E11",
+   "from": "B3",
+   "to": "B6",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E12",
+   "from": "B3",
+   "to": "B7",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E13",
+   "from": "B3",
+   "to": "B8",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E14",
+   "from": "B3",
+   "to": "B9",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E15",
+   "from": "B12",
+   "to": "B5",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E16",
+   "from": "B12",
+   "to": "B6",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E17",
+   "from": "B12",
+   "to": "B7",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E18",
+   "from": "B12",
+   "to": "B8",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E19",
+   "from": "B12",
+   "to": "B9",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E20",
+   "from": "160_MHZ_REFERENCE_CLOCK",
+   "to": "B14",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E21",
+   "from": "B14",
+   "to": "B13",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E22",
+   "from": "B13",
+   "to": "B10",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E23",
+   "from": "B10",
+   "to": "B11",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E24",
+   "from": "B11",
+   "to": "B12",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E25",
+   "from": "B12",
+   "to": "B15",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E26",
+   "from": "B15",
+   "to": "B14",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E27",
+   "from": "B5",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E28",
+   "from": "B6",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E29",
+   "from": "B7",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E30",
+   "from": "B8",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E31",
+   "from": "B9",
+   "to": "B4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E32",
+   "from": "B4",
+   "to": "SAMPLED_VOLTAGE_X8",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E33",
+   "from": "B4",
+   "to": "TIMESTAMP_READ_X8",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [
+  [
+   "B10",
+   "B11",
+   "B12",
+   "B13",
+   "B14",
+   "B15"
+  ]
+ ],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "Chip-level diagram with nested subsystems: PSEC6 contains the 10.24 GHz PLL and 'Channel x8', which contains Trigger Generation. The colour legend at the top is not part of the circuit. The impedance-matched termination is a shunt to ground, not on the signal path, so it is omitted. The double-headed SPI arrow is annotated as one edge into Digital Control. The 5 GHz clock from the divide-by-2 and the input signal each fan out to all five banks; the bank outputs share one wire up to Readout Logic."
+ }
+}

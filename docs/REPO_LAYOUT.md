@@ -6,6 +6,7 @@ requirements.txt                Python packages (tested versions)
 docs/                           the documentation in the README's table, and its figures
 outputs/                        the runs behind every reported number (see below)
 data/block_diagrams/test_common/  the common real test set
+data/block_diagrams/sim_cases/    two more diagrams whose papers state every block value (simulation case studies)
 code/block-diagram-pipeline/    the code
 ```
 
@@ -26,8 +27,8 @@ code/block-diagram-pipeline/    the code
 | `bdp/schema.py`, `bdp/common.py` | the graph JSON Schema ([SCHEMA.md](SCHEMA.md)) and shared definitions |
 | `bdp/spice.py`, `bdp/behavioral.py` | SPICE skeleton export; behavioral XSPICE netlists |
 | `bdp/viz.py` | overlay drawings |
-| `sim/tc08_ctsd.json` | the parameter sheet for tc08, every value quoted with its page |
-| `annotation/` | test-set ground truth (`test_common_spec.py`), its builder, checks, drafting views and the review PDF generator |
+| `sim/tc08_ctsd.json`, `sim/sc01_crff.json`, `sim/sc02_psec6_pll.json` | the parameter sheets of the three simulated diagrams, every value quoted with its page |
+| `annotation/` | ground truth of the test set (`test_common_spec.py`) and the simulation cases (`sim_cases_spec.py`), the builder, checks, drafting views and the review PDF generator |
 | `tools/harvest_pdf_figures.py` | crops block-diagram figures from paper PDFs, with their exact PDF text |
 | `scripts/` | `reproduce_synthetic.sh`, `eval_test_common.sh`, `after_training.sh` and `make_report.py` ([REPRODUCE.md](REPRODUCE.md)) |
 | `results/` | markdown summaries written by the scripts |
@@ -45,6 +46,8 @@ code/block-diagram-pipeline/    the code
 | `excluded/` | the two dropped candidates (tc03, tc11) |
 | `README.md` | the test set's sources, conventions and checking procedure |
 
+`data/block_diagrams/sim_cases/` has the same layout (`images/`, `tokens/`, `gt/`, `sources.json`, `README.md`) for sc01 and sc02.
+
 ## `outputs/`
 
 | path | contents |
@@ -55,6 +58,7 @@ code/block-diagram-pipeline/    the code
 | `test_common_v1_frozen/` | `report.json` of the frozen v1 runs (GT boxes, YOLO epoch-16 checkpoint, contour) |
 | `spice/{gt_graphs,yolo_graphs}/` | SPICE skeletons of each test diagram and `ngspice_check.json` |
 | `sim_tc08/` | the tc08 netlists, measured results, claim verdicts and plots |
+| `sim_cases/` | the two simulation case studies: `extraction/` (graphs and scores from GT boxes, YOLO and contour, plus `scores.csv`), `sim_sc01/` and `sim_sc02/` (simulation from the GT graph), and `*_from_*_graph/` (the attempts from extracted graphs) |
 
 `yolo` is the final YOLO weights. The v1 code is not kept separately: the current code is v3, so v1 numbers come
 from these saved reports.

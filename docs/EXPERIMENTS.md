@@ -9,6 +9,7 @@
 | synthetic dev | 200 | 0–199 | all rule and threshold tuning |
 | synthetic held-out | 300 | 100,000–100,299 | reporting only |
 | common test set (real) | 18 | — | reporting only ([README](../data/block_diagrams/test_common/README.md)) |
+| simulation case studies (real) | 2 | — | simulation and structure, reported separately ([README](../data/block_diagrams/sim_cases/README.md)) |
 
 The four synthetic splits never share a seed. The real test set has 7 arXiv paper figures, 9 Wikimedia Commons
 diagrams and the handout's Fig. 1(a) and 1(b): 134 blocks, 200 signal edges (128 with an arrowhead or port pin
@@ -50,5 +51,7 @@ though intermediate checkpoints scored between 0.44 and 0.52 directed-edge F1 on
 
 ## Simulation
 
-The test diagrams were checked for stated block values. Only tc08's source paper states them. Its claims and the numeric
-pass/fail thresholds were written down before the runs ([SIMULATION.md](SIMULATION.md)).
+The test diagrams were checked for stated block values, and only tc08's source paper states them. Two more papers
+that state every block value were then chosen as simulation case studies: a fifth-order CRFF delta-sigma modulator
+(sc01) and the PSEC6 chip's charge-pump PLL (sc02). For each of the three, the paper's claims and the numeric
+pass/fail thresholds were written into the parameter sheet before the ngspice runs ([SIMULATION.md](SIMULATION.md)).

@@ -1,0 +1,132 @@
+* behavioral netlist (discrete time): sc01: fifth-order CRFF modulator with the coefficients of Table II, 3-bit quantizer
+* parameters from arXiv:2104.13618v1 (Systematic high-level design of a fifth order Continuous-Time CRFF Delta Sigma ADC)
+.model swm sw(vt=0.5 vh=0 ron=1 roff=1e12)
+V_phS phS 0 PULSE(0 1 0 1e-09 1e-09 6e-08 1e-06)
+V_phQ phQ 0 PULSE(0 1 1e-07 1e-09 1e-09 4e-07 1e-06)
+V_phUA phUA 0 PULSE(0 1 2e-07 1e-09 1e-09 1.3e-07 1e-06)
+V_phTA phTA 0 PULSE(0 1 3.8e-07 1e-09 1e-09 1.3e-07 1e-06)
+V_phUB phUB 0 PULSE(0 1 5.6e-07 1e-09 1e-09 1.3e-07 1e-06)
+V_phTB phTB 0 PULSE(0 1 7.4e-07 1e-09 1e-09 1.3e-07 1e-06)
+A_clkq [phQ] [clkq] clkbr
+.model clkbr adc_bridge(in_low=0.5 in_high=0.5 rise_delay=1e-09 fall_delay=1e-09)
+V_IN_raw n_IN_raw 0 SIN(0 0.7 54809.5703)
+S_IN n_IN_raw n_IN_m phS 0 swm
+C_IN n_IN_m 0 1p IC=0
+B_IN n_IN 0 V=v(n_IN_m)
+A_SUM1 [n_B1 n_C1] n_SUM1 s_SUM1
+.model s_SUM1 summer(in_gain=[1.0 -1.0])
+B_INT1_t n_INT1_t 0 V=v(n_INT1)+v(n_SUM1)
+S_INT1_m n_INT1_t n_INT1_m phUA 0 swm
+C_INT1_m n_INT1_m 0 1p IC=0
+B_INT1_b n_INT1_b 0 V=v(n_INT1_m)
+S_INT1_s n_INT1_b n_INT1_s phTA 0 swm
+C_INT1_s n_INT1_s 0 1p IC=0
+B_INT1 n_INT1 0 V=v(n_INT1_s)
+A_C2 n_INT1 n_C2 g_C2
+.model g_C2 gain(gain=1.1023)
+A_SUM2 [n_C2 n_G1] n_SUM2 s_SUM2
+.model s_SUM2 summer(in_gain=[1.0 -1.0])
+B_INT2_t n_INT2_t 0 V=v(n_INT2)+v(n_SUM2)
+S_INT2_m n_INT2_t n_INT2_m phUB 0 swm
+C_INT2_m n_INT2_m 0 1p IC=0
+B_INT2_b n_INT2_b 0 V=v(n_INT2_m)
+S_INT2_s n_INT2_b n_INT2_s phTB 0 swm
+C_INT2_s n_INT2_s 0 1p IC=0
+B_INT2 n_INT2 0 V=v(n_INT2_s)
+A_C3 n_INT2 n_C3 g_C3
+.model g_C3 gain(gain=0.9044)
+A_SUM3 n_C3 n_SUM3 s_SUM3
+.model s_SUM3 gain(gain=1.0)
+B_INT3_t n_INT3_t 0 V=v(n_INT3)+v(n_SUM3)
+S_INT3_m n_INT3_t n_INT3_m phUA 0 swm
+C_INT3_m n_INT3_m 0 1p IC=0
+B_INT3_b n_INT3_b 0 V=v(n_INT3_m)
+S_INT3_s n_INT3_b n_INT3_s phTA 0 swm
+C_INT3_s n_INT3_s 0 1p IC=0
+B_INT3 n_INT3 0 V=v(n_INT3_s)
+A_C4 n_INT3 n_C4 g_C4
+.model g_C4 gain(gain=0.7257)
+A_SUM4 [n_C4 n_G2] n_SUM4 s_SUM4
+.model s_SUM4 summer(in_gain=[1.0 -1.0])
+B_INT4_t n_INT4_t 0 V=v(n_INT4)+v(n_SUM4)
+S_INT4_m n_INT4_t n_INT4_m phUB 0 swm
+C_INT4_m n_INT4_m 0 1p IC=0
+B_INT4_b n_INT4_b 0 V=v(n_INT4_m)
+S_INT4_s n_INT4_b n_INT4_s phTB 0 swm
+C_INT4_s n_INT4_s 0 1p IC=0
+B_INT4 n_INT4 0 V=v(n_INT4_s)
+A_C5 n_INT4 n_C5 g_C5
+.model g_C5 gain(gain=0.4537)
+A_SUM5 n_C5 n_SUM5 s_SUM5
+.model s_SUM5 gain(gain=1.0)
+B_INT5_t n_INT5_t 0 V=v(n_INT5)+v(n_SUM5)
+S_INT5_m n_INT5_t n_INT5_m phUA 0 swm
+C_INT5_m n_INT5_m 0 1p IC=0
+B_INT5_b n_INT5_b 0 V=v(n_INT5_m)
+S_INT5_s n_INT5_b n_INT5_s phTA 0 swm
+C_INT5_s n_INT5_s 0 1p IC=0
+B_INT5 n_INT5 0 V=v(n_INT5_s)
+A_A1 n_INT1 n_A1 g_A1
+.model g_A1 gain(gain=4.4392)
+A_A2 n_INT2 n_A2 g_A2
+.model g_A2 gain(gain=6.3822)
+A_A3 n_INT3 n_A3 g_A3
+.model g_A3 gain(gain=3.484)
+A_A4 n_INT4 n_A4 g_A4
+.model g_A4 gain(gain=1.8533)
+A_A5 n_INT5 n_A5 g_A5
+.model g_A5 gain(gain=0.0382)
+A_SUMQ [n_A1 n_A2 n_A3 n_A4 n_A5 n_B6] n_SUMQ s_SUMQ
+.model s_SUMQ summer(in_gain=[1.0 1.0 1.0 1.0 1.0 1.0])
+A_ADC_c0 [n_SUMQ] [n_ADC_d0] cmp_ADC_0
+.model cmp_ADC_0 adc_bridge(in_low=-6 in_high=-6 rise_delay=1e-09 fall_delay=1e-09)
+A_ADC_f0 n_ADC_d0 clkq NULL NULL n_ADC_q0 n_ADC_qn0 ff_ADC
+A_ADC_a0 [n_ADC_q0] [n_ADC_v0] da_ADC
+A_ADC_c1 [n_SUMQ] [n_ADC_d1] cmp_ADC_1
+.model cmp_ADC_1 adc_bridge(in_low=-4 in_high=-4 rise_delay=1e-09 fall_delay=1e-09)
+A_ADC_f1 n_ADC_d1 clkq NULL NULL n_ADC_q1 n_ADC_qn1 ff_ADC
+A_ADC_a1 [n_ADC_q1] [n_ADC_v1] da_ADC
+A_ADC_c2 [n_SUMQ] [n_ADC_d2] cmp_ADC_2
+.model cmp_ADC_2 adc_bridge(in_low=-2 in_high=-2 rise_delay=1e-09 fall_delay=1e-09)
+A_ADC_f2 n_ADC_d2 clkq NULL NULL n_ADC_q2 n_ADC_qn2 ff_ADC
+A_ADC_a2 [n_ADC_q2] [n_ADC_v2] da_ADC
+A_ADC_c3 [n_SUMQ] [n_ADC_d3] cmp_ADC_3
+.model cmp_ADC_3 adc_bridge(in_low=0 in_high=0 rise_delay=1e-09 fall_delay=1e-09)
+A_ADC_f3 n_ADC_d3 clkq NULL NULL n_ADC_q3 n_ADC_qn3 ff_ADC
+A_ADC_a3 [n_ADC_q3] [n_ADC_v3] da_ADC
+A_ADC_c4 [n_SUMQ] [n_ADC_d4] cmp_ADC_4
+.model cmp_ADC_4 adc_bridge(in_low=2 in_high=2 rise_delay=1e-09 fall_delay=1e-09)
+A_ADC_f4 n_ADC_d4 clkq NULL NULL n_ADC_q4 n_ADC_qn4 ff_ADC
+A_ADC_a4 [n_ADC_q4] [n_ADC_v4] da_ADC
+A_ADC_c5 [n_SUMQ] [n_ADC_d5] cmp_ADC_5
+.model cmp_ADC_5 adc_bridge(in_low=4 in_high=4 rise_delay=1e-09 fall_delay=1e-09)
+A_ADC_f5 n_ADC_d5 clkq NULL NULL n_ADC_q5 n_ADC_qn5 ff_ADC
+A_ADC_a5 [n_ADC_q5] [n_ADC_v5] da_ADC
+A_ADC_c6 [n_SUMQ] [n_ADC_d6] cmp_ADC_6
+.model cmp_ADC_6 adc_bridge(in_low=6 in_high=6 rise_delay=1e-09 fall_delay=1e-09)
+A_ADC_f6 n_ADC_d6 clkq NULL NULL n_ADC_q6 n_ADC_qn6 ff_ADC
+A_ADC_a6 [n_ADC_q6] [n_ADC_v6] da_ADC
+.model ff_ADC d_dff(clk_delay=1e-09 set_delay=1e-09 reset_delay=1e-09)
+.model da_ADC dac_bridge(out_low=-1 out_high=1 t_rise=1e-09 t_fall=1e-09)
+A_ADC [n_ADC_v0 n_ADC_v1 n_ADC_v2 n_ADC_v3 n_ADC_v4 n_ADC_v5 n_ADC_v6] n_ADC sq_ADC
+.model sq_ADC summer(in_gain=[1.0 1.0 1.0 1.0 1.0 1.0 1.0])
+A_DAC n_ADC n_DAC g_DAC
+.model g_DAC gain(gain=1)
+A_B1 n_IN n_B1 g_B1
+.model g_B1 gain(gain=0.2102)
+A_B6 n_IN n_B6 g_B6
+.model g_B6 gain(gain=1)
+A_C1 n_DAC n_C1 g_C1
+.model g_C1 gain(gain=0.2102)
+A_G1 n_INT3 n_G1 g_G1
+.model g_G1 gain(gain=0.0493)
+A_G2 n_INT5 n_G2 g_G2
+.model g_G2 gain(gain=0.2762)
+.tran 1e-08 0.008393 0 2e-08 uic
+.options method=gear
+.control
+run
+wrdata OUT v(n_DAC) v(n_INT1) v(n_INT2) v(n_INT3) v(n_INT4) v(n_INT5)
+quit
+.endc
+.end

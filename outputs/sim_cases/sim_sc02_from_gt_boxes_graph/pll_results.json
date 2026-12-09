@@ -1,0 +1,51 @@
+{
+ "graph": "runs/sim_cases/gtblocks/pred/sc02.json",
+ "config": "pll",
+ "name": "sc02: PSEC6 10.24 GHz charge-pump PLL, linear phase-domain model",
+ "evidence": [
+  {
+   "page": 5,
+   "quote": "The 10.24 GHz output of the oscillator is first divided down by 64, creating a 160 MHz PLL clock"
+  },
+  {
+   "page": 5,
+   "quote": "an analog control voltage, Vtune, with a gain parameter KVCO ≈220 MHz/V"
+  },
+  {
+   "page": 6,
+   "where": "Table 2",
+   "quote": "Charge Pump Current Icp = 200 µA; Characteristic Damping Time τ = 1 −2 µs; Phase Margin 50.13°"
+  },
+  {
+   "page": 6,
+   "quote": "Thus, we implemented a tunable resistor between 750 Ω and 1.6 kΩ to ensure that the PLL is always stable."
+  },
+  {
+   "page": 7,
+   "where": "Fig. 12",
+   "reading": "R 750-1600, C1 64.2p, C2 8p (R in series with C1, C2 in parallel, to GND)"
+  },
+  {
+   "page": 8,
+   "where": "Fig. 13",
+   "reading": "fit of Vtune convergence: τ = 1.87e-06 s, ω0 = 2.92e+06 rad/s, V0 = 0.74 V"
+  },
+  {
+   "page": 8,
+   "quote": "a natural frequency, ω0, in agreement with the calculated value"
+  }
+ ],
+ "osr": 64,
+ "n_samples": 8192,
+ "analysis": "pll_phase",
+ "status": "not simulatable from this graph",
+ "reason": "B11 (vco_phase) needs 1 input(s), graph gives []",
+ "required_edges": 7,
+ "required_edges_found": 5,
+ "missing_edges": [
+  "B10->B11",
+  "B15->B14"
+ ],
+ "extra_nodes": [],
+ "diagnosis": "extraction error: the sheet fully specifies this circuit, but the extracted graph is missing required connections and/or has nodes the sheet cannot map"
+}

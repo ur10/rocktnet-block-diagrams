@@ -1,0 +1,239 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null
+  },
+  {
+   "id": "B2",
+   "label": null
+  },
+  {
+   "id": "B3",
+   "label": "Digital Control"
+  },
+  {
+   "id": "B4",
+   "label": "Discriminator"
+  },
+  {
+   "id": "B5",
+   "label": "Readout Logic"
+  },
+  {
+   "id": "B6",
+   "label": null
+  },
+  {
+   "id": "B7",
+   "label": "5 GHz Clock"
+  },
+  {
+   "id": "B8",
+   "label": "10.24 GHz PLL Tuning Voltage"
+  },
+  {
+   "id": "B9",
+   "label": "10.24 GHz VCO"
+  },
+  {
+   "id": "B10",
+   "label": "LPF"
+  },
+  {
+   "id": "B11",
+   "label": null
+  },
+  {
+   "id": "B12",
+   "label": "Fast Bank 1: 64 samples 4OGHz"
+  },
+  {
+   "id": "B13",
+   "label": null
+  },
+  {
+   "id": "B14",
+   "label": "Fast Bank 2: 64 samples 4OGHz"
+  },
+  {
+   "id": "B15",
+   "label": null
+  },
+  {
+   "id": "B16",
+   "label": "CML Divide by 2"
+  },
+  {
+   "id": "B17",
+   "label": "CP"
+  },
+  {
+   "id": "B18",
+   "label": null
+  },
+  {
+   "id": "B19",
+   "label": "Fast Bank 3: 64 samples 4OGHz"
+  },
+  {
+   "id": "B20",
+   "label": null
+  },
+  {
+   "id": "B21",
+   "label": null
+  },
+  {
+   "id": "B22",
+   "label": "Fast Bank 4: 64 samples 4OGHz"
+  },
+  {
+   "id": "B23",
+   "label": null
+  },
+  {
+   "id": "B24",
+   "label": "Slow Bank: 1024 samples @ SGHZ"
+  },
+  {
+   "id": "B25",
+   "label": "Divide by 32"
+  },
+  {
+   "id": "B26",
+   "label": "PFD"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "ANALOG",
+   "to": "B2"
+  },
+  {
+   "from": "SPEED",
+   "to": "B1"
+  },
+  {
+   "from": "SPEED",
+   "to": "B1"
+  },
+  {
+   "from": "SPEED",
+   "to": "PSEC6"
+  },
+  {
+   "from": "CLOCK",
+   "to": "B1"
+  },
+  {
+   "from": "HIGH",
+   "to": "B1"
+  },
+  {
+   "from": "B3",
+   "to": "B6"
+  },
+  {
+   "from": "B3",
+   "to": "B7"
+  },
+  {
+   "from": "B4",
+   "to": "B4"
+  },
+  {
+   "from": "B8",
+   "to": "B3"
+  },
+  {
+   "from": "B6",
+   "to": "X8"
+  },
+  {
+   "from": "INPUT_X8",
+   "to": "MATCHED"
+  },
+  {
+   "from": "INPUT_X8",
+   "to": "IMPEDANCE"
+  },
+  {
+   "from": "INPUT_X8",
+   "to": "B8"
+  },
+  {
+   "from": "B4",
+   "to": "B7"
+  },
+  {
+   "from": "B8",
+   "to": "B6"
+  },
+  {
+   "from": "B8",
+   "to": "REFERENCE"
+  },
+  {
+   "from": "B8",
+   "to": "B26"
+  },
+  {
+   "from": "B8",
+   "to": "CLOCK_2"
+  },
+  {
+   "from": "B8",
+   "to": "B25"
+  },
+  {
+   "from": "B6",
+   "to": "TIMESTAMP"
+  },
+  {
+   "from": "LOGIC",
+   "to": "B11"
+  },
+  {
+   "from": "B11",
+   "to": "FAST_BANK_TRIGGER"
+  },
+  {
+   "from": "B11",
+   "to": "SLOW_BANK_TRIGGER"
+  },
+  {
+   "from": "B17",
+   "to": "B10"
+  },
+  {
+   "from": "B26",
+   "to": "B17"
+  },
+  {
+   "from": "B16",
+   "to": "B25"
+  },
+  {
+   "from": "B16",
+   "to": "B25"
+  },
+  {
+   "from": "INTERFACE",
+   "to": "B3"
+  },
+  {
+   "from": "B24",
+   "to": "B21"
+  },
+  {
+   "from": "B7",
+   "to": "B21"
+  },
+  {
+   "from": "B22",
+   "to": "B21"
+  }
+ ],
+ "power_rails": []
+}

@@ -1,0 +1,57 @@
+{
+ "graph": "runs/sim_cases/gtblocks/pred/sc01.json",
+ "config": "crff5",
+ "name": "sc01: fifth-order CRFF modulator with the coefficients of Table II, 3-bit quantizer",
+ "evidence": [
+  {
+   "page": 2,
+   "where": "Table I",
+   "quote": "Signal bandwidth 40 MHz; OSR 8; Loop filter order L 5; Modulator ADC N 3-Bit; Sampling frequency 640 MHz; Theoretical SQNR 80 dB"
+  },
+  {
+   "page": 3,
+   "where": "Table II",
+   "quote": "Coefficients of the loop filter: as 4.4392, 6.3822, 3.4840, 1.8533, 0.0382; gs 0.0493, 0.2762; bs 0.2102, 0, 0, 0, 0, 1.0000; cs 0.2102, 1.1023, 0.9044, 0.7257, 0.4537"
+  },
+  {
+   "page": 2,
+   "quote": "the desired ∆Σ modulator using Schreier's Toolbox"
+  },
+  {
+   "page": 3,
+   "quote": "We achieved a simulated ENOB of 12 bits using an input sine wave signal with a frequency of 35 MHz) and an amplitude of 0.7 of the full input range referred to the unity"
+  },
+  {
+   "page": 3,
+   "where": "Fig. 4",
+   "reading": "Simulated: SQNR = 73.5 dB, ENOB = 11.9"
+  }
+ ],
+ "osr": 8,
+ "n_samples": 8192,
+ "analysis": "dt_sigma_delta",
+ "status": "not simulatable from this graph",
+ "reason": "no model/parameters for: ['pred:INTEGRATORS', 'pred:PORT', 'pred:B1_2', 'pred:PORT_2']",
+ "required_edges": 36,
+ "required_edges_found": 25,
+ "missing_edges": [
+  "ADC->OUT",
+  "C1->SUM1",
+  "DAC->C1",
+  "G1->SUM2",
+  "IN->B6",
+  "INT1->A1",
+  "INT2->A2",
+  "INT3->A3",
+  "INT3->G1",
+  "INT4->A4",
+  "INT5->G2"
+ ],
+ "extra_nodes": [
+  "pred:B1_2",
+  "pred:INTEGRATORS",
+  "pred:PORT",
+  "pred:PORT_2"
+ ],
+ "diagnosis": "extraction error: the sheet fully specifies this circuit, but the extracted graph is missing required connections and/or has nodes the sheet cannot map"
+}

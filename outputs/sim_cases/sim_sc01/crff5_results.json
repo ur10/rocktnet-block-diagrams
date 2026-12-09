@@ -1,0 +1,115 @@
+{
+ "graph": "../../data/block_diagrams/sim_cases/gt/sc01.json",
+ "config": "crff5",
+ "name": "sc01: fifth-order CRFF modulator with the coefficients of Table II, 3-bit quantizer",
+ "evidence": [
+  {
+   "page": 2,
+   "where": "Table I",
+   "quote": "Signal bandwidth 40 MHz; OSR 8; Loop filter order L 5; Modulator ADC N 3-Bit; Sampling frequency 640 MHz; Theoretical SQNR 80 dB"
+  },
+  {
+   "page": 3,
+   "where": "Table II",
+   "quote": "Coefficients of the loop filter: as 4.4392, 6.3822, 3.4840, 1.8533, 0.0382; gs 0.0493, 0.2762; bs 0.2102, 0, 0, 0, 0, 1.0000; cs 0.2102, 1.1023, 0.9044, 0.7257, 0.4537"
+  },
+  {
+   "page": 2,
+   "quote": "the desired ∆Σ modulator using Schreier's Toolbox"
+  },
+  {
+   "page": 3,
+   "quote": "We achieved a simulated ENOB of 12 bits using an input sine wave signal with a frequency of 35 MHz) and an amplitude of 0.7 of the full input range referred to the unity"
+  },
+  {
+   "page": 3,
+   "where": "Fig. 4",
+   "reading": "Simulated: SQNR = 73.5 dB, ENOB = 11.9"
+  }
+ ],
+ "osr": 8,
+ "n_samples": 8192,
+ "analysis": "dt_sigma_delta",
+ "full_scale": 7.0,
+ "f_in_hz": 35078125.0,
+ "status": "simulated",
+ "sweep": [
+  {
+   "amplitude_fs": 0.1,
+   "sqnr_db": 56.87,
+   "enob": 9.15,
+   "max_state": 0.839
+  },
+  {
+   "amplitude_fs": 0.3,
+   "sqnr_db": 66.75,
+   "enob": 10.8,
+   "max_state": 0.851
+  },
+  {
+   "amplitude_fs": 0.5,
+   "sqnr_db": 71.18,
+   "enob": 11.53,
+   "max_state": 0.855
+  },
+  {
+   "amplitude_fs": 0.6,
+   "sqnr_db": 72.66,
+   "enob": 11.78,
+   "max_state": 0.942
+  },
+  {
+   "amplitude_fs": 0.65,
+   "sqnr_db": 73.18,
+   "enob": 11.86,
+   "max_state": 1.178
+  },
+  {
+   "amplitude_fs": 0.7,
+   "sqnr_db": 73.0,
+   "enob": 11.83,
+   "max_state": 1.236
+  },
+  {
+   "amplitude_fs": 0.75,
+   "sqnr_db": 73.29,
+   "enob": 11.88,
+   "max_state": 2.273
+  },
+  {
+   "amplitude_fs": 0.8,
+   "sqnr_db": -43.78,
+   "enob": -7.56,
+   "max_state": 433398.155
+  }
+ ],
+ "claims": [
+  {
+   "id": "sqnr_reported",
+   "page": 3,
+   "text": "simulated SQNR 73.5 dB (ENOB 11.9) for a 35 MHz sine at 0.7 of full scale (Fig. 4)",
+   "target_db": 73.5,
+   "tolerance_db": 3.0,
+   "amplitude": 0.7,
+   "f_in": 35000000.0,
+   "measured": "SQNR 73.0 dB (ENOB 11.83) at 0.7 FS",
+   "pass": true
+  },
+  {
+   "id": "enob_requirement",
+   "page": 1,
+   "text": "the design target is a 10-bit ENOB ADC",
+   "min_enob": 10.0,
+   "amplitude": 0.7,
+   "measured": "ENOB 11.83",
+   "pass": true
+  },
+  {
+   "id": "stable",
+   "text": "the loop is stable with bounded integrator states at 0.7 of full scale",
+   "amplitude": 0.7,
+   "measured": "max |state| 1.24, SQNR 73.0 dB",
+   "pass": true
+  }
+ ]
+}

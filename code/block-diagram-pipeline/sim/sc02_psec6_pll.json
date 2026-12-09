@@ -1,0 +1,43 @@
+{
+ "diagram": "sc02",
+ "source": {"paper": "arXiv:2608.19473 (PSEC6: an 8-Channel 40 GSa/s Waveform Sampling ASIC in TSMC 65nm with 10.24 GHz PLL)",
+            "url": "https://arxiv.org/abs/2608.19473"},
+ "fs": 160e6,
+ "fs_note": {"page": 5, "quote": "The PLL clock is compared against a 160 MHz reference clock, supplied by a crystal oscillator"},
+ "ports": {"160 MHz Reference Clock": {"model": "phase_source"}},
+ "configs": {
+  "pll": {
+   "analysis": "pll_phase",
+   "name": "sc02: PSEC6 10.24 GHz charge-pump PLL, linear phase-domain model",
+   "specialize": {"keep_nodes": ["B10", "B11", "B12", "B13", "B14", "B15", "160_MHZ_REFERENCE_CLOCK"]},
+   "evidence": [
+    {"page": 5, "quote": "The 10.24 GHz output of the oscillator is first divided down by 64, creating a 160 MHz PLL clock"},
+    {"page": 5, "quote": "an analog control voltage, Vtune, with a gain parameter KVCO ≈220 MHz/V"},
+    {"page": 6, "where": "Table 2", "quote": "Charge Pump Current Icp = 200 µA; Characteristic Damping Time τ = 1 −2 µs; Phase Margin 50.13°"},
+    {"page": 6, "quote": "Thus, we implemented a tunable resistor between 750 Ω and 1.6 kΩ to ensure that the PLL is always stable."},
+    {"page": 7, "where": "Fig. 12", "reading": "R 750-1600, C1 64.2p, C2 8p (R in series with C1, C2 in parallel, to GND)"},
+    {"page": 8, "where": "Fig. 13", "reading": "fit of Vtune convergence: τ = 1.87e-06 s, ω0 = 2.92e+06 rad/s, V0 = 0.74 V"},
+    {"page": 8, "quote": "a natural frequency, ω0, in agreement with the calculated value"}
+   ],
+   "inferred": [
+    {"what": "model level", "value": "continuous-time phase-domain model: PFD + CP = Icp/(2π) A/rad, VCO = 2π·KVCO/s, dividers 1/N",
+     "derivation": "The standard linear model of a charge-pump PLL. It is valid because the loop bandwidth (about 0.5 MHz) is far below the 160 MHz reference, so PFD sampling can be ignored."}
+   ],
+   "R_sweep": [750, 1000, 1300, 1600],
+   "blocks": {
+    "B14": {"model": "phase_detector", "neg_from": ["B15"]},
+    "B13": {"model": "charge_pump", "icp": 200e-6},
+    "B10": {"model": "rc_loop_filter", "c1": 64.2e-12, "c2": 8e-12},
+    "B11": {"model": "vco_phase", "kvco_hz_per_v": 220e6},
+    "B12": {"model": "divider", "n": 2},
+    "B15": {"model": "divider", "n": 32}
+   },
+   "claims": [
+    {"id": "phase_margin", "page": 6, "text": "phase margin 50.13° (Table 2)", "target_deg": 50.13, "tolerance_deg": 5.0},
+    {"id": "omega0", "page": 8, "text": "natural frequency ω0 = 2.92e6 rad/s (Fig. 13 fit)", "target": 2.92e6, "tolerance_rel": 0.10},
+    {"id": "damping_time", "page": 6, "text": "characteristic damping time τ = 1-2 µs (Table 2)", "range_s": [1e-6, 2e-6]}
+   ],
+   "criteria_note": "Thresholds fixed before the ngspice runs. Each claim passes if it holds for some R in the stated 750-1600 Ω range: phase margin within ±5° of 50.13°, ω0 within ±10% of 2.92e6 rad/s, τ inside 1-2 µs. A Python check of the same linear model had given PM 7.5-16° and τ 2.3-4.9 µs before the thresholds were written."
+  }
+ }
+}

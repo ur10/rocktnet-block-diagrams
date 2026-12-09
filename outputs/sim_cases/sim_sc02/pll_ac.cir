@@ -1,0 +1,24 @@
+* behavioral netlist (PLL phase domain, ac): sc02: PSEC6 10.24 GHz charge-pump PLL, linear phase-domain model, R = 750 ohm
+* parameters from arXiv:2608.19473 (PSEC6: an 8-Channel 40 GSa/s Waveform Sampling ASIC in TSMC 65nm with 10.24 GHz PLL)
+V_ref n_160_MHZ_REFERENCE_CLOCK 0 DC 0
+V_fbsrc n_fbsrc 0 DC 0 AC 1
+A_B14 [n_160_MHZ_REFERENCE_CLOCK n_fbsrc] n_B14 s_B14
+.model s_B14 summer(in_gain=[1.0 -1.0])
+R_B10 n_B10 n_B10_c1 750
+C1_B10 n_B10_c1 0 6.42e-11
+C2_B10 n_B10 0 8e-12
+Rleak_B10 n_B10 0 1e12
+A_B11 n_B10 n_B11 i_B11
+.model i_B11 int(gain=1.3823e+09 out_lower_limit=-1e15 out_upper_limit=1e15 out_ic=0)
+A_B12 n_B11 n_B12 g_B12
+.model g_B12 gain(gain=0.5)
+G_B13 0 n_B10 n_B14 0 3.1831e-05
+A_B15 n_B12 n_B15 g_B15
+.model g_B15 gain(gain=0.03125)
+.ac dec 200 1e3 1e9
+.control
+run
+wrdata OUT v(n_B15)
+quit
+.endc
+.end

@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Build ground-truth JSON for the common test set from annotation/test_common_spec.py.
+"""Build ground-truth JSON from an annotation spec (default: annotation/test_common_spec.py).
 
     python annotation/build_gt.py --data data/block_diagrams/test_common --drafts <draft_view out dir> [--overlays DIR]
+    python annotation/build_gt.py --data data/block_diagrams/sim_cases --spec annotation.sim_cases_spec --drafts <dir>
 """
 import argparse
 import datetime
+import importlib
 import json
 import sys
 from pathlib import Path
@@ -13,7 +15,6 @@ import networkx as nx
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from annotation.test_common_spec import SPEC  # noqa: E402
 from bdp.common import SCHEMA_VERSION, canonical_port_name, rail_canonical, save_json  # noqa: E402
 from bdp.schema import validate  # noqa: E402
 from bdp.viz import draw_graph  # noqa: E402
@@ -40,6 +41,10 @@ def build(iid, spec, dets, size, source):
         for b in blocks:
             if b["id"] in members:
                 b["parent"] = sid
+    for s in subs:                                   # nesting: a subsystem listed as another's member
+        for o in subs:
+            if s["id"] in o["members"]:
+                s["parent"] = o["id"]
     ports, used = [], set()
     for label, kind, (x, y) in spec.get("ports", []):
         pid = canonical_port_name(label)
@@ -73,7 +78,9 @@ def main():
     ap.add_argument("--data", required=True)
     ap.add_argument("--drafts", required=True)
     ap.add_argument("--overlays")
+    ap.add_argument("--spec", default="annotation.test_common_spec", help="module that defines SPEC")
     a = ap.parse_args()
+    SPEC = importlib.import_module(a.spec).SPEC
     D = Path(a.data)
     sources = {s["image_id"]: s for s in json.loads((D / "sources.json").read_text())}
     n_bad = 0

@@ -64,6 +64,21 @@ python simulate_behavioral.py --graph ../../data/block_diagrams/test_common/gt/t
     --config order2 --out runs/sim_tc08 --tstep-div 1000
 ```
 
+### Simulation case studies
+
+```bash
+S=../../data/block_diagrams/sim_cases
+python simulate_behavioral.py --graph $S/gt/sc01.json --sheet sim/sc01_crff.json --config crff5 --out runs/sim_sc01 --osr 8   # about 6 min
+python simulate_behavioral.py --graph $S/gt/sc02.json --sheet sim/sc02_psec6_pll.json --config pll --out runs/sim_sc02           # seconds
+for m in gtblocks contour yolo; do                                                       # extraction on the two figures
+  python run_block_pipeline.py --images $S/images --gt $S/gt --mode $m --tokens-dir $S/tokens --out runs/sim_cases/$m \
+      --overlays 2 $( [ $m = yolo ] && echo --weights runs/yolo_synth_v1_final.pt --device 0 )
+  python evaluate.py --gt $S/gt --pred runs/sim_cases/$m/pred --out runs/sim_cases/$m/report.json
+done
+python simulate_behavioral.py --graph runs/sim_cases/gtblocks/pred/sc02.json --map-to-gt $S/gt/sc02.json \
+    --sheet sim/sc02_psec6_pll.json --config pll --out runs/sim_sc02_pred_gtblocks                       # from an extracted graph
+```
+
 ## 5. Result tables
 
 ```bash

@@ -1,0 +1,91 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "ADC"
+  },
+  {
+   "id": "B2",
+   "label": null
+  },
+  {
+   "id": "B3",
+   "label": null
+  },
+  {
+   "id": "B4",
+   "label": "DAC"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "PORT_2",
+   "to": "B2"
+  },
+  {
+   "from": "PORT_2",
+   "to": "PORT"
+  },
+  {
+   "from": "PORT_3",
+   "to": "B2"
+  },
+  {
+   "from": "PORT_5",
+   "to": "PORT_4"
+  },
+  {
+   "from": "PORT_5",
+   "to": "PORT_6"
+  },
+  {
+   "from": "PORT_11",
+   "to": "PORT_7"
+  },
+  {
+   "from": "PORT_11",
+   "to": "PORT_8"
+  },
+  {
+   "from": "PORT_11",
+   "to": "PORT_9"
+  },
+  {
+   "from": "PORT_11",
+   "to": "PORT_10"
+  },
+  {
+   "from": "PORT_11",
+   "to": "B6"
+  },
+  {
+   "from": "PORT_11",
+   "to": "B1"
+  },
+  {
+   "from": "PORT_12",
+   "to": "PORT_13"
+  },
+  {
+   "from": "PORT_12",
+   "to": "PORT_14"
+  },
+  {
+   "from": "PORT_16",
+   "to": "B3"
+  },
+  {
+   "from": "PORT_16",
+   "to": "PORT_15"
+  },
+  {
+   "from": "PORT_17",
+   "to": "PORT_18"
+  },
+  {
+   "from": "B1",
+   "to": "B4"
+  }
+ ],
+ "power_rails": []
+}

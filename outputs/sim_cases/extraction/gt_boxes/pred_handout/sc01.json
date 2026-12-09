@@ -1,0 +1,235 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": null
+  },
+  {
+   "id": "B2",
+   "label": null
+  },
+  {
+   "id": "B3",
+   "label": null
+  },
+  {
+   "id": "B4",
+   "label": null
+  },
+  {
+   "id": "B5",
+   "label": "ADC"
+  },
+  {
+   "id": "B6",
+   "label": null
+  },
+  {
+   "id": "B7",
+   "label": null
+  },
+  {
+   "id": "B8",
+   "label": null
+  },
+  {
+   "id": "B9",
+   "label": null
+  },
+  {
+   "id": "B10",
+   "label": null
+  },
+  {
+   "id": "B11",
+   "label": null
+  },
+  {
+   "id": "B12",
+   "label": null
+  },
+  {
+   "id": "B13",
+   "label": null
+  },
+  {
+   "id": "B14",
+   "label": null
+  },
+  {
+   "id": "B15",
+   "label": null
+  },
+  {
+   "id": "B16",
+   "label": null
+  },
+  {
+   "id": "B17",
+   "label": null
+  },
+  {
+   "id": "B18",
+   "label": null
+  },
+  {
+   "id": "B19",
+   "label": null
+  },
+  {
+   "id": "B20",
+   "label": null
+  },
+  {
+   "id": "B21",
+   "label": null
+  },
+  {
+   "id": "B22",
+   "label": null
+  },
+  {
+   "id": "B23",
+   "label": null
+  },
+  {
+   "id": "B24",
+   "label": null
+  },
+  {
+   "id": "B25",
+   "label": null
+  },
+  {
+   "id": "B26",
+   "label": null
+  },
+  {
+   "id": "B27",
+   "label": "DAC"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "IN",
+   "to": "INTEGRATORS"
+  },
+  {
+   "from": "IN",
+   "to": "B3"
+  },
+  {
+   "from": "B3",
+   "to": "PORT"
+  },
+  {
+   "from": "B3",
+   "to": "B1_2"
+  },
+  {
+   "from": "B6",
+   "to": "B5"
+  },
+  {
+   "from": "B5",
+   "to": "B27"
+  },
+  {
+   "from": "B1",
+   "to": "PORT_2"
+  },
+  {
+   "from": "B2",
+   "to": "B10"
+  },
+  {
+   "from": "B22",
+   "to": "B6"
+  },
+  {
+   "from": "B23",
+   "to": "B6"
+  },
+  {
+   "from": "B25",
+   "to": "B6"
+  },
+  {
+   "from": "B26",
+   "to": "B6"
+  },
+  {
+   "from": "B3",
+   "to": "B14"
+  },
+  {
+   "from": "B4",
+   "to": "B6"
+  },
+  {
+   "from": "B7",
+   "to": "B15"
+  },
+  {
+   "from": "B8",
+   "to": "B13"
+  },
+  {
+   "from": "B9",
+   "to": "B10"
+  },
+  {
+   "from": "B10",
+   "to": "B20"
+  },
+  {
+   "from": "B11",
+   "to": "B16"
+  },
+  {
+   "from": "B12",
+   "to": "B6"
+  },
+  {
+   "from": "B13",
+   "to": "B19"
+  },
+  {
+   "from": "B14",
+   "to": "B17"
+  },
+  {
+   "from": "B15",
+   "to": "B18"
+  },
+  {
+   "from": "B16",
+   "to": "B21"
+  },
+  {
+   "from": "B17",
+   "to": "B7"
+  },
+  {
+   "from": "B18",
+   "to": "B8"
+  },
+  {
+   "from": "B19",
+   "to": "B9"
+  },
+  {
+   "from": "B19",
+   "to": "B10"
+  },
+  {
+   "from": "B20",
+   "to": "B11"
+  },
+  {
+   "from": "B21",
+   "to": "B12"
+  }
+ ],
+ "power_rails": []
+}

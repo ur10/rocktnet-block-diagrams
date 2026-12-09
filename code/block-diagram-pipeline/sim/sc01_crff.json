@@ -1,0 +1,54 @@
+{
+ "diagram": "sc01",
+ "source": {"paper": "arXiv:2104.13618v1 (Systematic high-level design of a fifth order Continuous-Time CRFF Delta Sigma ADC)",
+            "url": "https://arxiv.org/abs/2104.13618"},
+ "fs": 640e6,
+ "fs_note": {"page": 2, "quote": "Sampling frequency 640 MHz", "where": "Table I"},
+ "ports": {"INPUT": {"model": "sine"}, "OUTPUT": {"model": "probe"}},
+ "configs": {
+  "crff5": {
+   "analysis": "dt_sigma_delta",
+   "name": "sc01: fifth-order CRFF modulator with the coefficients of Table II, 3-bit quantizer",
+   "specialize": {},
+   "evidence": [
+    {"page": 2, "where": "Table I", "quote": "Signal bandwidth 40 MHz; OSR 8; Loop filter order L 5; Modulator ADC N 3-Bit; Sampling frequency 640 MHz; Theoretical SQNR 80 dB"},
+    {"page": 3, "where": "Table II", "quote": "Coefficients of the loop filter: as 4.4392, 6.3822, 3.4840, 1.8533, 0.0382; gs 0.0493, 0.2762; bs 0.2102, 0, 0, 0, 0, 1.0000; cs 0.2102, 1.1023, 0.9044, 0.7257, 0.4537"},
+    {"page": 2, "quote": "the desired ∆Σ modulator using Schreier's Toolbox"},
+    {"page": 3, "quote": "We achieved a simulated ENOB of 12 bits using an input sine wave signal with a frequency of 35 MHz) and an amplitude of 0.7 of the full input range referred to the unity"},
+    {"page": 3, "where": "Fig. 4", "reading": "Simulated: SQNR = 73.5 dB, ENOB = 11.9"}
+   ],
+   "inferred": [
+    {"what": "integrator timing", "value": "INT1, INT3, INT5 delaying (z^-1/(1-z^-1)); INT2, INT4 non-delaying (1/(1-z^-1))",
+     "derivation": "Table II is Schreier's discrete-time CRFF realization (a, g, b, c). Of all delay assignments, only this one puts the NTF zeros at DC, 21.5 MHz and 36.2 MHz (the optimal zeros 0, ±0.538, ±0.906 of the 40 MHz band) with a stable loop (pole radius 0.76, NTF peak gain 3.7). This is the standard CRFF form: each resonator is a non-delaying integrator followed by a delaying one."},
+    {"what": "feedback signs", "value": "c1 (DAC) and g1, g2 enter their summers with -1",
+     "derivation": "The figure prints only '+' symbols; negative DAC and resonator feedback is the CRFF convention."},
+    {"what": "quantizer scale", "value": "8 levels at ±1, ±3, ±5, ±7; full scale ±7",
+     "derivation": "Schreier's toolbox convention for an 8-level (3-bit) quantizer, for which the Table II coefficients are scaled."}
+   ],
+   "full_scale": 7.0,
+   "blocks": {
+    "B1": {"model": "gain", "gain": 0.2102}, "B6": {"model": "gain", "gain": 1.0},
+    "C1": {"model": "gain", "gain": 0.2102}, "C2": {"model": "gain", "gain": 1.1023}, "C3": {"model": "gain", "gain": 0.9044},
+    "C4": {"model": "gain", "gain": 0.7257}, "C5": {"model": "gain", "gain": 0.4537},
+    "G1": {"model": "gain", "gain": 0.0493}, "G2": {"model": "gain", "gain": 0.2762},
+    "A1": {"model": "gain", "gain": 4.4392}, "A2": {"model": "gain", "gain": 6.3822}, "A3": {"model": "gain", "gain": 3.4840},
+    "A4": {"model": "gain", "gain": 1.8533}, "A5": {"model": "gain", "gain": 0.0382},
+    "SUM1": {"model": "summer", "neg_from": ["C1"]}, "SUM2": {"model": "summer", "neg_from": ["G1"]},
+    "SUM3": {"model": "summer"}, "SUM4": {"model": "summer", "neg_from": ["G2"]}, "SUM5": {"model": "summer"},
+    "SUMQ": {"model": "summer"},
+    "INT1": {"model": "dt_integrator", "delaying": true}, "INT2": {"model": "dt_integrator", "delaying": false},
+    "INT3": {"model": "dt_integrator", "delaying": true}, "INT4": {"model": "dt_integrator", "delaying": false},
+    "INT5": {"model": "dt_integrator", "delaying": true},
+    "ADC": {"model": "quantizer", "levels": 8},
+    "DAC": {"model": "dac"}
+   },
+   "claims": [
+    {"id": "sqnr_reported", "page": 3, "text": "simulated SQNR 73.5 dB (ENOB 11.9) for a 35 MHz sine at 0.7 of full scale (Fig. 4)",
+     "target_db": 73.5, "tolerance_db": 3.0, "amplitude": 0.7, "f_in": 35e6},
+    {"id": "enob_requirement", "page": 1, "text": "the design target is a 10-bit ENOB ADC", "min_enob": 10.0, "amplitude": 0.7},
+    {"id": "stable", "text": "the loop is stable with bounded integrator states at 0.7 of full scale", "amplitude": 0.7}
+   ],
+   "criteria_note": "Thresholds fixed before the ngspice runs: SQNR within ±3 dB of 73.5 dB; ENOB ≥ 10; stable means max |state| < 10 and SQNR > 20 dB. A Python check of the structure reading (not ngspice) had given 73.0 dB before the thresholds were written."
+  }
+ }
+}

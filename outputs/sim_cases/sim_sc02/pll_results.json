@@ -1,0 +1,107 @@
+{
+ "graph": "../../data/block_diagrams/sim_cases/gt/sc02.json",
+ "config": "pll",
+ "name": "sc02: PSEC6 10.24 GHz charge-pump PLL, linear phase-domain model",
+ "evidence": [
+  {
+   "page": 5,
+   "quote": "The 10.24 GHz output of the oscillator is first divided down by 64, creating a 160 MHz PLL clock"
+  },
+  {
+   "page": 5,
+   "quote": "an analog control voltage, Vtune, with a gain parameter KVCO ≈220 MHz/V"
+  },
+  {
+   "page": 6,
+   "where": "Table 2",
+   "quote": "Charge Pump Current Icp = 200 µA; Characteristic Damping Time τ = 1 −2 µs; Phase Margin 50.13°"
+  },
+  {
+   "page": 6,
+   "quote": "Thus, we implemented a tunable resistor between 750 Ω and 1.6 kΩ to ensure that the PLL is always stable."
+  },
+  {
+   "page": 7,
+   "where": "Fig. 12",
+   "reading": "R 750-1600, C1 64.2p, C2 8p (R in series with C1, C2 in parallel, to GND)"
+  },
+  {
+   "page": 8,
+   "where": "Fig. 13",
+   "reading": "fit of Vtune convergence: τ = 1.87e-06 s, ω0 = 2.92e+06 rad/s, V0 = 0.74 V"
+  },
+  {
+   "page": 8,
+   "quote": "a natural frequency, ω0, in agreement with the calculated value"
+  }
+ ],
+ "osr": 64,
+ "n_samples": 8192,
+ "analysis": "pll_phase",
+ "status": "simulated",
+ "sweep": [
+  {
+   "R_ohm": 750,
+   "crossover_hz": 495450.2,
+   "phase_margin_deg": 7.57,
+   "tau_s": 4.786990300017274e-06,
+   "omega0_rad_s": 3081512.588721027,
+   "fit_rms_v": 3.636209163059859e-05
+  },
+  {
+   "R_ohm": 1000,
+   "crossover_hz": 495450.2,
+   "phase_margin_deg": 10.03,
+   "tau_s": 3.606882708292608e-06,
+   "omega0_rad_s": 3078550.1122460896,
+   "fit_rms_v": 6.545976826127737e-05
+  },
+  {
+   "R_ohm": 1300,
+   "crossover_hz": 501187.2,
+   "phase_margin_deg": 13.06,
+   "tau_s": 2.7810461150325653e-06,
+   "omega0_rad_s": 3073981.003603212,
+   "fit_rms_v": 0.00011125127670851593
+  },
+  {
+   "R_ohm": 1600,
+   "crossover_hz": 501187.2,
+   "phase_margin_deg": 15.87,
+   "tau_s": 2.2609270486018755e-06,
+   "omega0_rad_s": 3068299.9723939677,
+   "fit_rms_v": 0.00016850622082734015
+  }
+ ],
+ "claims": [
+  {
+   "id": "phase_margin",
+   "page": 6,
+   "text": "phase margin 50.13° (Table 2)",
+   "target_deg": 50.13,
+   "tolerance_deg": 5.0,
+   "measured": "PM 7.6-15.9 deg over R = 750-1600 ohm",
+   "pass": false
+  },
+  {
+   "id": "omega0",
+   "page": 8,
+   "text": "natural frequency ω0 = 2.92e6 rad/s (Fig. 13 fit)",
+   "target": 2920000.0,
+   "tolerance_rel": 0.1,
+   "measured": "omega0 3.068e+06-3.082e+06 rad/s",
+   "pass": true
+  },
+  {
+   "id": "damping_time",
+   "page": 6,
+   "text": "characteristic damping time τ = 1-2 µs (Table 2)",
+   "range_s": [
+    1e-06,
+    2e-06
+   ],
+   "measured": "tau 2.26-4.79 us",
+   "pass": false
+  }
+ ]
+}

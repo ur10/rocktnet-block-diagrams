@@ -1,0 +1,127 @@
+{
+ "blocks": [
+  {
+   "id": "B1",
+   "label": "High Speed Clock"
+  },
+  {
+   "id": "B2",
+   "label": "Analog"
+  },
+  {
+   "id": "B3",
+   "label": "Digital"
+  },
+  {
+   "id": "B4",
+   "label": "Signal"
+  },
+  {
+   "id": "B5",
+   "label": "Low Speed Clock"
+  },
+  {
+   "id": "B6",
+   "label": "Digital Control"
+  },
+  {
+   "id": "B7",
+   "label": "Discriminator"
+  },
+  {
+   "id": "B8",
+   "label": "Readout Logic"
+  },
+  {
+   "id": "B9",
+   "label": "Logic"
+  },
+  {
+   "id": "B10",
+   "label": "10.24 GHz VCO"
+  },
+  {
+   "id": "B11",
+   "label": "LPF"
+  },
+  {
+   "id": "B12",
+   "label": "Fast Bank 1: 64 samples 4OGHz Fast Bank 2: 64 samples 4OGHz"
+  },
+  {
+   "id": "B13",
+   "label": "CML Divide by 2"
+  },
+  {
+   "id": "B14",
+   "label": "CP"
+  },
+  {
+   "id": "B15",
+   "label": "Fast Bank 3: 64 samples 4OGHz Fast Bank 4: 64 samples 4OGHz"
+  },
+  {
+   "id": "B16",
+   "label": "Slow Bank: 1024 samples @ SGHZ"
+  },
+  {
+   "id": "B17",
+   "label": "Divide by 32"
+  },
+  {
+   "id": "B18",
+   "label": "PFD"
+  }
+ ],
+ "signal_edges": [
+  {
+   "from": "B3",
+   "to": "B3"
+  },
+  {
+   "from": "B6",
+   "to": "B9"
+  },
+  {
+   "from": "B7",
+   "to": "SLOW_BANK_TRIGGER"
+  },
+  {
+   "from": "B8",
+   "to": "X8"
+  },
+  {
+   "from": "B7",
+   "to": "B9"
+  },
+  {
+   "from": "B8",
+   "to": "TIMESTAMP"
+  },
+  {
+   "from": "B12",
+   "to": "B9"
+  },
+  {
+   "from": "B14",
+   "to": "B11"
+  },
+  {
+   "from": "B13",
+   "to": "B10"
+  },
+  {
+   "from": "B18",
+   "to": "B14"
+  },
+  {
+   "from": "B13",
+   "to": "B17"
+  },
+  {
+   "from": "B13",
+   "to": "B17"
+  }
+ ],
+ "power_rails": []
+}

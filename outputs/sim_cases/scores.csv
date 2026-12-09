@@ -1,0 +1,7 @@
+image_id,boxes,blocks_f1,ports_f1,subsystems_f1,undirected_edge_f1,directed_edge_f1,edges_tp,edges_fp,edges_fn,missed_by_cause,extra_by_cause
+sc01,gt_boxes,1.0,0.5,1.0,0.7576,0.7576,25,5,11,"{""port_association"": 4, ""path_tracing"": 7}","{""spurious_node"": 4, ""port_association"": 1}"
+sc02,gt_boxes,1.0,0.3636,1.0,0.3256,0.3256,7,3,26,"{""detection"": 8, ""path_tracing"": 18}","{""spurious_node"": 3}"
+sc01,yolo,0.4878,0.5,1.0,0.093,0.093,2,5,34,"{""detection"": 32, ""path_tracing"": 2}","{""spurious_node"": 4, ""port_association"": 1}"
+sc02,yolo,0.6667,0.6667,0.0,0.3556,0.3111,7,5,26,"{""path_tracing"": 4, ""detection"": 19, ""port_association"": 2, ""direction"": 1}","{""spurious_node"": 3, ""direction"": 1, ""port_association"": 1}"
+sc01,contour,0.2581,0.08,1.0,0.0377,0.0377,1,16,35,"{""detection"": 34, ""path_tracing"": 1}","{""spurious_node"": 16}"
+sc02,contour,0.6829,0.4348,0.0,0.1231,0.1231,4,28,29,"{""detection"": 7, ""port_association"": 17, ""path_tracing"": 5}","{""spurious_node"": 26, ""port_association"": 2}"

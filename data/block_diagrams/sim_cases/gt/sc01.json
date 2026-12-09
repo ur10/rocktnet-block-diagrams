@@ -1,0 +1,676 @@
+{
+ "schema_version": "0.1",
+ "image_id": "sc01",
+ "file": "images/sc01.png",
+ "image_size": [
+  721,
+  330
+ ],
+ "kind": "ground_truth",
+ "source": "arxiv",
+ "blocks": [
+  {
+   "id": "SUM1",
+   "label": null,
+   "shape": "circle",
+   "bbox": [
+    74.0,
+    98.0,
+    96.0,
+    118.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "INT1",
+   "label": null,
+   "shape": "rect",
+   "bbox": [
+    101.0,
+    100.0,
+    131.0,
+    116.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "C2",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    138.0,
+    96.0,
+    156.0,
+    118.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "SUM2",
+   "label": null,
+   "shape": "circle",
+   "bbox": [
+    164.0,
+    98.0,
+    184.0,
+    118.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "INT2",
+   "label": null,
+   "shape": "rect",
+   "bbox": [
+    190.0,
+    100.0,
+    219.0,
+    116.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "C3",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    226.0,
+    96.0,
+    244.0,
+    118.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "SUM3",
+   "label": null,
+   "shape": "circle",
+   "bbox": [
+    251.0,
+    97.0,
+    272.0,
+    118.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "INT3",
+   "label": null,
+   "shape": "rect",
+   "bbox": [
+    276.0,
+    100.0,
+    305.0,
+    116.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "C4",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    310.0,
+    96.0,
+    328.0,
+    118.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "SUM4",
+   "label": null,
+   "shape": "circle",
+   "bbox": [
+    335.0,
+    96.0,
+    358.0,
+    119.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "INT4",
+   "label": null,
+   "shape": "rect",
+   "bbox": [
+    362.0,
+    100.0,
+    391.0,
+    116.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "C5",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    398.0,
+    96.0,
+    416.0,
+    118.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "SUM5",
+   "label": null,
+   "shape": "circle",
+   "bbox": [
+    424.0,
+    98.0,
+    444.0,
+    118.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "INT5",
+   "label": null,
+   "shape": "rect",
+   "bbox": [
+    448.0,
+    100.0,
+    477.0,
+    116.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "A1",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    482.0,
+    214.0,
+    502.0,
+    238.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "A2",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    482.0,
+    184.0,
+    502.0,
+    208.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "A3",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    482.0,
+    156.0,
+    502.0,
+    178.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "A4",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    482.0,
+    126.0,
+    502.0,
+    148.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "A5",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    482.0,
+    96.0,
+    502.0,
+    120.0
+   ],
+   "parent": null,
+   "orientation": "r",
+   "label_bbox": null
+  },
+  {
+   "id": "SUMQ",
+   "label": null,
+   "shape": "circle",
+   "bbox": [
+    508.0,
+    95.0,
+    537.0,
+    122.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "ADC",
+   "label": "ADC",
+   "shape": "rect",
+   "bbox": [
+    570.0,
+    82.0,
+    608.0,
+    112.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "DAC",
+   "label": "DAC",
+   "shape": "rect",
+   "bbox": [
+    322.0,
+    230.0,
+    360.0,
+    262.0
+   ],
+   "parent": null,
+   "orientation": null,
+   "label_bbox": null
+  },
+  {
+   "id": "B1",
+   "label": "b1",
+   "shape": "triangle",
+   "bbox": [
+    74.0,
+    62.0,
+    96.0,
+    80.0
+   ],
+   "parent": null,
+   "orientation": "d",
+   "label_bbox": null
+  },
+  {
+   "id": "B6",
+   "label": "b6",
+   "shape": "triangle",
+   "bbox": [
+    510.0,
+    62.0,
+    532.0,
+    80.0
+   ],
+   "parent": null,
+   "orientation": "d",
+   "label_bbox": null
+  },
+  {
+   "id": "C1",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    74.0,
+    170.0,
+    98.0,
+    196.0
+   ],
+   "parent": null,
+   "orientation": "u",
+   "label_bbox": null
+  },
+  {
+   "id": "G1",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    256.0,
+    58.0,
+    274.0,
+    80.0
+   ],
+   "parent": null,
+   "orientation": "l",
+   "label_bbox": null
+  },
+  {
+   "id": "G2",
+   "label": null,
+   "shape": "triangle",
+   "bbox": [
+    410.0,
+    58.0,
+    428.0,
+    80.0
+   ],
+   "parent": null,
+   "orientation": "l",
+   "label_bbox": null
+  }
+ ],
+ "subsystems": [],
+ "ports": [
+  {
+   "id": "IN",
+   "label_raw": "INPUT",
+   "kind": "input",
+   "bbox": [
+    44,
+    42,
+    56,
+    54
+   ],
+   "terminal": "none",
+   "parent": null
+  },
+  {
+   "id": "OUT",
+   "label_raw": "OUTPUT",
+   "kind": "output",
+   "bbox": [
+    630,
+    89,
+    642,
+    101
+   ],
+   "terminal": "none",
+   "parent": null
+  }
+ ],
+ "power_rails": [],
+ "signal_edges": [
+  {
+   "id": "E1",
+   "from": "IN",
+   "to": "B1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E2",
+   "from": "IN",
+   "to": "B6",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E3",
+   "from": "B1",
+   "to": "SUM1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E4",
+   "from": "C1",
+   "to": "SUM1",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E5",
+   "from": "DAC",
+   "to": "C1",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E6",
+   "from": "SUM1",
+   "to": "INT1",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E7",
+   "from": "INT1",
+   "to": "C2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E8",
+   "from": "C2",
+   "to": "SUM2",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E9",
+   "from": "G1",
+   "to": "SUM2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E10",
+   "from": "SUM2",
+   "to": "INT2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E11",
+   "from": "INT2",
+   "to": "C3",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E12",
+   "from": "C3",
+   "to": "SUM3",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E13",
+   "from": "SUM3",
+   "to": "INT3",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E14",
+   "from": "INT3",
+   "to": "C4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E15",
+   "from": "INT3",
+   "to": "G1",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E16",
+   "from": "C4",
+   "to": "SUM4",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E17",
+   "from": "G2",
+   "to": "SUM4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E18",
+   "from": "SUM4",
+   "to": "INT4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E19",
+   "from": "INT4",
+   "to": "C5",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E20",
+   "from": "C5",
+   "to": "SUM5",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E21",
+   "from": "SUM5",
+   "to": "INT5",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E22",
+   "from": "INT5",
+   "to": "A5",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E23",
+   "from": "INT5",
+   "to": "G2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E24",
+   "from": "INT1",
+   "to": "A1",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E25",
+   "from": "INT2",
+   "to": "A2",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E26",
+   "from": "INT3",
+   "to": "A3",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E27",
+   "from": "INT4",
+   "to": "A4",
+   "direction_evidence": "implicit"
+  },
+  {
+   "id": "E28",
+   "from": "A1",
+   "to": "SUMQ",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E29",
+   "from": "A2",
+   "to": "SUMQ",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E30",
+   "from": "A3",
+   "to": "SUMQ",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E31",
+   "from": "A4",
+   "to": "SUMQ",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E32",
+   "from": "A5",
+   "to": "SUMQ",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E33",
+   "from": "B6",
+   "to": "SUMQ",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E34",
+   "from": "SUMQ",
+   "to": "ADC",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E35",
+   "from": "ADC",
+   "to": "OUT",
+   "direction_evidence": "explicit"
+  },
+  {
+   "id": "E36",
+   "from": "ADC",
+   "to": "DAC",
+   "direction_evidence": "explicit"
+  }
+ ],
+ "feedback_loops": [
+  [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5",
+   "ADC",
+   "C1",
+   "C2",
+   "C3",
+   "C4",
+   "C5",
+   "DAC",
+   "G1",
+   "G2",
+   "INT1",
+   "INT2",
+   "INT3",
+   "INT4",
+   "INT5",
+   "SUM1",
+   "SUM2",
+   "SUM3",
+   "SUM4",
+   "SUM5",
+   "SUMQ"
+  ]
+ ],
+ "flags": [],
+ "annotation": {
+  "status": "annotated",
+  "annotator": "Claude (AI assistant) from the images",
+  "checker": null,
+  "created": "2026-12-08",
+  "notes": "Fifth-order CRFF delta-sigma modulator, signal-flow style. The coloured dashed regions group the coefficient triangles by name (g1,g2 / c1..c5 / a1..a5) and are legends, not subsystems; only b1 and b6 are printed next to their triangles. Integrators are the green boxes (legend 'Integrators'). Feedforward taps: integrator k output -> a_k (bottom yellow triangle = a1). Resonator feedback: integrator 3 -> g1 -> summer 2, integrator 5 -> g2 -> summer 4. Summers 3 and 5 have one drawn input."
+ }
+}
